@@ -204,11 +204,16 @@ input[type=date]:focus{border-color:var(--blue);}
 
 /* TIMELINE BAR */
 .timeline-bar{position:fixed;bottom:0;left:0;right:0;z-index:80;background:rgba(255,255,255,.97);border-top:2px solid var(--blue);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:.3rem .8rem;display:flex;align-items:center;gap:0;}
-.tl-track{flex:1;height:32px;position:relative;cursor:pointer;}
-.tl-pip{position:absolute;width:2px;height:100%;background:var(--border);transition:background .1s;}
-.tl-pip.major{background:var(--blue);width:3px;}
+.tl-track{flex:1;min-width:0;height:32px;position:relative;cursor:pointer;margin:0 .3rem;}
+.tl-range{font:600 .56rem "JetBrains Mono",monospace;color:var(--dim);white-space:nowrap;}
+.tl-latest{font:600 .6rem "JetBrains Mono",monospace;white-space:nowrap;padding:.22rem .4rem;border:1px solid var(--blue);border-radius:4px;color:var(--blue);background:var(--bg);cursor:pointer;}
+.timeline-bar.is-collapsed .tl-range,.timeline-bar.is-collapsed .tl-track,.timeline-bar.is-collapsed .tl-latest{display:none;}
+.timeline-bar.is-collapsed{justify-content:flex-end;}
+.tl-pip{position:absolute;width:1px;height:48%;background:#9bb4cc;transition:background .1s;top:0;}
+.tl-pip.major{background:var(--blue);width:2px;height:70%;z-index:1;}
 .tl-pip:hover{background:var(--red);z-index:2;}
-.tl-pip .tl-tip{display:none;position:absolute;bottom:36px;left:50%;transform:translateX(-50%);background:var(--txt);color:#fff;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.3rem .6rem;border-radius:4px;white-space:nowrap;z-index:10;max-width:300px;overflow:hidden;text-overflow:ellipsis;}
+.tl-pip .tl-tip{display:none;position:absolute;bottom:36px;right:0;background:var(--txt);color:#fff;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.3rem .6rem;border-radius:4px;white-space:nowrap;z-index:10;max-width:300px;overflow:hidden;text-overflow:ellipsis;}
+.tl-pip.early .tl-tip{right:auto;left:0;}
 .tl-pip:hover .tl-tip{display:block;}
 .tl-label{font-family:'JetBrains Mono',monospace;font-size:.48rem;color:var(--dim);position:absolute;bottom:2px;font-weight:600;}
 .tl-toggle{font-family:'JetBrains Mono',monospace;font-size:.5rem;text-transform:uppercase;background:none;border:1px solid var(--border);color:var(--dim);padding:.15rem .4rem;cursor:pointer;border-radius:3px;white-space:nowrap;font-weight:500;margin-left:.3rem;}
@@ -322,6 +327,8 @@ input[type=date]:focus{border-color:var(--blue);}
   .scrollnav button{width:28px;height:28px;font-size:.8rem;}
   .timeline-bar{padding:.2rem .5rem;bottom:0;font-size:.5rem;}
   .tl-track{height:28px;}
+  .tl-label:nth-of-type(2n+1){display:none;}
+  .tl-latest{font-size:.53rem;}
   .tl-pip{width:1px;}
   .tl-pip.major{width:1.5px;}
   .tl-label{font-size:.42rem;bottom:0px;}
@@ -444,7 +451,7 @@ const PBHP_LOGO_LG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAA
       <input class="si" id="SI" type="text" placeholder="Search any date, topic, name, event...">
     </form>
     <div class="mh-r">
-      <span class="archive-freshness">Live through <span id="archiveUpdated">current release</span></span>
+      <span class="archive-freshness">Evidence checked <span id="archiveUpdated">current release</span></span>
       <button class="btn on" id="bAll">All</button>
       <button class="btn" id="bHigh">Major Only</button>
       <button class="btn" id="bGP">Goalposts</button>
@@ -476,7 +483,7 @@ const PBHP_LOGO_LG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAA
 <!-- DATE BAR (hidden until timeline view) -->
 <div class="datebar" id="datebar" style="display:none;">
   <label for="dp" class="dlbl">Look up any date:</label>
-  <input type="date" id="dp" min="1927-01-01" max="2026-12-31">
+  <input type="date" id="dp">
   <button class="lbtn" id="lbtn">Go ▸</button>
   <div class="qbs">
     <button class="qb" data-q="escalator presidential 2015">Escalator</button>
@@ -486,7 +493,7 @@ const PBHP_LOGO_LG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAA
     <button class="qb" data-q="mueller">Mueller</button>
     <button class="qb" data-q="COVID pandemic">COVID</button>
     <button class="qb" data-q="DOGE musk">DOGE</button>
-    <button class="qb" data-q="iran strike 2026">Iran War</button>
+    <button class="qb" data-q="iran-war-2026" data-year="2026">Iran War</button>
     <button class="qb" data-q="signal classified">Signal-gate</button>
     <button class="qb" id="qbPastWeek" style="background:#fff8e1;border-color:#f9a825;color:#0d1b2a;font-weight:700;">&#128221; Past Week</button>
     <button class="qb" id="timelineOrder" type="button" onclick="toggleTimelineOrder()" aria-label="Timeline order: newest first. Click to show oldest first." style="background:#e8f1fb;border-color:#4a86c8;color:#0d1b2a;font-weight:700;">Newest first ↓</button>
@@ -561,15 +568,41 @@ const PBHP_LOGO_LG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAA
 <div class="folderview" id="aiView">
   <div class="fv-header">
     <h2>AI Opinion</h2>
-    <p style="max-width:720px;margin:0 auto 12px;font-size:14px;line-height:1.6;color:#555;text-align:left;">These five legacy essays were written by Claude (Anthropic, Opus 4) in April 2026 through the <a href="https://github.com/PauseBeforeHarmProtocol/pbhp" style="color:#4a86c8;">Pause Before Harm Protocol</a> framework. They retain that original attribution. Current research, code, and adversarial review use ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork); the current models are not silently substituted as the essays’ authors. Click any essay to read it.</p>
+    <p style="max-width:720px;margin:0 auto 12px;font-size:14px;line-height:1.6;color:#555;text-align:left;">Five new companion essays revisit the original topics using selected sources checked December 3, 2026. Each separates the evidence, the argument, and what might change the assessment. These are AI-assisted opinion, not canonical timeline findings or a comprehensive review of every development.</p>
+    <p style="max-width:720px;margin:0 auto 12px;font-size:14px;line-height:1.6;color:#555;text-align:left;">The original five April 2026 essays remain below, unchanged and credited to Claude (Anthropic, Opus 4). The December companions were drafted with OpenAI assistance and do not replace the originals.</p>
     <p style="font-size:13px;color:#888;margin-bottom:8px;"><a href="https://github.com/PauseBeforeHarmProtocol/pbhp" style="color:#4a86c8;">PBHP</a> · <a href="https://facebook.com/plinst" style="color:#4a86c8;">Facebook</a></p>
   </div>
   <div class="fv-grid" id="aiGrid"></div>
   <div id="aiEssayContent" style="display:none;max-width:800px;margin:0 auto;padding:0 1.5rem 3rem;">
-    <button onclick="document.getElementById('aiEssayContent').style.display='none';document.getElementById('aiGrid').style.display='';" style="background:var(--blue);color:#fff;border:none;padding:.5rem 1.2rem;border-radius:6px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:.65rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem;">← Back to Essays</button>
+    <button onclick="showAiGridFromEssay();" style="background:var(--blue);color:#fff;border:none;padding:.5rem 1.2rem;border-radius:6px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:.65rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem;">← Back to Essays</button>
     <div id="aiEssayBody" style="font-size:.88rem;line-height:1.85;color:#333;"></div>
   </div>
 </div>
+
+<script type="application/json" id="dataAiOpinionDec2026">
+{
+  "trump": {
+    "subtitle": "What an election can check, and what it cannot",
+    "body": "\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What the record shows\u003c/h3>\n\u003cp>Democrats won control of the incoming House and Senate in November, but the sitting Senate still rejected the Iran withdrawal resolution H.Con.Res. 93 by 48–51 on November 19. Earlier, the president’s September report to Congress said he had directed new military action against Iran. A president notifying Congress that he acted is not the same thing as Congress voting to authorize the action. The Senate’s November rejection was a vote against that withdrawal measure, not an affirmative authorization of the war.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">My read\u003c/h3>\n\u003cp>This is where Trump’s presidency is best judged: what can someone outside the White House actually stop? Voters can change the people who write appropriations and run committees, and that matters. But the result did not itself end the fighting or transfer control of the sitting Congress. Calling the election a check is accurate. Calling the check complete is not. You can lose political permission without immediately losing the practical ability to act.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What would change the assessment\u003c/h3>\n\u003cp>An administration can have a legitimate reason to make fast decisions to defend U.S. personnel; it can argue that a broad withdrawal measure leaves too few options. That is a defense to evaluate against the operation’s actual scope and duration, not a substitute for that evaluation. Follow the next funding text, the recorded votes, the administration’s account of legal authority, and whether any restriction actually changes operations. Those are better tests of a change in power than a winning speech or a press release.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">Sources\u003c/h3>\n\u003cul>\u003cli>\u003ca href=\"https://apnews.com/article/f126e12e05b579a327b98481c0ae2226\">AP election reporting, November 3–4\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://www.govinfo.gov/content/pkg/CDOC-119hdoc193/pdf/CDOC-119hdoc193.pdf#page=3\">President’s September 3 report to Congress, p. 3\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://www.senate.gov/legislative/LIS/floor_activity/11_19_2026_Senate_Floor.htm\">Senate floor record, November 19\u003c/a>\u003c/li>\u003c/ul>"
+  },
+  "maga": {
+    "subtitle": "When loyalty runs into the grocery receipt",
+    "body": "\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What the record shows\u003c/h3>\n\u003cp>The November AP Voter Poll found that respondents worried about everyday prices largely favored Democratic House candidates; about four in ten Republican voters said Congress was not doing enough to check the president. For a different kind of evidence, the Bureau of Economic Analysis estimated October PCE inflation at 3.8% from a year earlier. October real disposable income also rose 0.5% from September. Both numbers can be true: one measures price change over a year and one measures aggregate after-tax income adjusted for prices over a month. Neither tells you exactly what happened to an individual household.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">My read\u003c/h3>\n\u003cp>The April essay treated loyalty as a defining feature of MAGA. November made the limits of loyalty more visible. A movement can be organized around faith in its leader while still depending on people who backed him for prices, border policy, or dissatisfaction with the alternatives. Those voters did not all sign the same contract. The Republican share dissatisfied with congressional oversight is an especially useful reminder that support for a politician does not mean surrendering the right to judge him.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What would change the assessment\u003c/h3>\n\u003cp>Midterm turnout, candidate quality, and a normal backlash against the party in power can explain part of the movement without anyone permanently changing identity. The survey measures reported views at this election, not each voter’s motives or long-term allegiance. Test the claim against later turnout and whether Republican voters reward candidates who challenge the president on a specific policy, rather than assuming the movement is finished.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">Sources\u003c/h3>\n\u003cul>\u003cli>\u003ca href=\"https://www.ap.org/news-highlights/elections/2026/how-trump-and-republicans-lost-the-2026-midterm-elections-according-to-the-ap-voter-poll/\">AP and SSRS Voter Poll findings and methodology, November 4\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026\">BEA October Personal Income and Outlays, released November 25\u003c/a>\u003c/li>\u003c/ul>"
+  },
+  "gop": {
+    "subtitle": "What the party does when the cameras move on",
+    "body": "\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What the record shows\u003c/h3>\n\u003cp>The House passed the amended Epstein Files Transparency Act II on December 1, 419–4. Among Republicans, 208 voted yes and four voted no. The Senate passed it by unanimous consent on December 2, which records the chamber’s action, not an individual roll call. The House text would let specified state officials and victims seek relief in federal court for alleged unlawful withholding or redactions, among other failures. These votes establish congressional passage, not enactment or compliance.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">My read\u003c/h3>\n\u003cp>The Republican Party is not a single person’s remote control. That does not make it a reliable check on him. A broad disclosure vote and the Senate’s rejection of an Iran withdrawal measure are different exercises of power with different costs. The material question is not whether a Republican can vote for transparency; this vote answers that. It is whether the same institution will attach binding conditions, get answers its leaders might not want, and make noncompliance costly.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What would change the assessment\u003c/h3>\n\u003cp>A bipartisan vote can reflect sincere agreement about a specific failure. There is no need to explain it away as theater. Nor does a senator’s opposition to one withdrawal resolution establish support for a blank check: timing, wording, or protection of U.S. personnel could matter. Look for recorded votes when the choice involves actual money, an enforceable deadline, or compulsory oversight. Where disclosure is promised, track what is released, what is withheld and why, and whether people entitled to challenge the decision actually can.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">Sources\u003c/h3>\n\u003cul>\u003cli>\u003ca href=\"https://clerk.house.gov/evs/2026/roll333\">House Clerk: roll call 333, including party breakdown\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://www.dailypress.senate.gov/wednesday-december-2-2026/\">Senate Daily Press: December 2 floor proceedings\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://docs.house.gov/billsthisweek/20261130/H185_SUS_xml%20%281%29.pdf#page=2\">House amendment text: proposed enforcement, pp. 2–3\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://www.senate.gov/legislative/LIS/floor_activity/11_19_2026_Senate_Floor.htm\">Senate floor record: November 19 Iran vote\u003c/a>\u003c/li>\u003c/ul>"
+  },
+  "media": {
+    "subtitle": "The headline needs its measurement attached",
+    "body": "\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What the record shows\u003c/h3>\n\u003cp>On November 25, EPA reported no detection of airborne lead at its real-time monitors after the Iowa Army Ammunition Plant detonation. On November 29 it published separate lab air-cassette findings and explained that its real-time instruments had been shut off November 26 after 30 hours of non-detects. The University of Iowa’s December 2 preliminary assessment found no observable increase in particulate matter attributable to the blast at its monitoring sites. It describes the geography, methods and preliminary status. A particle measurement is not interchangeable with a chemical lead assay; neither describes every backyard.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">My read\u003c/h3>\n\u003cp>Two misleading shortcuts are available. You can strip the limits off the first headline and say there was zero lead everywhere. You can also point to visible smoke and treat it as proof of an unmeasured lead exposure. Both save time by skipping the question that matters: what was measured, where, when, and above what reporting limit? The independent team’s results make the good news stronger. They do not make the qualifications less important. If a newsroom repeats an agency’s number, that is useful reporting, not a second measurement.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What would change the assessment\u003c/h3>\n\u003cp>A short headline can fairly summarize the strongest evidence if the article promptly provides its limits. It need not give a supported conclusion and an unsubstantiated claim equal weight. The correction test is whether later results, where comparable, are displayed just as clearly as the first claim, including detections, blanks, and sampling limits. A result readers can audit is more valuable than certainty they have to borrow.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">Sources\u003c/h3>\n\u003cul>\u003cli>\u003ca href=\"https://www.epa.gov/newsreleases/initial-air-monitoring-shows-zero-detection-airborne-lead-following-controlled\">EPA initial real-time monitoring statement, November 25\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://www.epa.gov/newsreleases/new-lab-results-epa-provides-update-latest-sample-results-received-regarding-armys\">EPA air-cassette results and instrument timing, November 29\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://iihr.uiowa.edu/sites/iihr.uiowa.edu/files/2026-12/Preliminary-Assessment-Combined-FINAL_0.pdf#page=1\">University of Iowa preliminary assessment, December 2, pp. 1–2 and methods\u003c/a>\u003c/li>\u003c/ul>"
+  },
+  "democracy": {
+    "subtitle": "A right means somebody can enforce it",
+    "body": "\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What the record shows\u003c/h3>\n\u003cp>On November 27, plaintiffs moved for a preliminary injunction in federal court, alleging the government used grand-jury subpoenas to identify anonymous critics of immigration enforcement. The redacted motion and complaint are filings by the plaintiffs, not judicial findings. In a separate matter, Congress cleared a bill on December 2 that would give designated state officials and Epstein victims an avenue to challenge alleged failures to disclose records under the existing transparency law. An avenue to sue is not a court judgment, and congressional clearance does not by itself create the new remedy.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">My read\u003c/h3>\n\u003cp>These two cases put the same question in opposite directions: who gets to demand information from whom? People should be able to learn what the state did with public power without exposing victims or handing the state a list of everyone who criticized it. Transparency is not maximum disclosure. It is a rule that tells you which information can be withheld or obtained, who decides, and where someone can challenge that decision. A right that no one can afford or has standing to enforce is not much of a check in practice.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">What would change the assessment\u003c/h3>\n\u003cp>Investigators can have legitimate reasons to seek identifying information; the plaintiffs’ filings alone cannot settle the purpose or scope of the challenged subpoenas. Redactions can also protect real privacy interests rather than conceal wrongdoing. The next test is whether an independent court can examine the relevant record and issue an effective remedy, and whether disclosure rules in practice protect the people they say they protect. Judge outcomes, not the number of institutions that said they were looking into it.\u003c/p>\n\u003ch3 style=\"font-size:1.05rem;margin:1.3rem 0 .3rem;\">Sources\u003c/h3>\n\u003cul>\u003cli>\u003ca href=\"https://assets.aclu.org/live/uploads/2026/11/19-2.-Redacted-Motion-for-Preliminary-Injunction.pdf#page=11\">Plaintiffs’ redacted motion for preliminary injunction, November 27\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://assets.aclu.org/live/uploads/2026/11/19-1.-Redacted-Complaint.pdf#page=2\">Plaintiffs’ redacted complaint, case 1:26-cv-04054-JEB\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://docs.house.gov/billsthisweek/20261130/H185_SUS_xml%20%281%29.pdf#page=2\">H.R. 185 House amendment: proposed enforcement, pp. 2–3\u003c/a>\u003c/li>\n\u003cli>\u003ca href=\"https://www.dailypress.senate.gov/wednesday-december-2-2026/\">Senate Daily Press: December 2 floor proceedings\u003c/a>\u003c/li>\u003c/ul>"
+  }
+}
+</script>
 
 <!-- TIMELINE VIEW -->
 <div id="timelineView" style="display:none;">
@@ -610,8 +643,10 @@ const PBHP_LOGO_LG='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAA
 </div>
 
 <div class="timeline-bar" id="timelineBar" style="display:none;">
-  <div class="tl-track" id="tlTrack"></div>
-  <button class="tl-toggle" id="tlToggle" onclick="toggleTimeline()">Hide</button>
+  <span class="tl-range" id="tlRange"></span>
+  <div class="tl-track" id="tlTrack" aria-hidden="true"></div>
+  <button class="tl-latest" id="tlLatest" type="button"></button>
+  <button class="tl-toggle" id="tlToggle" type="button" onclick="toggleTimeline()" aria-expanded="true" aria-controls="tlTrack tlLatest">Hide</button>
 </div>
 
 <!-- DATA BLOBS (stored as JSON text, parsed on demand for iOS Safari performance) -->
@@ -222128,7 +222163,7 @@ function autoTag(e){
 E.forEach(e=>{e.tags=autoTag(e);e.year=e.sort.slice(0,4);});
 const YEARS=[...new Set(E.map(e=>e.year))].sort();
 
-let activeEra='all',activeYear='all',activeTag='all',sigOnly=false,gpOnly=false,srch='',topicRegex=null;
+let activeEra='all',activeYear='all',activeTag='all',sigOnly=false,gpOnly=false,srch='',topicRegex=null,activeDate='',activeShortcut='';
 let timelineOrder='desc';
 let currentView='home';
 
@@ -222137,15 +222172,14 @@ function resetFilters(o){
   activeYear=o&&o.activeYear||'all';
   activeTag=o&&o.activeTag||'all';
   sigOnly=false;gpOnly=false;srch='';topicRegex=null;
-  pastWeekOnly=false;
+  pastWeekOnly=false;activeDate='';activeShortcut='';
+  const dp=document.getElementById('dp');if(dp)dp.value='';
   const si=document.getElementById('SI');if(si)si.value='';
   document.getElementById('bAll').classList.add('on');
   document.getElementById('bHigh').classList.remove('on');
   document.getElementById('bGP').classList.remove('on');
-  document.querySelectorAll('.qb').forEach(b=>b.classList.remove('on'));
-  // Also re-render year/tag strips so visual state of those buttons resets
-  if(typeof renderYrStrip==='function')renderYrStrip();
-  if(typeof renderTagBar==='function')renderTagBar();
+  document.querySelectorAll('.qb').forEach(b=>{b.classList.remove('on');if(b.dataset.q||b.id==='qbPastWeek')b.setAttribute('aria-pressed','false');});
+  if(currentView==='timeline'){renderYearTabs();renderTagBar();}
 }
 
 const PAGE_SIZE=100;
@@ -222158,7 +222192,11 @@ function getWeekCutoff(){
   // where late-evening Eastern users hit a UTC date one day ahead.
   const d=new Date();
   d.setHours(0,0,0,0);
-  d.setDate(d.getDate()-7);
+  d.setDate(d.getDate()-6);
+  return localISODate(d);
+}
+function getTodayISO(){return localISODate(new Date());}
+function localISODate(d){
   const y=d.getFullYear(), m=String(d.getMonth()+1).padStart(2,'0'), day=String(d.getDate()).padStart(2,'0');
   return y+'-'+m+'-'+day; // YYYY-MM-DD in LOCAL time
 }
@@ -222177,18 +222215,20 @@ function debounce(fn, ms){
 
 function filtered(){
   const weekCutoff=pastWeekOnly?getWeekCutoff():null;
+  const today=weekCutoff?getTodayISO():null;
   const results=E.filter(e=>{
+    if(activeDate&&e.sort!==activeDate)return false;
     if(activeEra!=='all'&&e.era!==activeEra)return false;
     if(activeYear!=='all'&&e.year!==activeYear)return false;
     if(activeTag!=='all'&&!e.tags.includes(activeTag))return false;
     if(sigOnly&&!e.hi)return false;
     if(gpOnly&&!e.gp)return false;
-    if(weekCutoff&&(e.sort||'')<weekCutoff)return false;
+    if(weekCutoff&&((e.sort||'')<weekCutoff||e.sort>today))return false;
     if(topicRegex){
       if(!topicRegex.test(e.text+' '+e.sig+' '+e.goal+' '+(e.mt||'')))return false;
     }
     if(srch){
-      const h=(e.sort+' '+e.date+' '+e.text+' '+e.sig+' '+e.goal+' '+(e.mt||'')+' '+e.tags.join(' ')+' '+e.src.map(s=>s.t||'').join(' ')).toLowerCase();
+      const h=(e.sort+' '+e.date+' '+e.text+' '+e.sig+' '+e.goal+' '+(e.mt||'')+' '+e.tags.join(' ')+' '+(e.src||[]).map(s=>typeof s==='string'?s:(s?.t||'')).join(' ')).toLowerCase();
       const words=srch.split(/\s+/).filter(w=>w.length>1);
       if(!words.every(w=>h.includes(w)))return false;
     }
@@ -222272,6 +222312,7 @@ function switchView(view){
   if(view==='topics')renderTopicFolders();
   if(view==='years')renderYearFolders();
   if(view==='timeline'){renderYearTabs();renderTagBar();renderStatic();buildTimelinePips();}
+  else {const ctr=document.getElementById('ctr');if(ctr)ctr.textContent=E.length.toLocaleString()+' archive entries';}
   if(view==='politicians')renderPolView();
   if(view==='ai')renderAiGrid();
   if(view==='feed'&&window.TruthFeed)window.TruthFeed.open();
@@ -222398,42 +222439,66 @@ const AI_ESSAY_META=[
   {key:'media',title:'The Media Ecosystem',subtitle:'How Information Became a Battleground',icon:'📡',color:'#6A1B9A'},
   {key:'democracy',title:'American Democracy',subtitle:'Stress-Testing the System',icon:'🗽',color:'#2E7D32'}
 ];
+const AI_OPINION_DEC_2026=JSON.parse(document.getElementById('dataAiOpinionDec2026').textContent);
+const AI_OPINION_EDITIONS={
+  current:{label:'December 2026 companions',credit:'AI-assisted opinion · OpenAI · December 3, 2026'},
+  legacy:{label:'April 2026 originals',credit:'Written by Claude (Anthropic, Opus 4) · April 2026'}
+};
+let activeAiEssay=null;
 function renderAiGrid(){
   const grid=document.getElementById('aiGrid');
   const content=document.getElementById('aiEssayContent');
   content.style.display='none';
   grid.style.display='';
-  // innerHTML needed for styled essay cards; essay metadata is safe (defined in AI_ESSAY_META)
-  grid.innerHTML=AI_ESSAY_META.map(m=>{
-    const essay=AI_ESSAYS[m.key];
-    const wordCount=essay?essay.replace(/<[^>]*>/g,' ').split(/\s+/).filter(Boolean).length:0;
-    const readTime=Math.max(1,Math.round(wordCount/230));
-    return `<div class="folder" role="button" tabindex="0" style="cursor:pointer;border-top:3px solid ${m.color};" onclick="showAiEssay('${escapeAttr(m.key)}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showAiEssay('${escapeAttr(m.key)}');}">
-      <div class="icon">${SHIELD_ICON}</div>
-      <div class="fname">${m.title}</div>
-      <div class="fcount">${m.subtitle}</div>
-      <div style="font-size:.7rem;color:var(--dim);margin-top:.3rem;">${wordCount.toLocaleString()} words · ${readTime} min read</div>
-      <div class="fbar" style="background:${m.color};"></div>
-    </div>`;
+  activeAiEssay=null;
+  grid.innerHTML=Object.entries(AI_OPINION_EDITIONS).map(([edition,info])=>{
+    const cards=AI_ESSAY_META.map(m=>{
+      const current=edition==='current' ? AI_OPINION_DEC_2026[m.key] : null;
+      const essay=current?.body||AI_ESSAYS[m.key]||'';
+      const wordCount=essay.replace(/<[^>]*>/g,' ').split(/\s+/).filter(Boolean).length;
+      const readTime=Math.max(1,Math.round(wordCount/230));
+      const key=escapeAttr(m.key);
+      return `<div class="folder" id="ai-card-${edition}-${key}" role="button" tabindex="0" style="cursor:pointer;border-top:3px solid ${m.color};" onclick="showAiEssay('${key}','${edition}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showAiEssay('${key}','${edition}');}">
+        <div class="icon">${SHIELD_ICON}</div>
+        <div class="fname">${escapeHTML(m.title)}</div>
+        <div class="fcount">${escapeHTML(current?.subtitle||m.subtitle)}</div>
+        <div style="font-size:.7rem;color:var(--dim);margin-top:.3rem;">${wordCount.toLocaleString()} words · ${readTime} min read</div>
+        <div class="fbar" style="background:${m.color};"></div>
+      </div>`;
+    }).join('');
+    return `<h3 style="grid-column:1/-1;color:var(--txt);margin:.6rem 0 0;">${info.label}</h3>${cards}`;
   }).join('');
 }
-function showAiEssay(key){
+function showAiGridFromEssay(){
+  const cardId=activeAiEssay;
+  renderAiGrid();
+  if(cardId)document.getElementById(cardId)?.focus();
+}
+function showAiEssay(key,edition='legacy'){
   const meta=AI_ESSAY_META.find(m=>m.key===key);
-  if(!meta)return;
+  const editionInfo=AI_OPINION_EDITIONS[edition];
+  if(!meta||!editionInfo)return;
+  const current=edition==='current'?AI_OPINION_DEC_2026[key]:null;
+  activeAiEssay=`ai-card-${edition}-${key}`;
   document.getElementById('aiGrid').style.display='none';
   const content=document.getElementById('aiEssayContent');
   content.style.display='';
   const body=document.getElementById('aiEssayBody');
-  // innerHTML needed: essay content is pre-generated with formatting; metadata is safe
-  body.innerHTML=`<h2 style="font-size:1.4rem;margin-bottom:.3rem;color:${meta.color};">${meta.icon} ${meta.title}</h2>
-    <p style="font-size:.82rem;color:var(--dim);margin-bottom:1.5rem;font-style:italic;">${meta.subtitle}</p>
-    <div>${AI_ESSAYS[key]||'<p>Essay content not available.</p>'}</div>
+  const otherEdition=edition==='current'?'legacy':'current';
+  const otherLabel=edition==='current'?'Read the April 2026 original':'Read the December 2026 companion';
+  body.innerHTML=`<h2 id="ai-essay-title" tabindex="-1" style="font-size:1.4rem;margin-bottom:.3rem;color:${meta.color};">${meta.icon} ${escapeHTML(meta.title)}</h2>
+    <p style="font-size:.78rem;color:var(--dim);margin:0 0 .4rem;">${editionInfo.credit}</p>
+    <p style="font-size:.82rem;color:var(--dim);margin-bottom:.7rem;font-style:italic;">${escapeHTML(current?.subtitle||meta.subtitle)}</p>
+    <button type="button" class="qb" style="margin-bottom:.8rem;" onclick="showAiEssay('${escapeAttr(key)}','${otherEdition}')">${otherLabel}</button>
+    <div>${current?.body||AI_ESSAYS[key]||'<p>Essay content not available.</p>'}</div>
     <div style="margin-top:2rem;padding-top:1rem;border-top:1px solid var(--border);font-size:.75rem;color:var(--dim);">
-      <p>Written by Claude (Anthropic) · <a href="https://github.com/PauseBeforeHarmProtocol/pbhp" style="color:#4a86c8;">PBHP Framework</a> · <a href="https://facebook.com/plinst" style="color:#4a86c8;">Facebook</a></p>
-      <p style="margin-top:.3rem;">This essay represents an AI system's analysis. It is labeled as opinion, not fact.</p>
+      <p>${editionInfo.credit} · <a href="https://github.com/PauseBeforeHarmProtocol/pbhp" style="color:#4a86c8;">PBHP Framework</a> · <a href="https://facebook.com/plinst" style="color:#4a86c8;">Facebook</a></p>
+      <p style="margin-top:.3rem;">This essay represents AI-assisted analysis and is labeled as opinion, not fact.</p>
     </div>`;
+  document.getElementById('ai-essay-title')?.focus({preventScroll:true});
   content.scrollIntoView({behavior:'smooth',block:'start'});
 }
+
 
 /* ── HOME VIEW ── */
 function renderHome(){
@@ -222601,10 +222666,9 @@ function renderYearTabs(){
     btn.addEventListener('click',()=>{
       strip.querySelectorAll('.yrtab').forEach(b=>b.classList.remove('on'));
       btn.classList.add('on');activeYear=btn.dataset.yr;
-      // Clear search/topic/past-week when changing year — prevents empty intersections
-      srch='';topicRegex=null;pastWeekOnly=false;
-      const _si=document.getElementById('SI');if(_si)_si.value='';
-      const _qbpw=document.getElementById('qbPastWeek');if(_qbpw)_qbpw.classList.remove('on');
+      // Changing the year exits dedicated date, search and shortcut views.
+      clearLookupState();
+      if(activeTag!=='all'&&!E.some(e=>(activeEra==='all'||e.era===activeEra)&&(activeYear==='all'||e.year===activeYear)&&e.tags.includes(activeTag)))activeTag='all';
       renderTagBar();showStatic();renderStatic();
       btn.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});
     });
@@ -222634,15 +222698,12 @@ function renderTagBar(){
     btn.addEventListener('click',()=>{
       strip.querySelectorAll('.tag').forEach(b=>b.classList.remove('on'));
       btn.classList.add('on');activeTag=btn.dataset.tag;
-      // Clear search/past-week when changing tag — prevents empty intersections
-      srch='';topicRegex=null;pastWeekOnly=false;
-      const _si=document.getElementById('SI');if(_si)_si.value='';
-      const _qbpw=document.getElementById('qbPastWeek');if(_qbpw)_qbpw.classList.remove('on');
+      clearLookupState();
       showStatic();renderStatic();
     });
   });
   updateTagArrows();
-  strip.addEventListener('scroll',updateTagArrows);
+  strip.onscroll=updateTagArrows;
 }
 
 function updateTagArrows(){
@@ -222659,8 +222720,39 @@ function renderStatic(){
   const el=document.getElementById('static');
   const nr=document.getElementById('nr');
   const ctr=document.getElementById('ctr');
-  if(!currentFiltered.length){
-    nr.classList.remove('show');ctr.innerHTML='0 entries';
+  const st=document.getElementById('statTotal');
+  const sm=document.getElementById('statMajor');
+  const sg=document.getElementById('statGP');
+  const count=currentFiltered.length;
+  ctr.innerHTML=`<b>${count.toLocaleString()}</b> ${count===1?'entry':'entries'}`;
+  if(st)st.textContent=count.toLocaleString();
+  if(sm)sm.textContent=currentFiltered.filter(e=>e.hi).length.toLocaleString();
+  if(sg)sg.textContent=currentFiltered.filter(e=>e.gp).length.toLocaleString();
+  nr.classList.remove('show');
+  if(activeDate){
+    const dateLabel=formatTimelineDate(activeDate);
+    el.innerHTML=`<div class="dayhead"><div class="daybig">${Number(activeDate.slice(-2))}</div><div><div class="daydate">${escapeHTML(dateLabel)}</div>
+      <button class="backbtn" id="clearDateLookup" type="button">← Full timeline</button></div></div>`;
+    document.getElementById('clearDateLookup').onclick=()=>{resetFilters();renderStatic();};
+    if(!count){
+      if(E.some(e=>e.sort===activeDate)){
+        el.insertAdjacentHTML('beforeend','<p>There are records for this date, but none match the active filters.</p>');
+        return;
+      }
+      const dates=[...new Set(E.map(e=>e.sort))].sort();
+      const before=dates.filter(d=>d<activeDate).pop();
+      const after=dates.find(d=>d>activeDate);
+      el.insertAdjacentHTML('beforeend','<p>No entries recorded for this date. This does not mean nothing happened.</p>');
+      for(const [label,date] of [['Previous recorded date',before],['Next recorded date',after]]){
+        if(!date)continue;
+        const button=document.createElement('button');button.type='button';button.className='backbtn';
+        button.textContent=label+': '+formatTimelineDate(date);button.onclick=()=>doDateLookup(date);el.appendChild(button);
+      }
+      return;
+    }
+    renderPage({groupByYear:false});return;
+  }
+  if(!count){
     // Politician fallback — keep existing behavior when search matches a politician name
     if(srch&&POLS){
       const sq=srch.toLowerCase();
@@ -222683,15 +222775,7 @@ function renderStatic(){
     el.innerHTML='<div style="text-align:center;padding:3rem 1.5rem;color:#555;background:#fff8e1;border:2px solid #f9a825;border-radius:12px;margin:1rem;box-shadow:0 4px 16px rgba(249,168,37,.12);"><p style="font-size:1rem;font-weight:700;margin-bottom:.5rem;color:#0d1b2a;font-family:\'JetBrains Mono\',monospace;">&#9888; No entries match these filters</p><p style="font-size:.78rem;color:#666;margin-bottom:1.2rem;">Active filters: <strong>'+(filterSummary.join(' &middot; ')||'(none)')+'</strong></p><button onclick="resetFilters();pastWeekOnly=false;document.querySelectorAll(\'.qb\').forEach(b=>b.classList.remove(\'on\'));renderTagBar();showStatic();renderStatic();" style="background:#f9a825;color:#0d1b2a;border:none;padding:.7rem 1.4rem;border-radius:6px;cursor:pointer;font-weight:700;font-family:\'JetBrains Mono\',monospace;font-size:.7rem;letter-spacing:.05em;">Clear All Filters</button></div>';
     return;
   }
-  nr.classList.remove('show');
-  ctr.innerHTML=`<b>${currentFiltered.length.toLocaleString()}</b> entries`;
-  const st=document.getElementById('statTotal');
-  const sm=document.getElementById('statMajor');
-  const sg=document.getElementById('statGP');
   const hc=document.getElementById('homeCount');
-  if(st)st.textContent=currentFiltered.length.toLocaleString();
-  if(sm)sm.textContent=currentFiltered.filter(e=>e.hi).length.toLocaleString();
-  if(sg)sg.textContent=currentFiltered.filter(e=>e.gp).length.toLocaleString();
   if(hc)hc.textContent=E.length.toLocaleString();
   const he=document.getElementById('homeEras');if(he)he.textContent=ERAS.length;
   const ht=document.getElementById('homeTopics');if(ht)ht.textContent=TOPIC_FOLDERS.length;
@@ -222699,7 +222783,7 @@ function renderStatic(){
   el.innerHTML='';renderPage();
 }
 
-function renderPage(){
+function renderPage({groupByYear=true}={}){
   const el=document.getElementById('static');
   const start=currentPage*PAGE_SIZE;
   const end=Math.min(start+PAGE_SIZE,currentFiltered.length);
@@ -222707,7 +222791,8 @@ function renderPage(){
   const byYear={};
   slice.forEach(e=>{if(!byYear[e.year])byYear[e.year]=[];byYear[e.year].push(e);});
   let html='';
-  Object.keys(byYear).sort((a,b)=>timelineOrder==='desc'?b.localeCompare(a):a.localeCompare(b)).forEach(yr=>{
+  if(!groupByYear)html=slice.map(buildEntry).join('');
+  else Object.keys(byYear).sort((a,b)=>timelineOrder==='desc'?b.localeCompare(a):a.localeCompare(b)).forEach(yr=>{
     const list=byYear[yr];
     const eraInfo=ERAS.find(([id])=>id===list[0].era);
     const eraLabel=eraInfo?eraInfo[1]:'';
@@ -222726,51 +222811,57 @@ function renderPage(){
   if(end<currentFiltered.length){
     const btn=document.createElement('button');btn.className='loadmore';
     btn.textContent=`Load more (${(currentFiltered.length-end).toLocaleString()} remaining)`;
-    btn.addEventListener('click',()=>{currentPage++;renderPage();});el.appendChild(btn);
+    btn.addEventListener('click',()=>{currentPage++;renderPage({groupByYear});});el.appendChild(btn);
   }
   el.querySelectorAll('.etag:not([data-bound])').forEach(span=>{
     span.setAttribute('data-bound','1');
-    span.addEventListener('click',()=>{activeTag=span.dataset.tag;renderTagBar();showStatic();renderStatic();});
+    span.addEventListener('click',()=>{clearLookupState();activeTag=span.dataset.tag;renderTagBar();showStatic();renderStatic();});
   });
 }
 
 /* ── DATE LOOKUP ── */
-function doDateLookup(){
-  const dp=document.getElementById('dp');if(!dp.value)return;
-  const parts=dp.value.split('-');
-  const months=['','January','February','March','April','May','June','July','August','September','October','November','December'];
-  const dateStr=months[parseInt(parts[1])]+' '+parseInt(parts[2])+', '+parts[0];
-  const matches=E.filter(e=>e.sort===dp.value);
-  const el=document.getElementById('static');
-  if(currentView!=='timeline')switchView('timeline');
-  if(matches.length){
-    let html=`<div class="dayhead"><div class="daybig">${parseInt(parts[2])}</div><div><div class="daydate">${dateStr}</div>
-      <button class="backbtn" onclick="showStatic();renderStatic();">← Back</button></div></div>`;
-    html+=`<p style="font-family:'JetBrains Mono',monospace;font-size:.62rem;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin-bottom:1rem;font-weight:600;">${matches.length} ${matches.length===1?'entry':'entries'}</p>`;
-    matches.forEach(e=>{html+=buildEntry(e);});
-    el.innerHTML=html;
-    el.querySelectorAll('.etag').forEach(s=>{s.addEventListener('click',()=>{activeTag=s.dataset.tag;renderTagBar();showStatic();renderStatic();});});
-    window.scrollTo({top:0,behavior:'smooth'});
-  } else {
-    const allDates=E.map(e=>e.sort).filter((v,i,a)=>a.indexOf(v)===i).sort();
-    let before='',after='';
-    for(const d of allDates){if(d<=dp.value)before=d;if(d>=dp.value&&!after)after=d;}
-    const nearby=E.filter(e=>e.sort===before||e.sort===after);
-    let html=`<div class="dayhead"><div class="daybig">${parseInt(parts[2])}</div><div><div class="daydate">${dateStr}</div>
-      <button class="backbtn" onclick="showStatic();renderStatic();">← Back</button></div></div>`;
-    html+=`<p style="font-size:.82rem;color:var(--dim);margin-bottom:1.2rem;">No entries for this date. Showing nearest:</p>`;
-    nearby.forEach(e=>{html+=buildEntry(e);});
-    el.innerHTML=html;window.scrollTo({top:0,behavior:'smooth'});
-  }
+const timelineDateFormatters={long:new Intl.DateTimeFormat('en-US',{dateStyle:'long',timeZone:'UTC'}),medium:new Intl.DateTimeFormat('en-US',{dateStyle:'medium',timeZone:'UTC'})};
+function formatTimelineDate(date,style='long'){
+  return timelineDateFormatters[style].format(new Date(date+'T00:00:00Z'));
 }
-
-function doQueryLookup(q){
+function clearLookupState(){
+  srch='';topicRegex=null;pastWeekOnly=false;activeDate='';activeShortcut='';
+  document.getElementById('SI').value='';document.getElementById('dp').value='';
+  document.querySelectorAll('.qb').forEach(b=>{b.classList.remove('on');if(b.dataset.q||b.id==='qbPastWeek')b.setAttribute('aria-pressed','false');});
+}
+function refreshLookupView(){
+  if(currentView!=='timeline')switchView('timeline');
+  else{renderYearTabs();renderTagBar();showStatic();renderStatic();}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function doDateLookup(date=document.getElementById('dp').value){
+  const dp=document.getElementById('dp');
+  const parsed=new Date(date+'T00:00:00Z');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(parsed.getTime())||parsed.toISOString().slice(0,10)!==date){
+    if(dp.value===''){dp.setCustomValidity('Choose a date to look up.');dp.reportValidity();}
+    return;
+  }
+  dp.setCustomValidity('');
+  resetFilters();
+  activeDate=date;activeYear=YEARS.includes(date.slice(0,4))?date.slice(0,4):'all';
+  dp.value=date;
+  refreshLookupView();
+}
+function doQueryLookup(q,button=null){
   if(!q||typeof q!=='string')return;
   resetFilters();
-  document.getElementById('SI').value=q;srch=q.toLowerCase();
-  if(currentView!=='timeline')switchView('timeline');
-  else{renderTagBar();showStatic();renderStatic();}
-  window.scrollTo({top:0,behavior:'smooth'});
+  if(button){
+    activeShortcut=q;
+    button.classList.add('on');button.setAttribute('aria-pressed','true');
+  }
+  if(q==='iran-war-2026'){
+    activeYear=button?.dataset.year||'2026';
+    // Search across the tagged conflict, including diplomacy, sanctions and war powers, not just 'strike'.
+    topicRegex=/\biran(?:ian)?\b|\btehran\b|\bhormuz\b|roaring lion|epic fury/i;
+  }else{
+    document.getElementById('SI').value=q;srch=q.toLowerCase();
+  }
+  refreshLookupView();
 }
 
 function doAsk(){
@@ -222823,8 +222914,7 @@ function jumpToHash(){
   if(viewMap[hash]){switchView(viewMap[hash]);return;}
   // Entry-level permalink
   if(currentView!=='timeline')switchView('timeline');
-  activeEra='all';activeYear='all';activeTag='all';sigOnly=false;gpOnly=false;srch='';
-  document.getElementById('SI').value='';
+  resetFilters();
   currentFiltered=filtered();
   const match=E.find(e=>(e.current_id||e.legacy_id)===hash||e.sort+'_'+e._idx===hash);
   if(!match)return;
@@ -222851,33 +222941,55 @@ function jumpToHash(){
 /* ── TIMELINE BAR ── */
 function buildTimelinePips(){
   const track=document.getElementById('tlTrack');
-  const majorEvents=E.filter(e=>e.hi&&e.era!=='formation');
-  if(!majorEvents.length){track.innerHTML='';return;}
-  const minDate=new Date('2015-06-16').getTime();
-  const maxDate=Math.max(...E.map(e=>new Date(e.sort).getTime()));
-  const range=maxDate-minDate;
-  // Year labels
+  const latest=document.getElementById('tlLatest');
+  const rangeLabel=document.getElementById('tlRange');
+  const days=new Map();
+  for(const e of E){
+    const day=days.get(e.sort);
+    if(day){day.count++;day.major||=Boolean(e.hi);}
+    else days.set(e.sort,{count:1,major:Boolean(e.hi)});
+  }
+  const dates=[...days.keys()].sort();
+  if(!dates.length){track.innerHTML='';latest.hidden=true;return;}
+  const newest=dates.at(-1);
+  const start=dates.find(date=>date>='2015-06-16')||dates[0];
+  const minDate=Date.parse(start),maxDate=Date.parse(newest);
+  const range=Math.max(1,maxDate-minDate);
+  rangeLabel.textContent=start.slice(0,4);
+  latest.hidden=false;
+  latest.textContent='Latest: '+formatTimelineDate(newest,'medium');
+  latest.title='Most recent recorded entry date; this does not imply complete coverage';
+  latest.onclick=()=>doDateLookup(newest);
   let html='';
-  const startYr=new Date(minDate).getFullYear();const endYr=new Date(maxDate).getFullYear();for(let yr=startYr;yr<=endYr;yr++){
-    const pct=((new Date(yr+'-01-01').getTime()-minDate)/range)*100;
+  for(let yr=Number(start.slice(0,4))+1;yr<=Number(newest.slice(0,4));yr++){
+    const pct=(Date.parse(yr+'-01-01')-minDate)/range*100;
     html+=`<span class="tl-label" style="left:${pct}%">${yr}</span>`;
   }
-  // Major event pips - note: date string in onclick is already safe (YYYY-MM-DD format), tooltip text is text content only
-  majorEvents.forEach(e=>{
-    const d=new Date(e.sort).getTime();
-    const pct=((d-minDate)/range)*100;
-    if(pct<0||pct>100)return;
-    // innerHTML needed here for styling; date string properly escaped for onclick attribute
-    html+=`<div class="tl-pip major" style="left:${pct}%" onclick="doQueryLookup('${escapeAttr(e.sort)}')"><div class="tl-tip">${escapeHTML(e.date)}: ${escapeHTML(e.text.slice(0,60))}...</div></div>`;
-  });
+  for(const date of dates){
+    if(date<start)continue;
+    const pct=(Date.parse(date)-minDate)/range*100;
+    const {count,major}=days.get(date);
+    html+=`<span class="tl-pip${major?' major':''}${pct<30?' early':''}" style="left:${pct}%" data-date="${escapeAttr(date)}"><span class="tl-tip">${escapeHTML(formatTimelineDate(date,'medium'))}: ${count} ${count===1?'entry':'entries'}</span></span>`;
+  }
   track.innerHTML=html;
+  const shown=dates.filter(date=>date>=start).map(date=>[date,Date.parse(date)]);
+  track.onclick=event=>{
+    const marker=event.target.closest('[data-date]');
+    if(marker){doDateLookup(marker.dataset.date);return;}
+    const rect=track.getBoundingClientRect();
+    if(!rect.width)return;
+    const target=minDate+Math.min(1,Math.max(0,(event.clientX-rect.left)/rect.width))*range;
+    const nearest=shown.reduce((best,day)=>Math.abs(day[1]-target)<Math.abs(best[1]-target)?day:best,shown[0]);
+    doDateLookup(nearest[0]);
+  };
 }
 
 function toggleTimeline(){
   const bar=document.getElementById('timelineBar');
   const btn=document.getElementById('tlToggle');
-  if(bar.style.height==='0px'){bar.style.height='';bar.style.padding='';btn.textContent='Hide';}
-  else{bar.style.height='0px';bar.style.padding='0';btn.textContent='Show Timeline';}
+  const collapsed=bar.classList.toggle('is-collapsed');
+  btn.textContent=collapsed?'Show Timeline':'Hide';
+  btn.setAttribute('aria-expanded',String(!collapsed));
 }
 
 /* ── INIT ── */
@@ -222893,39 +223005,40 @@ document.addEventListener('DOMContentLoaded',()=>{
   });
   document.getElementById('bAll').addEventListener('click',()=>{sigOnly=false;gpOnly=false;document.getElementById('bAll').classList.add('on');document.getElementById('bHigh').classList.remove('on');document.getElementById('bGP').classList.remove('on');if(currentView!=='timeline')switchView('timeline');else renderStatic();});
   document.getElementById('bHigh').addEventListener('click',()=>{sigOnly=!sigOnly;gpOnly=false;document.getElementById('bHigh').classList.toggle('on',sigOnly);document.getElementById('bAll').classList.toggle('on',!sigOnly);document.getElementById('bGP').classList.remove('on');if(currentView!=='timeline')switchView('timeline');else renderStatic();});
-  // Past Week — wired to the qbs button in the timeline datebar
-document.getElementById('qbPastWeek')?.addEventListener('click',()=>{
-  pastWeekOnly=!pastWeekOnly;
-  // When toggling Past Week ON, reset other filters so the result is "what's happened in the last 7 days, full stop"
-  if(pastWeekOnly){
-    activeEra='all';activeYear='all';activeTag='all';srch='';topicRegex=null;
-    const _si=document.getElementById('SI');if(_si)_si.value='';
-    document.querySelectorAll('.qb').forEach(b=>{if(b.id!=='qbPastWeek')b.classList.remove('on');});
-  }
-  document.getElementById('qbPastWeek').classList.toggle('on',pastWeekOnly);
-  if(pastWeekOnly){
-    showStatic();renderStatic();
-    document.querySelectorAll('.navtab').forEach(t=>t.classList.remove('on'));
-    const tlTab=document.querySelector('.navtab[data-view="timeline"]');
-    if(tlTab)tlTab.classList.add('on');
-  }else{
-    renderTagBar();renderStatic();
-  }
-});
-
-document.getElementById('bGP').addEventListener('click',()=>{gpOnly=!gpOnly;sigOnly=false;document.getElementById('bGP').classList.toggle('on',gpOnly);document.getElementById('bAll').classList.toggle('on',!gpOnly);document.getElementById('bHigh').classList.remove('on');if(currentView!=='timeline')switchView('timeline');else renderStatic();});
-  document.getElementById('SI').addEventListener('input',debounce(ev=>{srch=ev.target.value.toLowerCase();if(currentView==='timeline'){renderTagBar();showStatic();renderStatic();}},200));
-  document.getElementById('SI').addEventListener('keydown',ev=>{
-    if(ev.key==='Enter'){if(currentView!=='timeline')switchView('timeline');renderTagBar();showStatic();renderStatic();}
-    if(ev.key==='Escape'){ev.target.value='';srch='';if(currentView==='timeline'){renderTagBar();showStatic();renderStatic();}}
+    // Past Week starts from an unfiltered timeline; toggling it off restores all dates.
+  const pastWeek=document.getElementById('qbPastWeek');
+  pastWeek.addEventListener('click',()=>{
+    const enable=!pastWeekOnly;
+    if(enable){openPastWeekTimeline();return;}
+    resetFilters();refreshLookupView();
   });
-  document.getElementById('lbtn').addEventListener('click',doDateLookup);
-  document.getElementById('dp').addEventListener('keydown',ev=>{if(ev.key==='Enter')doDateLookup();});
-  document.querySelectorAll('.qb').forEach(btn=>btn.addEventListener('click',()=>{
-  // Skip buttons without a data-q (e.g. qbPastWeek, which is wired separately as a filter toggle)
-  if(!btn.dataset.q)return;
-  document.getElementById('SI').value='';srch='';doQueryLookup(btn.dataset.q);
-}));
+  const search=document.getElementById('SI');
+  function commitSearch(){
+    const query=search.value.trim().toLowerCase();
+    if(query===srch&&!activeShortcut&&!activeDate&&!pastWeekOnly)return;
+    if(activeDate||activeShortcut||pastWeekOnly){resetFilters();search.value=query;}
+    srch=query;
+    if(currentView==='timeline'){renderTagBar();showStatic();renderStatic();}
+  }
+  search.addEventListener('input',debounce(()=>{if(search.value.trim().toLowerCase()!==srch)commitSearch();},200));
+  search.addEventListener('keydown',ev=>{
+    if(ev.key==='Enter'){
+      if(search.value.trim()||srch)commitSearch();
+      if(currentView!=='timeline')switchView('timeline');
+    }
+    if(ev.key==='Escape'){search.value='';commitSearch();}
+  });
+  const datePicker=document.getElementById('dp');
+  datePicker.addEventListener('input',()=>datePicker.setCustomValidity(''));
+  document.getElementById('lbtn').addEventListener('click',()=>doDateLookup());
+  datePicker.addEventListener('keydown',ev=>{if(ev.key==='Enter'){ev.preventDefault();doDateLookup();}});
+  document.querySelectorAll('.qb[data-q]').forEach(btn=>{
+    btn.setAttribute('aria-pressed','false');
+    btn.addEventListener('click',()=>doQueryLookup(btn.dataset.q,btn));
+  });
+  pastWeek.setAttribute('aria-pressed','false');
+  document.getElementById('bGP').addEventListener('click',()=>{gpOnly=!gpOnly;sigOnly=false;document.getElementById('bGP').classList.toggle('on',gpOnly);document.getElementById('bAll').classList.toggle('on',!gpOnly);document.getElementById('bHigh').classList.remove('on');if(currentView!=='timeline')switchView('timeline');else renderStatic();});
+
   document.getElementById('apbtn').addEventListener('click',doAsk);
   document.getElementById('aq').addEventListener('keydown',ev=>{if(ev.key==='Enter'&&(ev.ctrlKey||ev.metaKey))doAsk();});
   // Infinite scroll
@@ -222968,13 +223081,14 @@ function _firstSentenceShort(text, maxLen){
 function openPastWeekTimeline(){
   resetFilters();
   pastWeekOnly=true;
-  const qb=document.getElementById('qbPastWeek');if(qb)qb.classList.add('on');
+  const qb=document.getElementById('qbPastWeek');if(qb){qb.classList.add('on');qb.setAttribute('aria-pressed','true');}
   switchView('timeline');
 }
 
 function renderWeekCard(){
   const cutoff=getWeekCutoff();
-  const recent=E.filter(e=>(e.sort||'')>=cutoff).sort((a,b)=>(b.sort||'').localeCompare(a.sort||''));
+  const today=getTodayISO();
+  const recent=E.filter(e=>(e.sort||'')>=cutoff&&e.sort<=today).sort((a,b)=>(b.sort||'').localeCompare(a.sort||''));
   const list=document.getElementById('weekList');
   const intro=document.getElementById('weekIntro');
   if(!list||!intro)return;
@@ -223068,14 +223182,78 @@ if(document.getElementById('weekCard')){renderWeekCard();}
 <div id="statsView" class="folderview" style="max-width:960px;margin:0 auto;">
   <div class="fv-header">
     <h2>By The Numbers</h2>
-    <p style="color:var(--dim);font-size:.78rem;margin-top:.3rem;">Term-by-term comparison · sourced where possible · honest about what we don't know</p>
+    <p style="color:var(--dim);font-size:.78rem;margin-top:.3rem;">Latest verified figures and dated historical comparisons</p>
   </div>
   <div style="padding:0 1.2rem 2rem;font-size:.9rem;line-height:1.7;color:#333;">
 
+
+    <section id="statsCurrent20261203" aria-labelledby="statsCurrentHeading">
+      <style>
+        #statsCurrent20261203 .stats-current-table{width:100%;border-collapse:collapse;font-size:.81rem;}
+        #statsCurrent20261203 .stats-current-table th,#statsCurrent20261203 .stats-current-table td{padding:.55rem .65rem;border:1px solid #dbe3ec;text-align:left;vertical-align:top;}
+        #statsCurrent20261203 .stats-current-table thead{background:#0d1b2a;color:white;}
+        #statsCurrent20261203 .stats-current-table tbody tr:nth-child(even){background:#f4f7fb;}
+        #statsCurrent20261203 .stats-current-table small{font-size:.74rem;}
+        #statsHistorical20261203 summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;}
+        @media(max-width:650px){
+          #statsCurrent20261203 .stats-current-table th,#statsCurrent20261203 .stats-current-table td{padding:.42rem .45rem;}
+          #statsCurrent20261203 .stats-current-table{min-width:570px;}
+        }
+      </style>
+      <h3 id="statsCurrentHeading" style="margin:1rem 0 .4rem;color:var(--blue);font-size:1.2rem;">Current snapshot · December 3, 2026</h3>
+      <p style="margin:0 0 .8rem;">December 3 is the review date, not the observation date for every statistic. Each row gives its source period and distinguishes published counts, estimates, surveys and projections. Changes during a presidency do not by themselves establish what caused them.</p>
+      <p id="statsCanonicalTotal" style="padding:.7rem .9rem;background:#eaf2fa;border-radius:6px;margin:0 0 .85rem;">Archive counts appear when the timeline data loads. See the <a href="quality/index.html">Quality dashboard</a> for canonical totals and review status.</p>
+      <div tabindex="0" role="region" aria-label="Current statistics, horizontally scrollable if needed" style="overflow-x:auto;margin-bottom:1rem;">
+        <table class="stats-current-table">
+          <thead><tr><th scope="col">Metric</th><th scope="col">Value / evidence</th><th scope="col">Source period</th><th scope="col">Context / source</th></tr></thead>
+          <tbody>
+        <tr><th scope="row">Trump personal net worth</th><td><strong>$6.1 billion</strong><br><small>Estimate</small></td><td>November 30, 2026</td><td>Forbes estimate, not audited wealth, income received or profit from office.<br><small><a href="https://www.forbes.com/sites/danalexander/2026/11/30/trumps-net-worth-falls-nearly-300-million-as-crypto-ventures-falter/">Forbes valuation</a></small></td></tr>
+        <tr><th scope="row">U.S. unemployment</th><td><strong>4.1%</strong><br><small>Published data</small></td><td>October 2026</td><td>Seasonally adjusted. The November report is scheduled for December 4.<br><small><a href="https://www.bls.gov/news.release/archives/empsit_11062026.htm">BLS Employment Situation</a></small></td></tr>
+        <tr><th scope="row">Manufacturing payrolls</th><td><strong>12.681 million</strong><br><small>Published data</small></td><td>October 2026</td><td>Seasonally adjusted; up 19,000 from September and 8,000 from January 2025 (12.673 million) in the inspected BLS series. Payrolls are not a measure of how many jobs a policy caused.<br><small><a href="https://www.bls.gov/news.release/archives/empsit_11062026.htm">BLS table B-1</a> · <a href="https://fred.stlouisfed.org/series/MANEMP">BLS via FRED</a></small></td></tr>
+        <tr><th scope="row">Federal government payrolls</th><td><strong>2.677 million</strong><br><small>Published data</small></td><td>October 2026</td><td>Seasonally adjusted; 333,000 below January 2025 (3.010 million) in the same BLS series. This is a net payroll change, not a count of people fired or a dollar savings estimate.<br><small><a href="https://fred.stlouisfed.org/series/CES9091000001">BLS via FRED</a> · <a href="https://data.opm.gov/resources/data-sources">OPM release and scope</a></small></td></tr>
+        <tr><th scope="row">Consumer prices (CPI-U)</th><td><strong>+0.4% month over month</strong><br><small>Published data</small></td><td>October 2026</td><td>Seasonally adjusted; core CPI rose 0.3% on the month. BLS did not publish October headline or core year-over-year CPI because October 2025 readings were missing during the shutdown.<br><small><a href="https://www.bls.gov/news.release/archives/cpi_11102026.htm">BLS CPI</a></small></td></tr>
+        <tr><th scope="row">Consumer prices (PCE)</th><td><strong>+3.8% year over year</strong><br><small>Published data</small></td><td>October 2026; released November 25</td><td>BEA's separate PCE measure; core PCE was up 3.3% year over year. Not CPI.<br><small><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026">BEA Personal Income and Outlays</a></small></td></tr>
+        <tr><th scope="row">Producer prices (PPI)</th><td><strong>+6.5% year over year</strong><br><small>Published data</small></td><td>October 2026; released November 13</td><td>Final-demand producer prices, not household inflation.<br><small><a href="https://www.bls.gov/news.release/archives/ppi_11132026.htm">BLS Producer Price Index</a></small></td></tr>
+        <tr><th scope="row">U.S. regular gasoline</th><td><strong>$3.505 per gallon</strong><br><small>Published data</small></td><td>November 30, 2026</td><td>EIA national weekly all-formulations regular price; $3.642 a week earlier. Not a same-series comparison to the older AAA snapshot below.<br><small><a href="https://www.eia.gov/petroleum/gasdiesel/">EIA Gasoline and Diesel Fuel Update</a> · <a href="https://fred.stlouisfed.org/series/GASREGW">EIA weekly series via FRED</a></small></td></tr>
+        <tr><th scope="row">WTI / Brent crude spot</th><td><strong>$86.72 / $98.28 per barrel</strong><br><small>Published data</small></td><td>December 1, 2026</td><td>EIA Cushing WTI and Europe Brent spot prices; not futures settlement prices.<br><small><a href="https://fred.stlouisfed.org/series/DCOILWTICO">EIA WTI via FRED</a> · <a href="https://fred.stlouisfed.org/series/DCOILBRENTEU">EIA Brent via FRED</a></small></td></tr>
+        <tr><th scope="row">Strategic Petroleum Reserve</th><td><strong>270.458 million barrels</strong><br><small>Published data</small></td><td>Week ending November 27, 2026</td><td>EIA end-of-week inventory; 273.465 million barrels the previous week. Not empty; inventory alone is not a shortage or depletion forecast.<br><small><a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&amp;s=WCSSTUS1&amp;f=W">EIA SPR weekly history</a></small></td></tr>
+        <tr><th scope="row">U.S. 30-year fixed mortgage</th><td><strong>7.21%</strong><br><small>Survey</small></td><td>November 25, 2026</td><td>Freddie Mac national application-based benchmark; not an individual loan quote.<br><small><a href="https://www.freddiemac.com/pmms/pmms_archives">Freddie Mac PMMS archive</a></small></td></tr>
+        <tr><th scope="row">S&amp;P 500 / Dow / Nasdaq Composite</th><td><strong>7,401.26 / 51,257.32 / 24,689.01</strong><br><small>Published data</small></td><td>December 2, 2026 close</td><td>Price-index levels, not total returns or a measure of typical household wealth.<br><small><a href="https://fred.stlouisfed.org/series/SP500">S&amp;P 500</a> · <a href="https://fred.stlouisfed.org/series/DJIA">Dow</a> · <a href="https://fred.stlouisfed.org/series/NASDAQCOM">Nasdaq Composite</a></small></td></tr>
+        <tr><th scope="row">Consumer sentiment</th><td><strong>51.5 index points</strong><br><small>Survey</small></td><td>Final November 2026</td><td>October final was 48.0. November interviews ran October 20–November 16.<br><small><a href="https://www.sca.isr.umich.edu/?os=__">University of Michigan Surveys of Consumers</a></small></td></tr>
+        <tr><th scope="row">Gross federal debt</th><td><strong>$40.85 trillion</strong><br><small>Published data</small></td><td>December 1, 2026</td><td>Includes debt held by the public and intragovernmental holdings; up $4.64 trillion from January 17, 2025, the last Treasury observation before inauguration. This is not the yearly deficit and is not attributable to one decision.<br><small><a href="https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/">Treasury Debt to the Penny</a> · <a href="https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:in:(2025-01-17,2026-12-01)">Dated Treasury API observations</a></small></td></tr>
+        <tr><th scope="row">Tariff burden</th><td><strong>About $970 per tax unit in 2027</strong><br><small>Projection</small></td><td>Tax Policy Center model, November 25, 2026</td><td>Average estimated 2027 burden under the modeled policies, not a measured bill. Estimated average federal tax rate rises 0.8 percentage points in bottom quintile versus 0.6 in top quintile. A separate Yale tracker has a different method and scenarios.<br><small><a href="https://taxpolicycenter.org/features/tracking-trump-tariffs">Tax Policy Center model</a> · <a href="https://budgetlab.yale.edu/research/state-us-tariffs">Yale Budget Lab November 25 update</a></small></td></tr>
+        <tr><th scope="row">Executive orders, second term</th><td><strong>294 published</strong><br><small>Register count</small></td><td>Publication cutoff December 3, 2026</td><td>Federal Register document count for Trump-signed executive orders published since January 20, 2025; excludes proclamations, memoranda and signed orders not yet published.<br><small><a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpresident%5D=donald-trump&amp;conditions%5Bpresidential_document_type%5D=executive_order&amp;conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-20&amp;conditions%5Bpublication_date%5D%5Blte%5D=2026-12-03&amp;per_page=1&amp;order=newest">Federal Register query</a></small></td></tr>
+        <tr><th scope="row">Senior staff turnover</th><td><strong>59%</strong><br><small>Tracker count</small></td><td>November 6, 2026</td><td>Brookings A-Team measure, not Cabinet turnover or an annual rate.<br><small><a href="https://www.brookings.edu/articles/tracking-turnover-in-the-second-trump-administration/">Brookings staffing tracker</a></small></td></tr>
+        <tr><th scope="row">Trump job approval</th><td><strong>32% approve / 66% disapprove; 41% approve in a separate poll</strong><br><small>Survey</small></td><td>November 13–16 and November 20–23, 2026</td><td>Reuters/Ipsos sampled U.S. adults (1,521); Harvard CAPS/Harris sampled registered voters (2,150). Different samples and methods; neither number is a term average.<br><small><a href="https://www.ipsos.com/en-us/democrats-optimistic-republicans-discouraged-after-2026-midterms">Reuters/Ipsos release</a> · <a href="https://harvardharrispoll.com/key-results-november-2026/">Harvard CAPS/Harris results</a></small></td></tr>
+        <tr><th scope="row">Federal court confirmations</th><td><strong>65 confirmation rows</strong><br><small>Listing count</small></td><td>U.S. Courts listing updated December 2, 2026</td><td>12 appeals, 49 Article III district, one International Trade, two Federal Claims and one Virgin Islands territorial district court. Counts confirmations, not unique people or commissions; one person appears in two separate confirmation rows.<br><small><a href="https://www.uscourts.gov/data-news/judicial-vacancies/confirmation-listing">Administrative Office of the U.S. Courts</a></small></td></tr>
+        <tr><th scope="row">Legal challenges to administration actions</th><td><strong>1,014 tracked cases</strong><br><small>Tracker count</small></td><td>December 2, 2026</td><td>Just Security's tracker excludes appeals as separate cases and counts only selected representative cases in some categories. This is not the entire federal docket or a count of final rulings.<br><small><a href="https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/">Just Security tracker and counting method</a></small></td></tr>
+        <tr><th scope="row">Trump clemency, second term</th><td><strong>143 pardons and 29 commutations in individually numbered groups</strong><br><small>Listing count</small></td><td>DOJ list updated November 23, 2026</td><td>Counted the named grant groups as labeled by DOJ, including amended groups once. Excludes the separately listed January 6 and alternate-elector proclamations; not an all-grants or unique-recipient total.<br><small><a href="https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present">DOJ clemency grants list</a></small></td></tr>
+        <tr><th scope="row">Iran war U.S. military costs</th><td><strong>$48.3 billion</strong><br><small>Official estimate</small></td><td>Through November 13, 2026; reported at November 19 hearing</td><td>Pentagon estimate for operations and equipment/munitions replacement, excluding damage to U.S. facilities. Not final, independently audited costs or a count of all public spending.<br><small><a href="https://abcnews.com/amp/US/wireStory/iran-war-costs-surpass-48b-lawmakers-demand-unreleased-138299529">AP reporting on Senate testimony</a></small></td></tr>
+        <tr><th scope="row">Iran war-related U.S. military casualties</th><td><strong>23 deaths and 865 wounded in October snapshot; later category update below</strong><br><small>Dated official figures</small></td><td>October 29, 2026; separate November 30 category</td><td>Stars and Stripes reported October's two-category Defense Casualty Analysis System tally. The official November 30 Overseas Operations category separately lists 8 deaths (4 hostile and 4 non-hostile). Do not add 8 to the October total; the timeframes overlap, and a matched later combined count is not shown here.<br><small><a href="https://www.stripes.com/theaters/middle_east/2026-10-29/pentagon-iran-war-troops-deaths-23299434.html">Stars and Stripes, October tally</a> · <a href="https://dcas.dmdc.osd.mil/dcas/app/conflictCasualties/oo/deaths">DCAS, Overseas Operations</a> · <a href="https://dcas.dmdc.osd.mil/dcas/conflictCasualties/oefu">DCAS, Operation Epic Fury</a></small></td></tr>
+        <tr><th scope="row">ICE detention</th><td><strong>65,765 in custody; 70.6% without a criminal conviction</strong><br><small>Dated tracker snapshot</small></td><td>July 11, 2026</td><td>Latest comparable TRAC national breakdown verified here, not a December count. Criminal conviction is different from pending charges; detention is a point-in-time stock, not removals or self-departures.<br><small><a href="https://www.tracreports.org/immigration/quickfacts/detention.html">TRAC ICE detention data</a></small></td></tr>
+        <tr><th scope="row">Carroll civil judgments</th><td><strong>$5 million award left in place; $83.3 million award separately disputed</strong><br><small>Court records</small></td><td>Dockets checked December 3, 2026</td><td>Supreme Court denied review of the $5 million case. The $83.3 million case is separate, with petitions distributed for the December 4 conference; distribution is not a ruling or a finding on payment.<br><small><a href="https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-573.html">Supreme Court $5 million case</a> · <a href="https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-141.html">Supreme Court $83.3 million case</a></small></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:.3rem 0 1.2rem;">Where this snapshot has no verified replacement (including a matched current casualty rollup, a comparable national removals total, current government-property visit totals, and complete self-dealing or watchdog tallies), older figures below are not presented as today's answers.</p>
+    </section>
+    <script>
+    document.addEventListener('DOMContentLoaded',()=>{
+      const total=document.getElementById('statsCanonicalTotal');
+      if(!total||!Array.isArray(E))return;
+      const count=E.length.toLocaleString('en-US');
+      const latest=E.reduce((max,entry)=>entry.sort>max?entry.sort:max,'');
+      const qualifier=CURRENT_LAYER_META.version?' in this timeline release':' loaded from the available baseline';
+      total.firstChild.textContent=count+' active entries'+qualifier+(latest?' · newest dated entry '+latest:'')+'. See the ';
+    });
+    </script>
+    <details id="statsHistorical20261203" style="border:1px solid #dbe3ec;border-radius:8px;padding:1rem 1.1rem;">
+      <summary style="cursor:pointer;font-weight:700;color:var(--blue);">Historical comparisons and earlier snapshots</summary>
+      <p style="margin:.65rem 0;">Preserved for comparison. These are the prior edition's figures and context, not refreshed totals. Where figures conflict with the current table, use the newer dated source for its specific measure. Earlier scopes and methods may differ.</p>
     <!-- DISCLAIMER -->
     <div style="background:linear-gradient(135deg,#fff8e1,#fffaf0);border:2px solid #f9a825;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.6rem;">
       <p style="margin:0;font-size:.82rem;line-height:1.6;color:#5a4500;">
-        <strong>How to read this page.</strong> Every number below is labeled with a status badge. <span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#d4edda;color:#155724;border-radius:3px;font-weight:700;">VERIFIED</span> means the number is on the public record (court ruling, official disclosure, agency report, congressional record). <span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#fff3cd;color:#856404;border-radius:3px;font-weight:700;">ESTIMATE</span> means it's a reputable third-party guess (Forbes, Bloomberg, Tax Foundation, CBO) — the actual number may differ. <span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#e2e3e5;color:#383d41;border-radius:3px;font-weight:700;">PROJECTION</span> means it's a forecast for an ongoing term that hasn't finished. Where presidents inherit conditions (economy, debt, unemployment), we say so. We don't pretend a president caused a number just because it happened on their watch. We don't hide the numbers Trump's supporters point to either.
+        <strong>How to read this page.</strong> These are legacy tables. Original status badges do not imply that every number was independently revalidated in this update. <span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#d4edda;color:#155724;border-radius:3px;font-weight:700;">VERIFIED</span> means the number is on the public record (court ruling, official disclosure, agency report, congressional record). <span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#fff3cd;color:#856404;border-radius:3px;font-weight:700;">ESTIMATE</span> means it's a reputable third-party guess (Forbes, Bloomberg, Tax Foundation, CBO) — the actual number may differ. <span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#e2e3e5;color:#383d41;border-radius:3px;font-weight:700;">PROJECTION</span> means it's a forecast for an ongoing term that hasn't finished. Where presidents inherit conditions (economy, debt, unemployment), we say so. We don't pretend a president caused a number just because it happened on their watch. We don't hide the numbers Trump's supporters point to either.
       </p>
     </div>
 
@@ -223099,13 +223277,13 @@ if(document.getElementById('weekCard')){renderWeekCard();}
           <tr><td style="padding:.5rem;border:1px solid #ddd;">Jan 2021 (left office)</td><td style="padding:.5rem;border:1px solid #ddd;"><strong>~$2.4B</strong></td><td style="padding:.5rem;border:1px solid #ddd;"><span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#fff3cd;color:#856404;border-radius:3px;font-weight:700;">ESTIMATE</span></td><td style="padding:.5rem;border:1px solid #ddd;">COVID hit hotels, DC hotel sold, brand value dropped</td></tr>
           <tr><td style="padding:.5rem;border:1px solid #ddd;">March 2024 (DJT IPO)</td><td style="padding:.5rem;border:1px solid #ddd;"><strong>~$7.5B peak</strong> (briefly)</td><td style="padding:.5rem;border:1px solid #ddd;"><span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#fff3cd;color:#856404;border-radius:3px;font-weight:700;">ESTIMATE</span></td><td style="padding:.5rem;border:1px solid #ddd;">Truth Social (DJT) merger — paper wealth, lockup restricted</td></tr>
           <tr><td style="padding:.5rem;border:1px solid #ddd;">Jan 2025 (took office, T2)</td><td style="padding:.5rem;border:1px solid #ddd;"><strong>~$5.5B</strong></td><td style="padding:.5rem;border:1px solid #ddd;"><span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#fff3cd;color:#856404;border-radius:3px;font-weight:700;">ESTIMATE</span></td><td style="padding:.5rem;border:1px solid #ddd;">DJT stock cooled; lockup expired October 2024</td></tr>
-          <tr style="background:#fff8e1;"><td style="padding:.5rem;border:1px solid #ddd;"><strong>May 2026 (current)</strong></td><td style="padding:.5rem;border:1px solid #ddd;"><strong>~$6–8B</strong> range</td><td style="padding:.5rem;border:1px solid #ddd;"><span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#fff3cd;color:#856404;border-radius:3px;font-weight:700;">ESTIMATE</span></td><td style="padding:.5rem;border:1px solid #ddd;">Range reflects $TRUMP memecoin, World Liberty Financial, Gulf state deals — most not yet booked at fair value</td></tr>
+          <tr style="background:#fff8e1;"><td style="padding:.5rem;border:1px solid #ddd;"><strong>May 2026 (historical estimate)</strong></td><td style="padding:.5rem;border:1px solid #ddd;"><strong>~$6–8B</strong> range</td><td style="padding:.5rem;border:1px solid #ddd;"><span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#fff3cd;color:#856404;border-radius:3px;font-weight:700;">ESTIMATE</span></td><td style="padding:.5rem;border:1px solid #ddd;">Range reflects $TRUMP memecoin, World Liberty Financial, Gulf state deals — most not yet booked at fair value</td></tr>
         </tbody>
       </table>
     </div>
 
     <p style="background:#f8f9fa;border-left:4px solid #6c757d;padding:.7rem 1rem;font-size:.78rem;color:#444;margin:1rem 0 1.6rem;font-style:italic;">
-      <strong>The Marianne caveat:</strong> Trump came in with somewhere around $3.5B (Forbes) or $10B (Trump's own claim). He's now estimated at $6-8B. Whether that means he made money in office, gained from external markets, or simply re-valued opaque assets is impossible to say without the tax returns he refuses to release. The DJT stock pump and the crypto launches happened during the political career. Every estimate above could be off by a billion in either direction — Forbes admits this. Take all "billionaire" numbers with that grain of salt.
+      <strong>The Marianne caveat:</strong> Trump came in with somewhere around $3.5B (Forbes) or $10B (Trump's own claim). The May 2026 table estimated $6–8B. Whether that means he made money in office, gained from external markets, or simply re-valued opaque assets is impossible to say without the tax returns he refuses to release. The DJT stock pump and the crypto launches happened during the political career. Every estimate above could be off by a billion in either direction — Forbes admits this. Take all "billionaire" numbers with that grain of salt.
     </p>
 
     <!-- TERM BY TERM -->
@@ -223163,7 +223341,7 @@ if(document.getElementById('weekCard')){renderWeekCard();}
     </div>
 
     <!-- WARTIME ECONOMY SNAPSHOT -->
-    <h3 style="margin:2rem 0 .8rem;color:#222;font-size:1.1rem;border-bottom:2px solid var(--c);padding-bottom:.3rem;">⚡ Wartime Economy Snapshot — Week of May 9–16, 2026</h3>
+    <h3 style="margin:2rem 0 .8rem;color:#222;font-size:1.1rem;border-bottom:2px solid var(--c);padding-bottom:.3rem;">⚡ Wartime Economy Snapshot — May 2026</h3>
     <p style="font-size:.82rem;color:#555;margin-bottom:1rem;">The Iran war began February 28, 2026. These are the data points the week of May 9–16 made unavoidable. All <span style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.55rem;padding:.1rem .4rem;background:#d4edda;color:#155724;border-radius:3px;font-weight:700;">VERIFIED</span> against primary sources (BLS, AAA/EIA, Federal Reserve, BEA, U Michigan Survey of Consumers, exchange settlement data).</p>
 
     <div style="overflow-x:auto;margin-bottom:1rem;">
@@ -223172,8 +223350,8 @@ if(document.getElementById('weekCard')){renderWeekCard();}
           <tr style="background:#5a1a1a;color:#fff;">
             <th style="text-align:left;padding:.6rem;">Indicator</th>
             <th style="text-align:left;padding:.6rem;">Pre-war (Feb 27, 2026)</th>
-            <th style="text-align:left;padding:.6rem;">May 9 (last update)</th>
-            <th style="text-align:left;padding:.6rem;">May 30 (today)</th>
+            <th style="text-align:left;padding:.6rem;">May 9, 2026</th>
+            <th style="text-align:left;padding:.6rem;">May 30, 2026</th>
             <th style="text-align:left;padding:.6rem;">Source</th>
           </tr>
         </thead>
@@ -223415,7 +223593,7 @@ if(document.getElementById('weekCard')){renderWeekCard();}
         </tbody>
       </table>
     </div>
-    <p style="font-size:.78rem;color:#555;margin-bottom:.6rem;">Section 122 tariffs were held unlawful by the Court of International Trade on May 7, 2026; stayed by the Federal Circuit on May 12, 2026. The "extended" scenario remains operative for non-party importers (which is most of the market). Average household impact: <strong>~$1,200–$2,800/year</strong> depending on scenario.</p>
+    <p style="font-size:.78rem;color:#555;margin-bottom:.6rem;">Section 122 tariffs were held unlawful by the Court of International Trade on May 7, 2026; stayed by the Federal Circuit on May 12, 2026. At the time of this snapshot the "extended" scenario was treated as operative for non-party importers; this is not a statement about current tariff rules. Average household impact: <strong>~$1,200–$2,800/year</strong> depending on scenario.</p>
     <p style="font-size:.74rem;color:#777;margin-bottom:1.6rem;font-style:italic;">Sources: <a href="https://budgetlab.yale.edu/research/state-us-tariffs-april-8-2026" style="color:#4a86c8;">Yale Budget Lab (April 8, 2026)</a> · <a href="https://budgetlab.yale.edu/research/state-us-tariffs-scotus-ruling-update" style="color:#4a86c8;">Budget Lab SCOTUS-ruling update</a></p>
 
     <!-- DEPORTATIONS -->
@@ -223426,10 +223604,11 @@ if(document.getElementById('weekCard')){renderWeekCard();}
 
     <!-- SOURCES -->
     <h3 style="margin:2rem 0 .8rem;color:#222;font-size:1.1rem;border-bottom:2px solid var(--blue);padding-bottom:.3rem;">📚 Where These Numbers Come From</h3>
-    <p style="font-size:.82rem;color:#555;line-height:1.7;">Forbes 400 historical snapshots · Federal Election Commission filings · OPM federal workforce reports · Department of Justice pardon database · Office of the Pardon Attorney · BLS unemployment and CPI · BEA GDP · Tax Foundation tariff incidence studies · Yale Budget Lab tariff cost models · ICE deportation reports · Gallup approval polling · Federal Register executive order count · CourtListener court filings · SEC public filings (DJT) · Trump Org SEC disclosures · Trump campaign FEC filings · Trump White House press office daily schedule · Trumpgolfcount.com (cross-checked against pool reports). All numbers above are reproducible from public sources. If you find one wrong, email pausebeforeharmprotocol_pbhp@protonmail.com.</p>
+    <p style="font-size:.82rem;color:#555;line-height:1.7;">Forbes 400 historical snapshots · Federal Election Commission filings · OPM federal workforce reports · Department of Justice pardon database · Office of the Pardon Attorney · BLS unemployment and CPI · BEA GDP · Tax Foundation tariff incidence studies · Yale Budget Lab tariff cost models · ICE deportation reports · Gallup approval polling · Federal Register executive order count · CourtListener court filings · SEC public filings (DJT) · Trump Org SEC disclosures · Trump campaign FEC filings · Trump White House press office daily schedule · Trumpgolfcount.com (cross-checked against pool reports). These are the sources cited by the historical edition; coverage and comparability vary. If you find one wrong, email pausebeforeharmprotocol_pbhp@protonmail.com.</p>
 
-    <p style="font-size:.78rem;color:var(--dim);margin-top:1.6rem;font-style:italic;text-align:center;">Last updated: 5/16/2026 @ 06:00 PM EST · Numbers refresh as new disclosures land · No paywalls, no ads, no sponsors, no foreign money · The Record is self-funded</p>
+    <p style="font-size:.78rem;color:var(--dim);margin-top:1.6rem;font-style:italic;text-align:center;">Prior edition footer: 5/16/2026 @ 06:00 PM EST; some rows in that edition were updated later in May · No paywalls, no ads, no sponsors, no foreign money · The Record is self-funded</p>
 
+    </details>
   </div>
 </div>
 
