@@ -17,8 +17,8 @@ vm.runInContext(`
     {legacy_id:'LEG-000123',era:'term1',year:'2017',sort:'2017-01-20',date:'January 20, 2017',text:'Historical event',sig:'Historical significance',goal:'Administration response',tags:['Government'],src:['https://legacy.example/direct-source'],gp:1,hi:1,_idx:0,dprec:'day'},
     {legacy_id:'LEG-000124',era:'formation',year:'1927',sort:'1927-01-01',date:'1927',text:'Context',sig:'',goal:'',tags:[],src:[],gp:0,hi:0,_idx:0,dprec:'year'},
   ];
-  let activeEra='all',activeYear='all',activeTag='all',sigOnly=false,gpOnly=false,srch='',topicRegex=null,timelineOrder='desc',pastWeekOnly=false;
-  function getWeekCutoff(){return '2026-09-01'}
+  let activeEra='all',activeYear='all',activeTag='all',sigOnly=false,gpOnly=false,srch='',topicRegex=null,timelineOrder='desc',pastWeekOnly=false,activeDate='',activeShortcut='';
+  function getWeekCutoff(){return '2026-09-01'} function getTodayISO(){return '2026-12-03'}
   ${slice('function filtered(){', 'function toggleTimelineOrder(){')}
   ${slice('function buildEntry(e){', '/* ── VIEW SWITCHING ── */')}
   assert.equal((srch='nat-2026-09-15-003',filtered().length),0,'regression fixture must reproduce the missing-ID haystack');
@@ -66,13 +66,14 @@ function testPermalinks() {
     const ERAS=[...new Set(E.map(entry=>entry.era))].map(id=>[id,id]);
     const TOPIC_FOLDERS=[],POLS=[];
     const CURRENT_LAYER_META={};
-    let activeEra='all',activeYear='all',activeTag='all',sigOnly=false,gpOnly=false,srch='',topicRegex=null,timelineOrder='desc',pastWeekOnly=false;
+    let activeEra='all',activeYear='all',activeTag='all',sigOnly=false,gpOnly=false,srch='',topicRegex=null,timelineOrder='desc',pastWeekOnly=false,activeDate='',activeShortcut='';
     let currentView='home',currentPage=0,currentFiltered=[];
     const PAGE_SIZE=100;
-    function getWeekCutoff(){return '2026-01-01'}
+    function getWeekCutoff(){return '2026-01-01'} function getTodayISO(){return '2026-12-03'}
     function renderTagBar(){} function renderYrStrip(){} function renderYearTabs(){} function buildTimelinePips(){}
     function renderHome(){} function renderTopicFolders(){} function renderYearFolders(){} function renderPolView(){} function renderAiGrid(){}
     ${slice('function resetFilters(o){', 'const PAGE_SIZE=100;')}
+    ${slice('function clearLookupState(){', 'function refreshLookupView(){')}
     ${slice('function filtered(){', 'function toggleTimelineOrder(){')}
     ${slice('function buildEntry(e){', '/* ── VIEW SWITCHING ── */')}
     ${slice('function switchView(view){', '/* ── POLITICIANS VIEW ── */')}
@@ -109,11 +110,11 @@ function testPermalinks() {
     assert.equal(window.location.hash,'#timeline');
     const current=E.find(entry=>entry.current_id);
     window.location.hash='#'+current.current_id;currentView='home';
-    activeEra='formation';activeYear='1927';activeTag='absent';sigOnly=true;gpOnly=true;srch='unrelated';topicRegex=/will-not-match/;pastWeekOnly=true;
+    activeEra='formation';activeYear='1927';activeTag='absent';sigOnly=true;gpOnly=true;srch='unrelated';topicRegex=/will-not-match/;pastWeekOnly=true;activeDate='1927-01-01';activeShortcut='epstein';
     metrics.renderPageCalls=0;metrics.renderedEntries=0;
     jumpToHash();assert.equal(metrics.renderPageCalls,1);assert.ok(metrics.renderedEntries<=PAGE_SIZE);
     assert.ok(document.getElementById('e-'+current.current_id),'current stable ID opens despite stale view filters');
-    assert.equal(pastWeekOnly,false);assert.equal(topicRegex,null);assert.equal(srch,'');
+    assert.equal(pastWeekOnly,false);assert.equal(topicRegex,null);assert.equal(srch,'');assert.equal(activeDate,'');assert.equal(activeShortcut,'');
     const retired=Object.keys(SUPERSEDED_REDIRECTS)[0];
     window.location.hash='#'+retired;metrics.renderPageCalls=0;metrics.renderedEntries=0;jumpToHash();
     const target=SUPERSEDED_REDIRECTS[retired].target;

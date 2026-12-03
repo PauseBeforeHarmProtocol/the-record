@@ -29,6 +29,10 @@ This August 26 maintenance restores the omitted v13 legacy timeline records with
 | `docs/the-record-ai-opinion-maga-movement.docx` | `f43e999521a6a13b208612f8c4eddc387544cbc4df8a388cd7845248b1ef4d1c` |
 | `docs/the-record-ai-opinion-republican-party.docx` | `b43fd0e0694fc9e81784b0ccdd43f8b02346b06fc7becc7f15e379c8fb5b6f1f` |
 
+## December 3, 2026 AI Opinion companions
+
+Five dated companion essays were drafted with OpenAI assistance, using identified government, court-filing, research, and survey records checked December 3. Each separates the factual record, the interpretation, and the evidence that could change the conclusion. They are labeled as AI-assisted opinion, not canonical timeline findings or evidence of an independent human or multi-model review. The original April 2026 HTML essay text and DOCX files were not rewritten, and their Claude (Anthropic, Opus 4) attribution remains intact.
+
 ## Disclosure rule
 
 Future revisions must distinguish:
