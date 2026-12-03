@@ -6,6 +6,7 @@ import io
 import json
 import zipfile
 from pathlib import Path
+from datetime import date
 
 from editorial_state import artifact_names, entry_content_hash, load_state, matching_review, validate_snapshot
 
@@ -40,12 +41,24 @@ def digest(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def stable_zip(files: dict[str, bytes], *, compress: bool = True) -> bytes:
+def entry_pack_zip_time(entry: dict, release: dict) -> tuple[int, int, int, int, int, int]:
+    """Use stable technical ZIP metadata without changing in-pack evidence dates."""
+    basis = release.get("entry_pack_timestamp_baseline")
+    if basis:
+        checked = date.fromisoformat(entry["checked_at"].split(" ", 1)[0])
+        chosen = max(date.fromisoformat(basis), checked)
+    else:
+        chosen = date.fromisoformat(release["release_iso"])
+    return chosen.year, chosen.month, chosen.day, 12, 0, 0
+
+
+def stable_zip(files: dict[str, bytes], *, compress: bool = True,
+               zip_time: tuple[int, int, int, int, int, int] = FIXED_ZIP_TIME) -> bytes:
     buffer = io.BytesIO()
     compression = zipfile.ZIP_DEFLATED if compress else zipfile.ZIP_STORED
     with zipfile.ZipFile(buffer, "w", compression=compression, compresslevel=9 if compress else None) as archive:
         for name in sorted(files):
-            info = zipfile.ZipInfo(name, FIXED_ZIP_TIME)
+            info = zipfile.ZipInfo(name, zip_time)
             info.compress_type = compression
             info.external_attr = 0o100644 << 16
             info.create_system = 3
@@ -125,7 +138,7 @@ def entry_pack(entry: dict, ledger: dict) -> bytes:
     }
     if any(row.get("encoding") == "entry-with-history-prefix-v1" for row in entry.get("version_history", [])):
         files["HISTORY_FORMAT.md"] = (ROOT / "data/CURRENT_HISTORY_FORMAT.md").read_bytes()
-    return stable_zip(files)
+    return stable_zip(files, zip_time=entry_pack_zip_time(entry, RELEASE))
 
 
 def scoped_brief(

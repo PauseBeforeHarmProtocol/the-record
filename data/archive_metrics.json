@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "editorial_checked_at": "2026-11-20 7:13 AM EST",
+  "editorial_checked_at": "2026-12-03 6:49 AM EST",
   "quality_inputs_updated_at": "2026-11-20T12:13:49.640323Z",
   "external_registry_checked_at": "2026-11-20T12:13:49.640323Z",
   "federation_last_modified_at": "2026-08-25T14:40:23Z",
   "legacy_revisions_through": "2026-11-17",
-  "release_version": "10.260.0",
+  "release_version": "10.262.0",
   "canonical_files": {
     "legacy": "data/legacy_entries.json",
     "current": "data/current_entries.json",
@@ -18,26 +18,26 @@
   },
   "canonical_sha256": {
     "legacy": "308544622e51a4d0f11680c8cf49251ce65b9edb324502f9c9aa54e0314f87fc",
-    "current": "b000799d9eadfed81e1a83204fe462d5b96e79332900dcd4b10d83adf0632a31",
-    "source_ledger": "0901b3e43de4bb56ac79f6ec9f260403aa18eb5da6f69d268cc8d1b220d61313",
+    "current": "ef05718da662dc4f69e83f7551700f94b6b7f9b5644ebfa39248960af07fa993",
+    "source_ledger": "d52548fc4ca4711176ca771ad1c52706fb2bc382e91489fd17321991487fc7b2",
     "federated": "4c2b2804949098a9b0a314b3f0ed44e74fc8ccb688ab84741922dd30fa1083f3",
     "legacy_revisions": "1647c42b6f9756a93a5786e30fe188673c6dd31ef8cb07fdf8b50ae3ceb7c47c",
     "archive_registry": "9079edf6c390ae99cd9f64c249ebec8f4238715dbf4008d7c2b286445d4ba38a",
-    "editorial_state": "166d986499585a428db0f623271bd1a95a4c24cd6e10070dc54e352f7865c0df",
-    "truth_social_reviews": "b5d65a4fb1f1386c6e27267b4d5b07025b4b5eff9173555ca165223a2338abd4"
+    "editorial_state": "5884c7baf80665ac4b5cab407c70b930f95ab6289ff389ac3a9c49a9095587ba",
+    "truth_social_reviews": "f46ccf340d74ff5678c21e310756681d561302abd2f1581e1c9ff1be7d614d77"
   },
   "totals": {
     "canonical_legacy_rows": 4742,
     "canonical_legacy_entries": 4731,
     "active_legacy_entries": 4731,
     "superseded_legacy_tombstones": 11,
-    "bridged_national_entries": 574,
-    "full_archive_runtime_entries": 5305,
-    "current_layer_entries": 578,
+    "bridged_national_entries": 577,
+    "full_archive_runtime_entries": 5308,
+    "current_layer_entries": 581,
     "legacy_source_references": 6717,
-    "current_source_references": 1988,
-    "full_archive_runtime_source_references": 8697,
-    "full_archive_runtime_unique_urls": 7290
+    "current_source_references": 2000,
+    "full_archive_runtime_source_references": 8709,
+    "full_archive_runtime_unique_urls": 7302
   },
   "coverage": {
     "legacy_last_date": "2026-08-01",
@@ -419,25 +419,25 @@
     }
   },
   "current": {
-    "entries": 578,
-    "national_entries": 574,
+    "entries": 581,
+    "national_entries": 577,
     "in6_entries": 4,
-    "source_references": 1988,
-    "national_source_references": 1980,
-    "source_ledger_rows": 1996,
-    "used_source_ledger_rows": 1967,
+    "source_references": 2000,
+    "national_source_references": 1992,
+    "source_ledger_rows": 2008,
+    "used_source_ledger_rows": 1979,
     "unused_source_ledger_rows": 29,
     "entries_with_one_source": 102,
     "entries_with_one_source_percent": 17.6,
     "national_entries_with_one_source": 100,
-    "national_entries_with_one_source_percent": 17.4,
-    "maybe_therefore_present": 578,
+    "national_entries_with_one_source_percent": 17.3,
+    "maybe_therefore_present": 581,
     "maybe_therefore_missing": 0,
     "review_states": {
       "corrected": 3,
-      "current-standard-reviewed": 575
+      "current-standard-reviewed": 578
     },
-    "current_standard_reviewed": 578,
+    "current_standard_reviewed": 581,
     "current_standard_pending": 0,
     "most_used_publishers": [
       {
@@ -446,11 +446,11 @@
       },
       {
         "publisher": "Associated Press",
-        "references": 327
+        "references": 329
       },
       {
         "publisher": "The White House",
-        "references": 87
+        "references": 88
       },
       {
         "publisher": "U.S. Department of Justice",
@@ -470,7 +470,7 @@
       },
       {
         "publisher": "U.S. Government Publishing Office",
-        "references": 19
+        "references": 20
       },
       {
         "publisher": "U.S. District Court for the District of Columbia",
@@ -483,19 +483,19 @@
     ]
   },
   "review_traceability": {
-    "current_entries_with_content_bound_review": 461,
+    "current_entries_with_content_bound_review": 464,
     "current_entries_with_prior_status_only": 117,
-    "material_development_records": 960,
+    "material_development_records": 964,
     "retained_posts": 1000,
     "retained_post_text_states": {
       "not_recorded": 2,
-      "pending": 3,
-      "reviewed": 995
+      "pending": 147,
+      "reviewed": 851
     },
     "retained_post_media_states": {
-      "not_applicable": 706,
-      "pending": 38,
-      "reviewed": 237,
+      "not_applicable": 647,
+      "pending": 134,
+      "reviewed": 200,
       "unavailable": 19
     },
     "definition": "Review-receipt coverage is separate from prior canonical review-state labels. Missing inspection records do not establish that content is false or that it was reviewed. Post-state counts refer only to the retained fallback, not the upstream archive total."

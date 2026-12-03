@@ -19,7 +19,23 @@ from editorial_state import (SNAPSHOT_FILES, activity_date, artifact_names, dige
                              entry_content_hash, load_state, parse_utc, post_content_hash,
                              rolling_window, validate_snapshot, validate_frozen_artifacts, weekly_entries)
 from accept_release import execute_steps, scan_text, zip_gate
+from package_current_release import entry_pack_zip_time, stable_zip
 from update_truth_social_feed import pending_reviews, format_eastern, parse_timestamp
+
+
+class EntryPackTimestampTests(unittest.TestCase):
+    def test_unchanged_record_pack_is_stable_across_calendar_releases(self):
+        base = {"release_iso": "2026-11-20"}
+        new = {"release_iso": "2026-12-03", "entry_pack_timestamp_baseline": "2026-11-20"}
+        next_run = dict(new, release_iso="2026-12-04")
+        entry = {"checked_at": "2026-11-19 12:02 PM EST"}
+        files = {"entry.json": b"unchanged"}
+        packed = lambda e, r: stable_zip(files, zip_time=entry_pack_zip_time(e, r))
+        self.assertEqual(packed(entry, base), packed(entry, new))
+        self.assertEqual(packed(entry, new), packed(entry, next_run))
+        refreshed = {"checked_at": "2026-12-03 7:08 AM EST"}
+        self.assertNotEqual(packed(entry, new), packed(refreshed, new))
+        self.assertEqual(packed(refreshed, new), packed(refreshed, next_run))
 
 
 class ChronologyTests(unittest.TestCase):

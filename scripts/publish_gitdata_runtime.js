@@ -33,6 +33,33 @@ function gitDataShellQuote(value) {
   return "'" + String(value).replace(/'/g, "'\\''") + "'";
 }
 
+
+function recordStrictUtf8(base64, bytesExpected) {
+  const bytes = typeof Uint8Array.fromBase64 === "function"
+    ? Uint8Array.fromBase64(base64) : Buffer.from(base64, "base64");
+  if(bytes.length!==bytesExpected) throw new Error("Accepted blob byte count differs");
+  // Exact decoding without browser TextDecoder. Carry UTF-8 continuation bytes
+  // across 64-KiB string chunks; the URI decoder rejects malformed UTF-8.
+  const hex=Array.from({length:256},(_,i)=>"%"+i.toString(16).padStart(2,"0"));
+  const out=[];
+  let start=0;
+  while (start<bytes.length) {
+    let end=Math.min(start+65536,bytes.length);
+    if (end<bytes.length) while ((bytes[end]&0xc0)===0x80) --end;
+    if(end<=start) throw new Error("Invalid UTF-8 boundary");
+    let pct = "";
+    for(let j=start;j<end;j++) pct+=hex[bytes[j]];
+    out.push(decodeURIComponent(pct));
+    start=end;
+  }
+  return out.join("");
+}
+function recordWireBytes(json) {
+  let size=0;
+  for(const c of json){const v=c.codePointAt(0); size+=v<0x80?1:v<0x800?2:v<0x10000?3:4;}
+  return size;
+}
+
 async function publishGitDataRuntime({ tools, root, planPath, repository, branch,
                                      message, expectedBranchSha, report = () => {} }) {
   if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository)) {
@@ -97,8 +124,21 @@ async function publishGitDataRuntime({ tools, root, planPath, repository, branch
       content = parts.join("");
     }
     if (typeof content !== "string") throw new Error("Missing blob content");
-    const blob = gitDataResponse(await tools.mcp__codex_apps__github_create_blob({
-      repository_full_name: repository, encoding: "base64", content }));
+    // Prefer exact, unexpanded UTF-8 only when a large valid text blob cannot
+    // fit the connector's request envelope as base64. Never reserialize content.
+    const connectorLimit = 16 * 1024 * 1024;
+    let encoding = "base64";
+    if (content.length + 4096 >= connectorLimit) {
+      try { content = recordStrictUtf8(content, row.bytes); }
+      catch (_) { throw new Error("Accepted blob is over the connector limit as base64 and is not valid UTF-8; authenticated Git transport is required"); }
+      encoding = "utf-8";
+    }
+    const request = {repository_full_name: repository, encoding, content};
+    if (recordWireBytes(JSON.stringify(request)) + 4096 >= connectorLimit) {
+      throw new Error("Accepted blob exceeds the connector request limit; authenticated Git transport is required");
+    }
+    const reply = await tools.mcp__codex_apps__github_create_blob(request);
+    const blob = gitDataResponse(reply);
     if (blob.sha !== row.sha) throw new Error("Uploaded blob SHA differs from accepted local blob");
     uploaded++;
   }
