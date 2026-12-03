@@ -1,72 +1,30 @@
 {
-  "version": "10.263.0",
+  "version": "10.263.1",
   "run_changes": {
-    "added_entry_ids": [
-      "NAT-2026-12-03-001",
-      "NAT-2026-12-02-004",
-      "NAT-2026-12-02-003",
-      "NAT-2026-12-02-002",
-      "NAT-2026-12-01-002",
-      "NAT-2026-11-30-001",
-      "NAT-2026-11-29-001",
-      "NAT-2026-11-28-001",
-      "NAT-2026-11-27-001",
-      "NAT-2026-11-26-001",
-      "NAT-2026-11-25-001",
-      "NAT-2026-11-24-001",
-      "NAT-2026-11-23-002"
-    ],
+    "added_entry_ids": [],
     "refreshed_entry_ids": [],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-03T11:49:10Z",
-    "through_utc": "2026-12-03T13:44:34Z",
+    "from_utc": "2026-12-03T13:44:34Z",
+    "through_utc": "2026-12-03T17:14:16.317492Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Backfill of selected federal oversight, court, agency and legislative events for November 23–December 3, including different monitoring stages in Iowa. This is not an all-source or all-event census. The evidence cutoff does not imply that every later docket, broadcast, or post was inspected."
+    "note": "Exact prior checked_at boundary through the final bounded source review. Editorial no-op with three materially newer Truth Social text posts retained and reviewed; no qualifying new or materially refreshed canonical item was located in the material reviewed. The disclosed November 20–December 3 coverage gap remains a selected-catch-up limitation, not an exhaustive coverage claim."
   },
   "release_iso": "2026-12-03",
   "release_human": "December 3, 2026",
-  "checked_at": "2026-12-03 8:44 AM EST",
-  "previous_version": "10.262.0",
-  "previous_checked_at": "2026-12-03 6:49 AM EST",
-  "window_started_at": "2026-12-03T11:49:10Z",
-  "window_ended_at": "2026-12-03T13:44:34Z",
+  "checked_at": "2026-12-03 12:14 PM EST",
+  "previous_version": "10.263.0",
+  "previous_checked_at": "2026-12-03 8:44 AM EST",
+  "window_started_at": "2026-12-03T13:44:34Z",
+  "window_ended_at": "2026-12-03T17:14:16.317492Z",
   "week_start": "2026-11-27",
   "week_end": "2026-12-03",
   "week_label": "2026-11-27 through 2026-12-03",
   "cutoff_start": "2026-07-13",
-  "new_entry_ids": [
-    "NAT-2026-12-03-001",
-    "NAT-2026-12-02-004",
-    "NAT-2026-12-02-003",
-    "NAT-2026-12-02-002",
-    "NAT-2026-12-01-002",
-    "NAT-2026-11-30-001",
-    "NAT-2026-11-29-001",
-    "NAT-2026-11-28-001",
-    "NAT-2026-11-27-001",
-    "NAT-2026-11-26-001",
-    "NAT-2026-11-25-001",
-    "NAT-2026-11-24-001",
-    "NAT-2026-11-23-002"
-  ],
-  "added_entry_ids": [
-    "NAT-2026-12-03-001",
-    "NAT-2026-12-02-004",
-    "NAT-2026-12-02-003",
-    "NAT-2026-12-02-002",
-    "NAT-2026-12-01-002",
-    "NAT-2026-11-30-001",
-    "NAT-2026-11-29-001",
-    "NAT-2026-11-28-001",
-    "NAT-2026-11-27-001",
-    "NAT-2026-11-26-001",
-    "NAT-2026-11-25-001",
-    "NAT-2026-11-24-001",
-    "NAT-2026-11-23-002"
-  ],
+  "new_entry_ids": [],
+  "added_entry_ids": [],
   "refreshed_entry_ids": [],
   "dedupe_resolutions": [
     {
@@ -1734,50 +1692,160 @@
   ],
   "rejected_candidates": [
     {
-      "title": "Coverage outside the selected set",
-      "disposition": "withheld",
-      "reason": "The Record archives material developments after source review, not every day’s clipping or every raw post. Other leads remain in the research queue."
+      "title": "Three post-boundary Truth Social text posts",
+      "reason": "The reviewed posts criticized the Nobel Committee, denied a defense-secretary replacement report and commented on senators' NVIDIA investigation. They establish only what Trump published and did not independently establish a material federal action, ruling, expenditure, formal proposal, investigation or measured outcome; the NVIDIA comment was deduplicated to the existing oversight cycle.",
+      "source_urls": [
+        "https://truthsocial.com/@realDonaldTrump/117722448781336010",
+        "https://truthsocial.com/@realDonaldTrump/117722534629698996",
+        "https://truthsocial.com/@realDonaldTrump/117723302346950955"
+      ]
+    },
+    {
+      "title": "H.R. 185 presidential disposition",
+      "reason": "The cleared-Congress stage is already represented by NAT-2026-12-02-002. No authoritative signature, veto, enactment, release of files or compliance outcome was located by the cutoff, so no lifecycle update or duplicate record was created.",
+      "source_urls": [
+        "https://www.congress.gov/bill/119th-congress/house-bill/185"
+      ]
+    },
+    {
+      "title": "First Circuit No. 26-2210 later proceedings",
+      "reason": "The December 2 stay denial is already represented by NAT-2026-12-02-003. The official opinions index exposed no later post-boundary order, and the merits remain unresolved.",
+      "source_urls": [
+        "https://www.ca1.uscourts.gov/opn/aci?OPINNUM=26-2210"
+      ]
+    },
+    {
+      "title": "Planned H.R. 2347 permitting-law signing",
+      "reason": "Independent reporting described a December 3 signing planned for after this run's evidence cutoff. The existing NAT-2026-11-09-004 already records congressional clearance; a planned ceremony was not converted into a completed signature or enacted-law fact.",
+      "source_urls": [
+        "https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc"
+      ]
+    },
+    {
+      "title": "Trump TV and White House metadata reviewed",
+      "reason": "The official surfaces exposed no post-boundary qualifying item in the material reviewed. Complete stream playback, audio and captions were unavailable, and fallback text alone was not treated as an outage finding.",
+      "source_urls": [
+        "https://www.whitehouse.gov/trumptv/",
+        "https://www.whitehouse.gov/live/",
+        "https://www.whitehouse.gov/videos/",
+        "https://www.whitehouse.gov/remarks/",
+        "https://www.whitehouse.gov/.news/"
+      ]
+    },
+    {
+      "title": "Legacy duplicate and source-health queues",
+      "reason": "No direct record-specific evidence justified a guarded historical revision in this strict feed-only run; all disclosed candidates remain visible for later adjudication.",
+      "source_urls": []
     }
   ],
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-03T11:49:10Z",
-    "checked_at_eastern": "2026-12-03 6:49 AM EST",
-    "inspection_status": "Official web metadata examined; complete broadcast audio and transcripts not verified",
+    "checked_at_utc": "2026-12-03T17:14:16.317492Z",
+    "checked_at_eastern": "2026-12-03 12:14 PM EST",
+    "inspection_status": "Official Trump TV, live, dated-library, remarks and news metadata inspected; complete audiovisual content unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Official Trump TV and the live hub link the same embed ID A4gNgHfZ-v4. Reviewed dated video listings, remarks and releases metadata. No qualifying new item was located from the broadcasts in the material reviewed; the permitting update was verified through separate congressional and independent sources. Complete stream content and captions were not inspected, and no successful broadcast-coverage boundary advanced.",
-    "sources": [],
-    "gaps": [],
-    "items": [],
+    "summary": "Official Trump TV, live hub, dated video library, remarks and news metadata were inspected. Stream ID A4gNgHfZ-v4 persisted. The newest visible library metadata remained December 2 White House-tour and promotional clips; no December 3 post-boundary listing was exposed. Playback, complete audio and official captions were not retrieved. Fallback text was not treated as outage proof, no broadcast boundary advanced, and no qualifying new item was located in the material reviewed.",
+    "sources": [
+      "https://www.whitehouse.gov/trumptv/",
+      "https://www.whitehouse.gov/live/",
+      "https://www.whitehouse.gov/videos/",
+      "https://www.whitehouse.gov/remarks/",
+      "https://www.whitehouse.gov/.news/"
+    ],
+    "gaps": [
+      "Playback, complete audio and official captions/transcripts were not retrieved; official page, listing and stream-link metadata were inspected. Fallback text was not treated as outage proof and no continuous-coverage claim or broadcast boundary advanced."
+    ],
+    "items": [
+      {
+        "url": "https://www.whitehouse.gov/trumptv/",
+        "video_ids": [
+          "A4gNgHfZ-v4"
+        ],
+        "posted_date": null,
+        "original_event_date": null,
+        "broadcast_time": null,
+        "observed_at": "2026-12-03T17:14:16.317492Z",
+        "observed_at_eastern": "2026-12-03 12:14 PM EST",
+        "format": "official channel page and stable stream-link metadata; audiovisual content unreviewed",
+        "inspection": "Stable CH47 stream ID remained A4gNgHfZ-v4. Fallback text was not treated as proof of stream state; complete playback, audio and captions were not retrieved."
+      },
+      {
+        "url": "https://www.whitehouse.gov/live/",
+        "video_ids": [
+          "A4gNgHfZ-v4"
+        ],
+        "posted_date": null,
+        "original_event_date": null,
+        "broadcast_time": null,
+        "observed_at": "2026-12-03T17:14:16.317492Z",
+        "observed_at_eastern": "2026-12-03 12:14 PM EST",
+        "format": "official live-hub metadata; audiovisual content unreviewed",
+        "inspection": "Live-hub and channel-link metadata were inspected. No live/replay or continuous-coverage claim was made."
+      },
+      {
+        "url": "https://www.whitehouse.gov/videos/",
+        "video_ids": [],
+        "posted_date": "2026-12-02",
+        "original_event_date": null,
+        "broadcast_time": null,
+        "observed_at": "2026-12-03T17:14:16.317492Z",
+        "observed_at_eastern": "2026-12-03 12:14 PM EST",
+        "format": "official dated-library title, date and duration metadata; audiovisual content unreviewed",
+        "inspection": "The newest visible items were a 24:24 White House-tour recording and a 0:41 promotional clip dated December 2. No post-boundary December 3 listing was exposed; repeated or promotional footage was not treated as a new government action."
+      },
+      {
+        "url": "https://www.whitehouse.gov/remarks/",
+        "video_ids": [],
+        "posted_date": "2026-09-28",
+        "original_event_date": null,
+        "broadcast_time": null,
+        "observed_at": "2026-12-03T17:14:16.317492Z",
+        "observed_at_eastern": "2026-12-03 12:14 PM EST",
+        "format": "supplementary remarks index; not assumed complete",
+        "inspection": "No new post-boundary official transcript was exposed; the index was not treated as a complete transcript feed."
+      },
+      {
+        "url": "https://www.whitehouse.gov/.news/",
+        "video_ids": [],
+        "posted_date": "2026-12-02",
+        "original_event_date": null,
+        "broadcast_time": null,
+        "observed_at": "2026-12-03T17:14:16.317492Z",
+        "observed_at_eastern": "2026-12-03 12:14 PM EST",
+        "format": "supplementary official news and releases index",
+        "inspection": "No December 3 signing notice for H.R. 185 or the announced permitting bill, and no distinct channel cost, contract, staffing, editorial-control, distribution, advertising, investigation or press-access finding, was exposed at the cutoff."
+      }
+    ],
     "inspected_items": []
   },
   "truth_social_inspection": {
-    "new_posts": 145,
-    "new_text_reviewed": 0,
+    "new_posts": 3,
+    "new_text_reviewed": 3,
     "new_media_reviewed": 0,
-    "new_media_pending": 98,
+    "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-03T11:45:21.336321Z",
-    "checked_at_eastern": "2026-12-03 6:45:21 AM EST",
-    "latest_post_id": "117719512711697655",
-    "latest_post_at_eastern": "2026-12-02 7:20:13 PM EST",
+    "checked_at_utc": "2026-12-03T17:04:58.544890Z",
+    "checked_at_eastern": "2026-12-03 12:04:58 PM EST",
+    "latest_post_id": "117723302346950955",
+    "latest_post_at_eastern": "2026-12-03 11:23:58 AM EST",
     "counts": {
       "text_status": {
-        "pending": 147,
-        "not_recorded": 2,
-        "reviewed": 851
+        "not_recorded": 156,
+        "reviewed": 1811,
+        "pending": 1117
       },
       "media_status": {
-        "pending": 134,
-        "not_applicable": 647,
-        "reviewed": 200,
-        "unavailable": 19
+        "not_applicable": 1685,
+        "not_recorded": 19,
+        "unavailable": 299,
+        "pending": 643,
+        "reviewed": 438
       }
     },
-    "note": "Fallback fetched and validated. New posts were acquired as leads; this catch-up did not complete content-bound editorial text or image/video reviews for them. Per-post pending/unavailable states and counts remain distinct."
+    "note": "Three text-only posts were newer than the prior validated snapshot. The newest was published December 3 at 11:23:58 AM EST after converting its UTC timestamp to America/Indiana/Indianapolis. Complete text was reviewed for all three and no batch media remained pending. No post was treated as independent proof of claims inside it."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -1789,36 +1857,57 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-03 6:49 AM EST",
-    "checked_at_utc": "2026-12-03T11:49:10Z",
-    "summary": "Inspected all four primary project landing surfaces. UndoTrump’s displayed 1,264 actions matched its stored measure. IPTP’s visible 1,852 count was identified as a possible changed measure; the catch-up did not revise the registry, or infer totals for Trump Archive or Record47 from dashboard metadata. No external item entered the canonical archive.",
+    "checked_at": "2026-12-03 12:14 PM EST",
+    "checked_at_utc": "2026-12-03T17:14:16.317492Z",
+    "summary": "All four registered primary project pages were checked as discovery inputs. Trump Archive displayed 16,334 total items, 13,591 Truth Social posts and 2,070 speeches/transcripts; UndoTrump remained at 1,264 actions; IPTP displayed 1,851 policy actions; Record47's approved-entry total was not reliably exposed. Distinct units were not summed, zero external items entered the canonical archive, and the strict feed-only release preserved canonical registry measurements.",
     "updated_archives": [],
     "unchanged_archives": [
       "undotrump"
     ],
     "observed_changed_archives": [
+      "trump_archive",
       "immigration_policy_tracking_project"
     ],
     "access_gap_archives": [
-      "trump_archive",
       "record47"
     ]
   },
   "editorial_notes": [
-    "Backfill of selected federal oversight, court, agency and legislative events for November 23–December 3, including different monitoring stages in Iowa. This is not an all-source or all-event census. The evidence cutoff does not imply that every later docket, broadcast, or post was inspected.",
-    "No Truth Social feed coverage was advanced. The November 26 presidential statements were reviewed from the dated preservation page for the GDP claim only.",
-    "The prior April AI Opinion essays remain available separately from five dated new companion analyses. Stats lists different as-of dates and sources rather than relabeling historical statistics."
+    "No qualifying new or materially refreshed canonical record was located in the material reviewed from the exact prior checked_at boundary.",
+    "Three newer Truth Social text posts were reviewed as research leads; none independently established a material federal action, ruling, expenditure, formal proposal, investigation or measured outcome.",
+    "H.R. 185 remains represented by NAT-2026-12-02-002 at the verified cleared-Congress stage; no presidential signature, veto, enactment or file-release outcome was inferred.",
+    "First Circuit No. 26-2210 remains represented by NAT-2026-12-02-003; no later procedural step was located.",
+    "The prior full 10.263.0 editorial snapshot and entry-package timestamp baseline are reused unchanged."
   ],
   "retained_stages": [],
   "publication_transport_attempts": [],
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-03T11:49:10Z",
+    "checked_at_utc": "2026-12-03T17:14:16.317492Z",
     "result": "queue_retained_no_material_change",
-    "summary": "No guarded historical correction made; legacy duplicate and source-health queues were not cleared by this bounded catch-up."
+    "summary": "No guarded historical correction made in this strict feed-only run; legacy duplicate and source-health queues remain visible for later adjudication."
   },
-  "artifact_mode": "full",
-  "editorial_coverage_notice": "Backfill of selected federal oversight, court, agency and legislative events for November 23–December 3, including different monitoring stages in Iowa. This is not an all-source or all-event census. The evidence cutoff does not imply that every later docket, broadcast, or post was inspected.",
-  "entry_pack_timestamp_baseline": "2026-11-20"
+  "artifact_mode": "feed-only",
+  "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3; this bounded run began at the exact 2026-12-03T13:44:34Z acceptance boundary and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",
+  "entry_pack_timestamp_baseline": "2026-11-20",
+  "editorial_snapshot": {
+    "version": "10.263.0",
+    "complete_pack": {
+      "path": "artifacts/THE_RECORD_CURRENT_UPDATE_PACK_2026-12-03_v10.263.0.zip",
+      "sha256": "15120b8fd3f2944fb0e7d724db24bced72dacd9833dfb951ed022084d8d39112"
+    },
+    "national_pack": {
+      "path": "artifacts/THE_RECORD_NATIONAL_UPDATE_PACK_2026-12-03_v10.263.0.zip",
+      "sha256": "5ec7376c7f8503f8a87cf0938bbbc46a7629ae5e46c5e4b1f217aabde0a0305d"
+    },
+    "national_brief": {
+      "path": "artifacts/THE_RECORD_NATIONAL_UPDATE_BRIEF_2026-12-03_v10.263.0.md",
+      "sha256": "ecdeebb0b431248856bebed9151439c424c88bff7618d2a7868606f4217fce16"
+    },
+    "in6_brief": {
+      "path": "artifacts/THE_RECORD_IN6_CURRENT_BRIEF_2026-12-03_v10.263.0.md",
+      "sha256": "99277d52ef2fdbecdbddda5a6a666dc55db00e836aa6697ba5cbb025f633df5f"
+    }
+  }
 }
