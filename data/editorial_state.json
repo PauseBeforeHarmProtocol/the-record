@@ -11881,6 +11881,42 @@
       "provenance_path": "data/editorial_change_notes/10.263.0.json",
       "provenance_sha256": "8c18ecf251333cb1df511ecb97143e852e73687666440dff16a76071708188fb",
       "note": "Maybe the new roles and tools materially improve controls. Therefore separate published commitments and the CEO’s account of his beliefs from independent findings or demonstrated outcomes."
+    },
+    {
+      "change_id": "10.264.0:NAT-2026-12-03-002:added",
+      "entry_id": "NAT-2026-12-03-002",
+      "as_of_utc": "2026-12-04T05:04:41.755177Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.264.0",
+      "summary": "AP and CBS independently report a White House confirmation; the complete signed instruments and recipient list were not yet published on the inspected Justice Department page.",
+      "provenance_path": "data/editorial_change_notes/10.264.0.json",
+      "provenance_sha256": "c3b16944e0e6c2cdac18756bd2a4129e08df4da2539c29829e3f191b202750fc",
+      "note": "Maybe the grants correct excessive or outdated punishments, while individual cases may raise different process, equity or victim-impact questions. Therefore record the reported batch without assuming a uniform rationale and revisit each instrument when officially published."
+    },
+    {
+      "change_id": "10.264.0:NAT-2026-12-03-001:material_refresh",
+      "entry_id": "NAT-2026-12-03-001",
+      "as_of_utc": "2026-12-04T05:04:41.755177Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.264.0",
+      "summary": "The hearing and a reported conditional subpoena vote are completed oversight steps; senators’ accusations are not adjudicated findings.",
+      "provenance_path": "data/editorial_change_notes/10.264.0.json",
+      "provenance_sha256": "c3b16944e0e6c2cdac18756bd2a4129e08df4da2539c29829e3f191b202750fc",
+      "note": "Maybe the hearing and threatened subpoena produce records that clarify diversion and government contacts, or the disputes may remain testimonial. Therefore preserve the completed oversight step without converting accusations into findings or a conditional vote into an issued subpoena."
+    },
+    {
+      "change_id": "10.264.0:NAT-2026-11-09-004:material_refresh",
+      "entry_id": "NAT-2026-11-09-004",
+      "as_of_utc": "2026-12-04T05:04:41.755177Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.264.0",
+      "summary": "The December 3 signature completes enactment; projected investment, lower bills and faster construction remain outcome claims rather than measured results.",
+      "provenance_path": "data/editorial_change_notes/10.264.0.json",
+      "provenance_sha256": "c3b16944e0e6c2cdac18756bd2a4129e08df4da2539c29829e3f191b202750fc",
+      "note": "Maybe the law shortens costly delays and expands needed transmission, or its review limits may shift costs and reduce recourse in some projects. Therefore record enactment now and keep projected savings and investment separate until measured."
     }
   ],
   "reviews": [
@@ -170917,6 +170953,277 @@
       ],
       "unresolved_questions": [
         "What does the public hearing record add, and what documentary support follows?"
+      ]
+    },
+    {
+      "review_id": "10.264.0:NAT-2026-12-03-002:f78d8a6883fc",
+      "entry_id": "NAT-2026-12-03-002",
+      "content_sha256": "f78d8a6883fc9be71601953413c5f057923e0feefe583337d1f4bf59cbe05e83",
+      "reviewed_at": "2026-12-04T05:04:41.755177Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "5a78b1d418b6b4c8af027a16f21722525bdd6c12bfaac29b1927783abeaab03c",
+          "relies_on_unnamed_sources": true,
+          "supports": [
+            {
+              "source_id": "ap_clemency_63_dec3_2026",
+              "locator": "Report: White House says 63 pardons and commutations signed",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "3c9262575f66825ec4b7923778689570607cdac10d27e1f5a93373b78f4a723d",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "cbs_clemency_63_dec3_2026",
+              "locator": "Second outlet report: White House confirmation of 63 grants",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "2fb6786e5352c35d236f74a7840c516161cd73659ae12edfe5a1262311aca59e",
+              "origin_group": "CBS News",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "2b1db15679a1a6cadd73b8499a9796ed918e94113eb88a20c7f3ba97431f5e53",
+          "relies_on_unnamed_sources": true,
+          "supports": [
+            {
+              "source_id": "ap_clemency_63_dec3_2026",
+              "locator": "Reported examples and absence of complete official list at publication",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "3c9262575f66825ec4b7923778689570607cdac10d27e1f5a93373b78f4a723d",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "cbs_clemency_63_dec3_2026",
+              "locator": "Reported recipient examples and process context",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "2fb6786e5352c35d236f74a7840c516161cd73659ae12edfe5a1262311aca59e",
+              "origin_group": "CBS News",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "8b9f8e5c0606b6f9c12a837117e9b077245057d5b415f960285f54c992004110",
+          "review_note": "Separately reviewed for consequences supported by the documented evidence stage."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "bc6c36f539556881e1f7888aee3eff7d662d3c4398b992741868bedc79215bb7",
+          "review_note": "Separately reviewed for the strongest relevant response and concrete follow-up tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "9582415be0839fcddf277815263ac178b14bcdf07d1e8a371943b017cbf938a7",
+          "review_note": "Separately reviewed to preserve uncertainty and state the evidence-bounded conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "What do the complete signed instruments and Justice Department recipient list show about each grant and its terms?"
+      ]
+    },
+    {
+      "review_id": "10.264.0:NAT-2026-12-03-001:702f25b13d51",
+      "entry_id": "NAT-2026-12-03-001",
+      "content_sha256": "702f25b13d51095d48713d297924835278c892bde9c7d140fabf11d8672b6ec3",
+      "reviewed_at": "2026-12-04T05:04:41.755177Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "eb05decc65be2b5b4900eb71aa86adfae62e2df7168e0144b0da3ed5b3df4127",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dec3_backfill_bank03",
+              "locator": "Hearing page: date, open session and witness",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "7b37f94bdc1f648dcb3ee861109a56a75faf8c5b3c0798134e4d140d466975c0",
+              "origin_group": "Senate Banking Committee",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "reuters_nvidia_hearing_dec3_2026",
+              "locator": "Lines 37-41: completed hearing, duration and subject",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "f6379dba277f53934d105154c3a9917cf78973b5d6c19d4c69de9e7971757e6c",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "965dcbf50125d7df4f35fd21d18345d67d1e90f1f862ebf4b7ae6245763f5f20",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_nvidia_hearing_dec3_2026",
+              "locator": "Lines 39-51: statements by committee members",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "f6379dba277f53934d105154c3a9917cf78973b5d6c19d4c69de9e7971757e6c",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "c246fd416e1dc4ade7b81e74bba624d3336ec32a8a1ca9f4975254427cc8631d",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_warren_closing_dec3_2026",
+              "locator": "Closing transcript lines 77-130: federal contacts and internal review exchange",
+              "inspected_at": "2026-12-04T05:04:27Z",
+              "document_sha256": "905ff75d9614fa32002a751707810e71a8be5bc3819fe6fa0bd77de7ba5be0fc",
+              "origin_group": "Senate Banking Committee minority",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "1b16941787145d9848d249a8b83e780f356a759f7fe15df91764db00ce591205",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_nvidia_hearing_dec3_2026",
+              "locator": "Lines 54-58: conditional Lutnick subpoena voice vote",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "f6379dba277f53934d105154c3a9917cf78973b5d6c19d4c69de9e7971757e6c",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "17a346babd5e307b9df86e3a0cd9204dd3a11f95e8d6cf55abe22288750b8a13",
+          "review_note": "Separately reviewed for consequences supported by the documented evidence stage."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "338b461bcabfa9d062cf464665b5e3e914c00ef9090f78f293ba4f537684b425",
+          "review_note": "Separately reviewed for the strongest relevant response and concrete follow-up tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "a7f7399155149996e3989aa645309b4a53bae5096da1e68065a9fb85ce53dcb7",
+          "review_note": "Separately reviewed to preserve uncertainty and state the evidence-bounded conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Will Lutnick appear on December 17, will a subpoena issue, and what documents or agency findings follow?"
+      ]
+    },
+    {
+      "review_id": "10.264.0:NAT-2026-11-09-004:48ca6da13243",
+      "entry_id": "NAT-2026-11-09-004",
+      "content_sha256": "48ca6da132430f70b7530ae39e6d9457d063d4462cd08aef570383f97eeea1ea",
+      "reviewed_at": "2026-12-04T05:04:41.755177Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "be532214ed24a66caca0357d9e114a104e296d3b07ff7b32a0f696d148ec2e09",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr2347_signed_dec3_2026",
+              "locator": "Signature notice: signed December 3 and bill title",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "0d37113677bacde38ecd9152ee7771fb8f95fc1cd80dd63aab291c59189eb9eb",
+              "origin_group": "The White House",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "ap_hr2347_signed_dec3_2026",
+              "locator": "Independent report of completed signature and congressional context",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "e66cd4209e5d502b279253e680b4dffdfbe0518966f137d656703223e73ef49e",
+              "origin_group": "Associated Press",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "b15d5e3707f088bd7a11b8f9e20f98b2992320c098553d80eee21a151428b84f",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr2347_signed_dec3_2026",
+              "locator": "Signature notice: enumerated statutory subjects",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "0d37113677bacde38ecd9152ee7771fb8f95fc1cd80dd63aab291c59189eb9eb",
+              "origin_group": "The White House",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "7058e580c6e702c4825d159af5ae07913eee917b1993db32383d402df9da1444",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr2347_signed_dec3_2026",
+              "locator": "Administration description of intended effects",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "0d37113677bacde38ecd9152ee7771fb8f95fc1cd80dd63aab291c59189eb9eb",
+              "origin_group": "The White House",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "ap_hr2347_signed_dec3_2026",
+              "locator": "Independent report: supporters, critics and projections",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "e66cd4209e5d502b279253e680b4dffdfbe0518966f137d656703223e73ef49e",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "e772cbbd411138e0b8c0937e6f772b91920cd97b408211721b55ad38418351ad",
+          "review_note": "Separately reviewed for consequences supported by the documented evidence stage."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "e3610769e1321e1295445a15df7e6c15f50213be6aa988919830ce983dade2d6",
+          "review_note": "Separately reviewed for the strongest relevant response and concrete follow-up tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "7129bf24e59e827566704d4db17eb9cc404bda64647abbacd9546a51847b4472",
+          "review_note": "Separately reviewed to preserve uncertainty and state the evidence-bounded conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "What do implementing agencies change, and what measurable project, cost, participation and environmental effects follow?"
       ]
     }
   ],
