@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "editorial_checked_at": "2026-12-04 12:04 AM EST",
+  "editorial_checked_at": "2026-12-04 12:12 PM EST",
   "quality_inputs_updated_at": "2026-11-20T12:13:49.640323Z",
   "external_registry_checked_at": "2026-11-20T12:13:49.640323Z",
   "federation_last_modified_at": "2026-08-25T14:40:23Z",
   "legacy_revisions_through": "2026-11-17",
-  "release_version": "10.264.0",
+  "release_version": "10.265.0",
   "canonical_files": {
     "legacy": "data/legacy_entries.json",
     "current": "data/current_entries.json",
@@ -18,26 +18,26 @@
   },
   "canonical_sha256": {
     "legacy": "308544622e51a4d0f11680c8cf49251ce65b9edb324502f9c9aa54e0314f87fc",
-    "current": "c0207f550d1ad36de04d7d2e9b1a694abe31901c43b2285d5c98a1f5ef204836",
-    "source_ledger": "8ba4b27d899af48f1ea14485988828f3726e4f0ad8b59a28a63460e3e7acab1f",
+    "current": "c7d71e86d79e80af0c2d3931404ac22f2bfb058d278ece2bb3fc161ceeb3f5d0",
+    "source_ledger": "28856dffa62fa5b6a54e1bb3031f1b4f03aa32356c645c8b3e58f5398ca1b00a",
     "federated": "4c2b2804949098a9b0a314b3f0ed44e74fc8ccb688ab84741922dd30fa1083f3",
     "legacy_revisions": "1647c42b6f9756a93a5786e30fe188673c6dd31ef8cb07fdf8b50ae3ceb7c47c",
-    "archive_registry": "3c5f31c4eec0e9ac067ab9867b0e49100308dad9e5f35849487dc842ba77c1bf",
-    "editorial_state": "c242ff5685684aeec9ace960283995ae54e2434e61abe7b2ead527fecf79db3b",
-    "truth_social_reviews": "0bdd412732f3b780b7c394a97ae79c52a1f648d4835a43e4296580d9fc765859"
+    "archive_registry": "d5f1440cf28f0b76836fd1d5564aed03d76f06692c0e8a61bfcf01a9301e3699",
+    "editorial_state": "1bb0f308184213439f5bb22c47d666a3edd522fe81db9cdc237931a47e9ebc66",
+    "truth_social_reviews": "671e7ac6c8cec09aae687345e1ed2136744a564007f70174678c3bba92adb76d"
   },
   "totals": {
     "canonical_legacy_rows": 4742,
     "canonical_legacy_entries": 4731,
     "active_legacy_entries": 4731,
     "superseded_legacy_tombstones": 11,
-    "bridged_national_entries": 591,
-    "full_archive_runtime_entries": 5322,
-    "current_layer_entries": 595,
+    "bridged_national_entries": 593,
+    "full_archive_runtime_entries": 5324,
+    "current_layer_entries": 597,
     "legacy_source_references": 6717,
-    "current_source_references": 2029,
-    "full_archive_runtime_source_references": 8738,
-    "full_archive_runtime_unique_urls": 7331
+    "current_source_references": 2038,
+    "full_archive_runtime_source_references": 8747,
+    "full_archive_runtime_unique_urls": 7340
   },
   "coverage": {
     "legacy_last_date": "2026-08-01",
@@ -419,38 +419,38 @@
     }
   },
   "current": {
-    "entries": 595,
-    "national_entries": 591,
+    "entries": 597,
+    "national_entries": 593,
     "in6_entries": 4,
-    "source_references": 2029,
-    "national_source_references": 2021,
-    "source_ledger_rows": 2037,
-    "used_source_ledger_rows": 2008,
+    "source_references": 2038,
+    "national_source_references": 2030,
+    "source_ledger_rows": 2046,
+    "used_source_ledger_rows": 2017,
     "unused_source_ledger_rows": 29,
-    "entries_with_one_source": 108,
-    "entries_with_one_source_percent": 18.2,
-    "national_entries_with_one_source": 106,
-    "national_entries_with_one_source_percent": 17.9,
-    "maybe_therefore_present": 595,
+    "entries_with_one_source": 107,
+    "entries_with_one_source_percent": 17.9,
+    "national_entries_with_one_source": 105,
+    "national_entries_with_one_source_percent": 17.7,
+    "maybe_therefore_present": 597,
     "maybe_therefore_missing": 0,
     "review_states": {
       "corrected": 3,
-      "current-standard-reviewed": 592
+      "current-standard-reviewed": 594
     },
-    "current_standard_reviewed": 595,
+    "current_standard_reviewed": 597,
     "current_standard_pending": 0,
     "most_used_publishers": [
       {
         "publisher": "Reuters",
-        "references": 505
+        "references": 506
       },
       {
         "publisher": "Associated Press",
-        "references": 334
+        "references": 335
       },
       {
         "publisher": "The White House",
-        "references": 89
+        "references": 90
       },
       {
         "publisher": "U.S. Department of Justice",
@@ -483,9 +483,9 @@
     ]
   },
   "review_traceability": {
-    "current_entries_with_content_bound_review": 478,
+    "current_entries_with_content_bound_review": 480,
     "current_entries_with_prior_status_only": 117,
-    "material_development_records": 980,
+    "material_development_records": 984,
     "retained_posts": 1000,
     "retained_post_text_states": {
       "not_recorded": 2,
@@ -493,9 +493,9 @@
       "reviewed": 851
     },
     "retained_post_media_states": {
-      "not_applicable": 646,
+      "not_applicable": 640,
       "pending": 131,
-      "reviewed": 204,
+      "reviewed": 210,
       "unavailable": 19
     },
     "definition": "Review-receipt coverage is separate from prior canonical review-state labels. Missing inspection records do not establish that content is false or that it was reviewed. Post-state counts refer only to the retained fallback, not the upstream archive total."
