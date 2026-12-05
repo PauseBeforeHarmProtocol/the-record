@@ -1,0 +1,71 @@
+from __future__ import annotations
+
+import json
+import re
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+MANIFEST = ROOT / "data/pages_external_artifacts.json"
+SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
+
+
+class PagesExternalArtifactsTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.payload = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.items = cls.payload["artifacts"]
+
+    def test_inventory_is_exact_and_unique(self) -> None:
+        self.assertEqual(self.payload["source_commit"], SOURCE_COMMIT)
+        self.assertEqual(self.payload["excluded_from_pages_count"], 562)
+        paths = [item["path"] for item in self.items]
+        self.assertEqual(len(paths), len(set(paths)))
+        self.assertEqual(
+            self.payload["excluded_from_pages_bytes"],
+            sum(item["size_bytes"] for item in self.items),
+        )
+
+    def test_only_old_root_aggregates_are_external(self) -> None:
+        retained = {
+            "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
+            "artifacts/THE_RECORD_NATIONAL_UPDATE_PACK_2026-07-18.zip",
+            "artifacts/THE_RECORD_IN6_UPDATE_PACK_2026-07-18.zip",
+        }
+        for item in self.items:
+            path = item["path"]
+            self.assertTrue(path.startswith("artifacts/"))
+            self.assertEqual(len(Path(path).parts), 2)
+            self.assertIn(Path(path).suffix.lower(), {".zip", ".pdf"})
+            dates = re.findall(r"2026-\d{2}-\d{2}", Path(path).name)
+            self.assertTrue(dates)
+            self.assertLess(dates[-1], "2026-11-20")
+            self.assertNotIn(path, retained)
+            self.assertTrue(
+                item["url"].startswith(
+                    "https://raw.githubusercontent.com/PauseBeforeHarmProtocol/the-record/"
+                    f"{SOURCE_COMMIT}/"
+                )
+            )
+
+    def test_pages_config_and_catalog_cover_every_item(self) -> None:
+        config = (ROOT / "_config.yml").read_text(encoding="utf-8")
+        catalog = (ROOT / "downloads/history/index.html").read_text(encoding="utf-8")
+        for item in self.items:
+            self.assertIn(json.dumps(item["path"]), config)
+            self.assertIn(item["url"], catalog)
+            self.assertIn(item["sha256"], catalog)
+
+    def test_legacy_url_recovery_is_installed(self) -> None:
+        page = (ROOT / "404.html").read_text(encoding="utf-8")
+        script = (ROOT / "assets/historical-download-redirect.js").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("assets/historical-download-redirect.js", page)
+        self.assertIn("pages_external_artifacts.json", script)
+        self.assertIn("window.location.replace(match.url)", script)
+
+
+if __name__ == "__main__":
+    unittest.main()

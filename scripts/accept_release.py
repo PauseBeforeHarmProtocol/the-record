@@ -159,11 +159,12 @@ def main() -> int:
         ("timeline-runtime", "smoke_test_timeline.py", []),
         ("packaging", "package_current_release.py", ["--check"]),
         ("current-pages", "build_current_pages.py", ["--check"]),
+        ("pages-staging", "build_pages_external_artifacts.py", ["--check"]),
         ("repository", "validate.py", []),
     ]
     steps = [(name, [py, f"scripts/{script}", *args]) for name, script, args in specs]
     steps += [("regression-tests", [py, "-m", "unittest", "discover", "-s", "tests", "-v"])]
-    steps += [("javascript-" + Path(p).stem, ["node", "--check", p]) for p in ("assets/site.js", "current_layer_bridge.js", "assets/truth-feed.js", "assets/archive-compat.js")]
+    steps += [("javascript-" + Path(p).stem, ["node", "--check", p]) for p in ("assets/site.js", "current_layer_bridge.js", "assets/truth-feed.js", "assets/archive-compat.js", "assets/historical-download-redirect.js")]
     steps += [("python-compilation", [py, "-m", "compileall", "-q", "scripts", "tests"]),
               ("zip-integrity", [py, "scripts/accept_release.py", "--gate", "zip-integrity"]),
               ("credential-scan", [py, "scripts/accept_release.py", "--gate", "credentials"]),
