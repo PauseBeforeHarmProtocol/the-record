@@ -129,11 +129,13 @@ def validate(root: Path = ROOT, base_ref: str | None = None) -> dict:
             require(start == parse_utc(expected), "research window must start at previous coverage boundary")
     if release.get("engineering_revision") and base_ref:
         previous_release = git_json(base_ref, "data/release.json", root)
-        prior_window = previous_release.get("research_window", {
-            "from_utc": legacy_checked_at(previous_release["window_started_at"]),
-            "through_utc": legacy_checked_at(previous_release["checked_at"]),
-            "precision": "minute",
-        })
+        prior_window = previous_release.get("research_window")
+        if prior_window is None:
+            prior_window = {
+                "from_utc": legacy_checked_at(previous_release["window_started_at"]),
+                "through_utc": legacy_checked_at(previous_release["checked_at"]),
+                "precision": "minute",
+            }
         require(start == parse_utc(prior_window["from_utc"]) and end == parse_utc(prior_window["through_utc"])
                 and boundary["precision"] == prior_window["precision"], "engineering release must preserve research window and precision")
         for path in ("data/current_entries.json", "data/source_ledger.json", "data/legacy_entries.json", "data/legacy_revisions.json"):

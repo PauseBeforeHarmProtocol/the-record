@@ -71,8 +71,9 @@ Phillip's standing maintenance instruction expressly authorizes opening a PR, wa
    7. `python scripts/build_legacy_bridge.py`
    8. `python scripts/package_current_release.py`
    9. `python scripts/build_current_pages.py`
-   10. `python scripts/validate.py`
-8. Repeat the same dependency order using each builder's `--check` mode where available: source ledger, legacy remediation ledger, legacy synchronization, archive metrics, README metrics, federated records, legacy bridge, packaging, current pages, then the repository validator. Packaging precedes page generation because the downloads page publishes the generated artifact hashes. Run the JavaScript syntax checks after the repository validator.
+   10. `python scripts/build_pages_external_artifacts.py`
+   11. `python scripts/validate.py`
+8. Repeat the same dependency order using each builder's `--check` mode where available: source ledger, legacy remediation ledger, legacy synchronization, archive metrics, README metrics, federated records, legacy bridge, packaging, current pages, Pages external-artifact inventory, then the repository validator. Packaging precedes page generation because the downloads page publishes the generated artifact hashes. The Pages inventory keeps byte-identical older aggregate files in Git while publishing SHA-pinned replacement links and enforcing the staged-source budget. Run the JavaScript syntax checks after the repository validator.
 9. Open a reviewable pull request and wait for GitHub Actions. Merge only when the evidence checks, local validation, deterministic checks, and CI all pass. Otherwise leave the pull request open and report the blocker.
 
 Ordinary six-hour currentizations should leave the large historical application body unchanged except for deterministic legacy synchronization when canonical legacy data actually changed. Current national entries and release metadata reach the published archive through the generated bridge.

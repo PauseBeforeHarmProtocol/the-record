@@ -1,16 +1,6 @@
 {
-  "version": "10.265.0",
-  "run_changes": {
-    "added_entry_ids": [
-      "NAT-2026-12-04-001",
-      "NAT-2026-12-04-002"
-    ],
-    "refreshed_entry_ids": [
-      "NAT-2026-08-28-012",
-      "NAT-2026-09-08-009"
-    ],
-    "retained_entry_ids": []
-  },
+  "version": "10.265.1",
+  "run_changes": null,
   "research_window": {
     "from_utc": "2026-12-04T05:04:41.755177Z",
     "through_utc": "2026-12-04T17:12:32.238222Z",
@@ -18,31 +8,20 @@
     "timezone": "America/Indiana/Indianapolis",
     "note": "Exact prior checked_at boundary through the final bounded source review. Four worthy developments passed the publication threshold without padding. The disclosed November 20–December 3 coverage gap remains a selected-catch-up limitation, not an exhaustive coverage claim."
   },
-  "release_iso": "2026-12-04",
-  "release_human": "December 4, 2026",
+  "release_iso": "2026-12-05",
+  "release_human": "December 5, 2026",
   "checked_at": "2026-12-04 12:12 PM EST",
-  "previous_version": "10.264.0",
-  "previous_checked_at": "2026-12-04 12:04 AM EST",
+  "previous_version": "10.265.0",
+  "previous_checked_at": "2026-12-04 12:12 PM EST",
   "window_started_at": "2026-12-04T05:04:41.755177Z",
   "window_ended_at": "2026-12-04T17:12:32.238222Z",
   "week_start": "2026-11-28",
   "week_end": "2026-12-04",
   "week_label": "November 28–December 4, 2026",
   "cutoff_start": "2026-07-13",
-  "new_entry_ids": [
-    "NAT-2026-12-04-001",
-    "NAT-2026-12-04-002",
-    "NAT-2026-08-28-012",
-    "NAT-2026-09-08-009"
-  ],
-  "added_entry_ids": [
-    "NAT-2026-12-04-001",
-    "NAT-2026-12-04-002"
-  ],
-  "refreshed_entry_ids": [
-    "NAT-2026-08-28-012",
-    "NAT-2026-09-08-009"
-  ],
+  "new_entry_ids": [],
+  "added_entry_ids": [],
+  "refreshed_entry_ids": [],
   "dedupe_resolutions": [
     {
       "entry_id": "NAT-2026-11-10-006",
@@ -1894,7 +1873,13 @@
   "retained_stages": [],
   "publication_transport_attempts": [],
   "maintenance_revision": null,
-  "engineering_revision": null,
+  "engineering_revision": {
+    "base_editorial_version": "10.265.0",
+    "base_commit": "a36253e1c544075ba0a9cdb74f0c5440748bfcff",
+    "recorded_at": "2026-12-05T17:13:53Z",
+    "scope": "Repair GitHub Pages deployment without changing canonical facts or the December 4 evidence cutoff. Exactly 562 pre-November 20 aggregate ZIP/PDF files remain byte-for-byte in Git and are served through SHA-pinned accepted-commit links, while current pages, canonical data, individual entry packs, receipts, Markdown briefs, recent aggregate downloads and three July 18 compatibility packs remain inside the Pages payload. A deterministic inventory, staged-source budget, historical catalog and legacy-URL recovery path are enforced in local and CI acceptance.",
+    "publication_acceptance_authority": "Phillip Linstrum's standing instruction to repair the existing two-site release through normal validation and CI gates."
+  },
   "legacy_quality": {
     "checked_at_utc": "2026-12-04T05:04:41.755177Z",
     "result": "queue_retained_no_material_change",

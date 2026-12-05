@@ -91,13 +91,13 @@ def footer() -> str:
 <div class="toast" role="status" aria-live="polite"></div>'''
 
 
-def document(*, title: str, description: str, body: str, active: str, extra_head: str = "") -> str:
+def document(*, title: str, description: str, body: str, active: str, extra_head: str = "", extra_scripts: str = "") -> str:
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(description, quote=True)}"><meta name="theme-color" content="#0b1320">{extra_head}<title>{esc(title)}</title><link rel="icon" href="{site_path('assets/brand/the-record-mark.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{site_path('assets/styles.css')}"></head><body>
 {header(active)}
 <main id="main">{body}</main>
 {footer()}
-<script src="{site_path('assets/site.js')}"></script></body></html>
+<script src="{site_path('assets/site.js')}"></script>{extra_scripts}</body></html>
 '''
 
 
@@ -507,6 +507,7 @@ def downloads_page(entries: list[dict]) -> str:
         ("Current-entry data", f"All {len(entries)} dated entries in one JSON file for reuse in future builds or research tools.", site_path("data/current_entries.json"), ROOT / "data/current_entries.json", "Download entry JSON"),
         ("Legacy restoration manifest", "Custody hashes, stable IDs, source indices, duplicate exclusions, and logged correction mappings for the recovered v13 corpus.", site_path("data/legacy_restoration_manifest.json"), ROOT / "data/legacy_restoration_manifest.json", "Download restoration manifest"),
         ("Source ledger CSV", f"A flat audit table of all {ledger_count} sources linked in this current layer.", site_path("data/source_ledger.csv"), ROOT / "data/source_ledger.csv", "Download source CSV"),
+        ("Historical aggregate downloads", "Older aggregate ZIP/PDF releases remain byte-for-byte in Git and are linked through a SHA-pinned inventory so they do not inflate the GitHub Pages deployment artifact.", site_path("downloads/history/index.html"), ROOT / "downloads/history/index.html", "Browse historical downloads"),
         ("Artifact checksums", "SHA-256 values for release artifacts, including every individual entry pack.", site_path("artifacts/SHA256SUMS.txt"), ROOT / "artifacts/SHA256SUMS.txt", "Download checksums"),
     ]
     featured.extend([
@@ -667,8 +668,14 @@ def archive_page() -> str:
 
 
 def not_found_page() -> str:
-    body = f'''<div class="container"><header class="page-head"><div class="eyebrow">404</div><h1>That record path does not exist.</h1><p>Return to the editorial front page or search the full archive.</p><div class="button-row"><a class="button button--primary" href="{site_path('index.html')}">Return home</a><a class="button button--ghost" href="{site_path('the-record.html#timeline')}">Search the archive</a></div></header></div>'''
-    return document(title="Not found · The Record", description="Page not found.", body=body, active="")
+    body = f'''<div class="container"><header class="page-head"><div class="eyebrow">404</div><h1>That record path does not exist.</h1><p id="legacy-download-status">Return to the editorial front page, search the full archive, or browse the preserved historical downloads.</p><div class="button-row"><a class="button button--primary" href="{site_path('index.html')}">Return home</a><a class="button button--ghost" href="{site_path('the-record.html#timeline')}">Search the archive</a><a class="button button--ghost" href="{site_path('downloads/history/index.html')}">Historical downloads</a></div></header></div>'''
+    return document(
+        title="Not found · The Record",
+        description="Page not found.",
+        body=body,
+        active="",
+        extra_scripts=f'<script src="{site_path("assets/historical-download-redirect.js")}"></script>',
+    )
 
 
 def build_pages() -> dict[Path, str]:
