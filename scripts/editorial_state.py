@@ -161,6 +161,21 @@ def rolling_window(release: dict) -> tuple[str, str]:
     return (end - timedelta(days=6)).isoformat(), end.isoformat()
 
 
+def render_coverage_notice(release: dict) -> str:
+    """Bind the visible current-run boundary to canonical release metadata.
+
+    The prose disclosure intentionally carries no timestamp of its own.  This
+    keeps a selected catch-up caveat durable while preventing a copied literal
+    from making the public homepage describe an older run as the active one.
+    """
+    disclosure = str(release.get("editorial_coverage_notice") or "").strip()
+    if not disclosure:
+        return ""
+    boundary = release["research_window"]["from_utc"]
+    parse_utc(boundary)
+    return f"{disclosure} This bounded run began at the exact {boundary} acceptance boundary."
+
+
 def weekly_entries(entries: list[dict], release: dict, state: dict) -> list[dict]:
     start, end = rolling_window(release)
     return sorted((e for e in entries if start <= activity_date(e, state) <= end),
