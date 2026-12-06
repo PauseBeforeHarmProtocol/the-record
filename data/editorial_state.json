@@ -11965,6 +11965,54 @@
       "provenance_path": "data/editorial_change_notes/10.265.0.json",
       "provenance_sha256": "1cc4b8a7c6c02737d16b132bd350a6f5678ef623254ead1f305bfcc1a27da3fc",
       "note": "Maybe the system resolves urgent supply problems, or later uses create costs. Therefore distinguish regulatory capacity from an exercised order."
+    },
+    {
+      "change_id": "10.266.0:NAT-2026-12-04-003:added",
+      "entry_id": "NAT-2026-12-04-003",
+      "as_of_utc": "2026-12-06T05:11:19.457531Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.266.0",
+      "summary": "The court certified a class and vacated DHS’s mandatory detention policy based solely on unadjusted status.",
+      "provenance_path": "data/editorial_change_notes/10.266.0.json",
+      "provenance_sha256": "f985351a6abffbb481f3ab6105282cebd0a4c8306f7bfbddcd7d881e7dedbce9",
+      "note": "Maybe other provisions still permit detention for individualized reasons, and an appellate court may narrow or reverse the ruling. Therefore the specific mandatory policy based purely on unadjusted status is vacated; the decision is not a blanket immunity from detention or an appellate-final judgment."
+    },
+    {
+      "change_id": "10.266.0:NAT-2026-10-05-005:material_refresh",
+      "entry_id": "NAT-2026-10-05-005",
+      "as_of_utc": "2026-12-06T05:11:19.457531Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.266.0",
+      "summary": "The Army carried out the sentence and pronounced Hasan dead; the event is now completed.",
+      "provenance_path": "data/editorial_change_notes/10.266.0.json",
+      "provenance_sha256": "f985351a6abffbb481f3ab6105282cebd0a4c8306f7bfbddcd7d881e7dedbce9",
+      "note": "Maybe the completed sentence provides long-delayed accountability for victims and families, while the defense’s due-process objection and the exceptional military procedure warrant continued scrutiny. Therefore the execution is recorded as implemented on December 5; the archive does not infer that it resolves the legal or moral dispute over military capital punishment."
+    },
+    {
+      "change_id": "10.266.0:NAT-2026-12-03-002:correction",
+      "entry_id": "NAT-2026-12-03-002",
+      "as_of_utc": "2026-12-06T05:11:19.457531Z",
+      "timestamp_precision": "second",
+      "kind": "correction",
+      "release_version": "10.266.0",
+      "summary": "The official Justice Department list corrects the preliminary batch count from 63 to 64.",
+      "provenance_path": "data/editorial_change_notes/10.266.0.json",
+      "provenance_sha256": "f985351a6abffbb481f3ab6105282cebd0a4c8306f7bfbddcd7d881e7dedbce9",
+      "note": "Maybe the grants correct excessive or outdated punishments, while individual cases may raise different process, equity or victim-impact questions. Therefore correct the batch to the official total of 64, preserve the initial 63 report as historical evidence and withhold recipient-specific conclusions until the warrants can be inspected."
+    },
+    {
+      "change_id": "10.266.0:NAT-2026-12-02-002:material_refresh",
+      "entry_id": "NAT-2026-12-02-002",
+      "as_of_utc": "2026-12-06T05:11:19.457531Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.266.0",
+      "summary": "The enrolled H.R. 185 was presented to the President; disposition remains pending.",
+      "provenance_path": "data/editorial_change_notes/10.266.0.json",
+      "provenance_sha256": "f985351a6abffbb481f3ab6105282cebd0a4c8306f7bfbddcd7d881e7dedbce9",
+      "note": "Maybe presentment leads to enactment and enforceable access remedies, or the President may veto or take no immediate action. Therefore update the stable H.R. 185 event to “presented to President” while keeping signature, legal force, file release and actual compliance unproved."
     }
   ],
   "reviews": [
@@ -172392,6 +172440,582 @@
       ],
       "unresolved_questions": [
         "How will states, Tribes, applicants and courts respond after the February 2, 2027 effective date?"
+      ]
+    },
+    {
+      "review_id": "10.266.0:NAT-2026-10-05-005:dde09e199dcd",
+      "entry_id": "NAT-2026-10-05-005",
+      "content_sha256": "dde09e199dcd3f5d7a8aaaf7a20b789a6cf1d91c96686d1a54e8925023be8012",
+      "reviewed_at": "2026-12-06T05:11:19.457531Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "24110d5945966cfe02a37c3ceac2afa69c97c63605e94214fea9f9551a06e4ad",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_hasan_firing_oct6",
+              "locator": "Reuters article body inspected through the search service; named Pentagon spokesperson, approval, method, scheduling status and execution-method context read.",
+              "inspected_at": "2026-10-06T09:57:30Z",
+              "document_sha256": "9a042182b6540e27364910954c3057423f9d961dc7636091f0a0f7414cb23f99",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "ap_hasan_firing_oct6",
+              "locator": "AP article inspected; independently reports the named Pentagon announcement, conviction, pending Army scheduling and last military execution context.",
+              "inspected_at": "2026-10-06T09:57:30Z",
+              "document_sha256": "f7d30e763a379ad6b8dce5ec935c832b0cc2b5a7cac30dff00ccaa9acbba7179",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "09df162f81c32edde060cab67a3dc1d0aa4d4ea69b5e3c7f56648d348d3f9e9d",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "army_hasan_sentence_aug2013",
+              "locator": "Official Army article inspected for the 2013 court-martial convictions and death sentence.",
+              "inspected_at": "2026-10-06T09:57:30Z",
+              "document_sha256": "79d2c897c6e2658c800b4163da618a43911b024a5b974ce3a4fe361b3932f50a",
+              "origin_group": "U.S. Army",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "e43a86536535ca364c3c45d8ad6c79aa2c1f77a83c3cd91225f016d4a49d669d",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hasan_livestream_oct8",
+              "locator": "Complete AP report inspected for the December 3 date, Fort Hood location, livestream announcement and unresolved habeas possibility.",
+              "inspected_at": "2026-10-08T21:59:03Z",
+              "document_sha256": "75a0537110ae2ee92b6dbbc2f3de21c16b846a5c6cb2873763205277843d482e",
+              "origin_group": "Associated Press",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "ee1822f790db75cf503a5d64df81f80c553d913c3146c13d157ebfcaea45d350",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hasan_livestream_oct8",
+              "locator": "Complete AP report inspected for the December 3 date, Fort Hood location, livestream announcement and unresolved habeas possibility.",
+              "inspected_at": "2026-10-08T21:59:03Z",
+              "document_sha256": "75a0537110ae2ee92b6dbbc2f3de21c16b846a5c6cb2873763205277843d482e",
+              "origin_group": "Associated Press",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "reuters_hasan_firing_oct6",
+              "locator": "Reuters article body inspected through the search service; named Pentagon spokesperson, approval, method, scheduling status and execution-method context read.",
+              "inspected_at": "2026-10-06T09:57:30Z",
+              "document_sha256": "9a042182b6540e27364910954c3057423f9d961dc7636091f0a0f7414cb23f99",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "017204668834eb35db4b51468e9b625ac6bec8405a3a0c219c46fe0187225769",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_hasan_firing_oct6",
+              "locator": "Reuters article body inspected through the search service; named Pentagon spokesperson, approval, method, scheduling status and execution-method context read.",
+              "inspected_at": "2026-10-06T09:57:30Z",
+              "document_sha256": "9a042182b6540e27364910954c3057423f9d961dc7636091f0a0f7414cb23f99",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "5ea96be3a18e2bb407367300dd780c12755dc86bfe56678afa122d8cb9186481",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hasan_livestream_oct8",
+              "locator": "Complete AP report inspected for the December 3 date, Fort Hood location, livestream announcement and unresolved habeas possibility.",
+              "inspected_at": "2026-10-08T21:59:03Z",
+              "document_sha256": "75a0537110ae2ee92b6dbbc2f3de21c16b846a5c6cb2873763205277843d482e",
+              "origin_group": "Associated Press",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 6,
+          "fact_sha256": "9238b8bafd079a8ac7ec1b2eb926ed2df637714f014238a507828465bc3954c2",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "truth_hasan_no_livestream_oct15",
+              "locator": "Exact normalized evidence extract retained in data/editorial_change_notes/10.150.0.json; scope and status bounded in the entry.",
+              "inspected_at": "2026-10-15T15:59:59Z",
+              "document_sha256": "14b7146b29a69bf1c26e463cf3d5d00c89749fb0136cf68f9a2230a94361733a",
+              "origin_group": "Truth Social / Donald J. Trump",
+              "evidence_status": "publication_only"
+            },
+            {
+              "source_id": "ap_hasan_no_livestream_oct15",
+              "locator": "Exact normalized evidence extract retained in data/editorial_change_notes/10.150.0.json; scope and status bounded in the entry.",
+              "inspected_at": "2026-10-15T15:59:59Z",
+              "document_sha256": "436b0d02767e5856c85c2d7d5a058422436de20ed559b15e91cf2f641b1b92ec",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 7,
+          "fact_sha256": "aa6fc3c06a99bafa20796720068e434379a31254af62bf251eb86467475abcc9",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "truth_hasan_no_livestream_oct15",
+              "locator": "Exact normalized evidence extract retained in data/editorial_change_notes/10.150.0.json; scope and status bounded in the entry.",
+              "inspected_at": "2026-10-15T15:59:59Z",
+              "document_sha256": "14b7146b29a69bf1c26e463cf3d5d00c89749fb0136cf68f9a2230a94361733a",
+              "origin_group": "Truth Social / Donald J. Trump",
+              "evidence_status": "publication_only"
+            },
+            {
+              "source_id": "ap_hasan_no_livestream_oct15",
+              "locator": "Exact normalized evidence extract retained in data/editorial_change_notes/10.150.0.json; scope and status bounded in the entry.",
+              "inspected_at": "2026-10-15T15:59:59Z",
+              "document_sha256": "436b0d02767e5856c85c2d7d5a058422436de20ed559b15e91cf2f641b1b92ec",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 8,
+          "fact_sha256": "fb5b5a9ea6616afde69a831fef2de8f1776f746cb1c49df0eca551f43516bb04",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hasan_no_livestream_oct15",
+              "locator": "Exact normalized evidence extract retained in data/editorial_change_notes/10.150.0.json; scope and status bounded in the entry.",
+              "inspected_at": "2026-10-15T15:59:59Z",
+              "document_sha256": "436b0d02767e5856c85c2d7d5a058422436de20ed559b15e91cf2f641b1b92ec",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 9,
+          "fact_sha256": "dfc201ea984953908fee9fd8fbcf07bccb1b1382bbb3d24c9e5cd3709d0305a5",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "army_hasan_execution_dec5_2026",
+              "locator": "Execution date, time, method and historical firsts",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "948b7611c8c842ce6b6111d8e9038ad809190a54fefbdbae0bf8ecf1af9aa133",
+              "origin_group": "U.S. Army",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "ap_hasan_execution_dec5_2026",
+              "locator": "Independent report of completed execution",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "5f4e725695a7cad81bd2a6343ed75873f4f4e472165d323495d968b7f75117ca",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 10,
+          "fact_sha256": "c89edd0d23120f95fe81ad8d20250213a899329c26793c55dd029f20e1cd7d32",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "army_hasan_execution_dec5_2026",
+              "locator": "Authorized witnesses and protocol account",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "948b7611c8c842ce6b6111d8e9038ad809190a54fefbdbae0bf8ecf1af9aa133",
+              "origin_group": "U.S. Army",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "ap_hasan_execution_dec5_2026",
+              "locator": "Independent witness and no-public-broadcast context",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "5f4e725695a7cad81bd2a6343ed75873f4f4e472165d323495d968b7f75117ca",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 11,
+          "fact_sha256": "5d7ebd741429577436014eeff19e64f43750a4a439680f14667a2f4c5e9f72c1",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hasan_execution_dec5_2026",
+              "locator": "Quoted federal public defender response",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "5f4e725695a7cad81bd2a6343ed75873f4f4e472165d323495d968b7f75117ca",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "7c2b305f9a31c28cb06dd8c4617fd5b46da269777f6e0bb1ce3980602d3c7b95",
+          "review_note": "Separately reviewed for consequences supported by the documented evidence stage."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "01689d55c289f1941290b15f36f38184300b85f69e1ec69f5bd191477a58ce54",
+          "review_note": "Separately reviewed for the strongest relevant response and concrete follow-up tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "ef5e47dff2718c5c15da3dd5aa0bfdbd4a3529830cdc380314fa8d65ebdc790c",
+          "review_note": "Separately reviewed to preserve uncertainty and state the evidence-bounded conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Whether any protocol investigation or post-execution proceeding materially changes the documented implementation record."
+      ]
+    },
+    {
+      "review_id": "10.266.0:NAT-2026-12-03-002:cc178926eab1",
+      "entry_id": "NAT-2026-12-03-002",
+      "content_sha256": "cc178926eab1df1bbf650a7e0904a55502ebfea2bb7f5cd32ceaadc9e79619e4",
+      "reviewed_at": "2026-12-06T05:11:19.457531Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "e36011fc74092e0a60b5d23532e491215922d6031ccfaeabd5a6994d6daa3142",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_clemency_63_dec3_2026",
+              "locator": "Initial White House-confirmed count reported as 63",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "3c9262575f66825ec4b7923778689570607cdac10d27e1f5a93373b78f4a723d",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "cbs_clemency_63_dec3_2026",
+              "locator": "Second independent report of initial 63 count",
+              "inspected_at": "2026-12-04T05:01:31Z",
+              "document_sha256": "2fb6786e5352c35d236f74a7840c516161cd73659ae12edfe5a1262311aca59e",
+              "origin_group": "CBS News",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "8b6562e374c0363ecaff4239e9cb912824e913b5bb21f9f04df95f68d4eb1965",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_trump_clemency_index_sep5",
+              "locator": "December 2 sections: 59 pardons, two posthumous pardons and three commutations",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "e2d0d4bfd4e58aba95f2b7f46d0ea39f54b67aa555155a2321e6aae51da3fa5e",
+              "origin_group": "U.S. Department of Justice",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "da298bbf741eddf6d5df3584f86d86a3812209532279ed7c17d95cb947835a91",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_trump_clemency_index_sep5",
+              "locator": "Recipient tables and “warrants forthcoming” labels",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "e2d0d4bfd4e58aba95f2b7f46d0ea39f54b67aa555155a2321e6aae51da3fa5e",
+              "origin_group": "U.S. Department of Justice",
+              "evidence_status": "implemented"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "8300b160cca681849cc55fbbe8307cc9b3e5bf3da58086d691e258db98d0f108",
+          "review_note": "Separately reviewed for consequences supported by the documented evidence stage."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "e09aa981f0b5e2d8a477b5fbfd0fc86e3120d470db274df79b505dd3c51a02e9",
+          "review_note": "Separately reviewed for the strongest relevant response and concrete follow-up tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "67cb8e7b43b11070338e29ab966a188cfd57920f016cef1b8f4e187233d404f5",
+          "review_note": "Separately reviewed to preserve uncertainty and state the evidence-bounded conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "What do the individual warrants show about exact operative terms, conditions and recipient-specific consequences?"
+      ]
+    },
+    {
+      "review_id": "10.266.0:NAT-2026-12-02-002:64a4789711dc",
+      "entry_id": "NAT-2026-12-02-002",
+      "content_sha256": "64a4789711dcdef244d74440eea2d829a43772d5aa3812cb8f50a24e963e8457",
+      "reviewed_at": "2026-12-06T05:11:19.457531Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "346a6a509b43bea5ca8b6c2331d0875d13f07b70ea872c0019ac608689a7da60",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dec3_backfill_clerk01",
+              "locator": "Roll Call 333, measure and vote totals",
+              "inspected_at": "2026-12-03T13:41:06Z",
+              "document_sha256": "3429d68d205831a2c100dd41619f63e60af32335652c382d0195dd9c084e094e",
+              "origin_group": "Office of the Clerk, U.S. House",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "dec3_backfill_senate02",
+              "locator": "December 2 floor log for H.R. 185",
+              "inspected_at": "2026-12-03T13:41:10Z",
+              "document_sha256": "60e35d6a6ee42c48c41d810f391feda8c1970586f930b93fafcf6e728dfe3ebd",
+              "origin_group": "U.S. Senate Daily Press Gallery",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "3289ab6f828df8437973084a9b9b903a719fcdd6efe3a15715707de60133ec4c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dec3_backfill_epbill",
+              "locator": "H.R. 185 section 2(a), adding sections 4(a) (enforcement) and 4(b) (victim access and protections) to the original Act, pp. 2–6",
+              "inspected_at": "2026-12-03T13:41:06Z",
+              "document_sha256": "ea1207641b6e3868cc969a823b37d39d6343dfad84855a695ba7a6c6f15f1816",
+              "origin_group": "U.S. House",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "125b00ecc000fb8a7e59bc6f1d598cff5bddf5ba61444433eb86327d566fdeb8",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dec3_backfill_epap",
+              "locator": "White House response in AP’s passage report",
+              "inspected_at": "2026-12-03T13:41:07Z",
+              "document_sha256": "45ff12bf1cda88011d56dd01fc16a88fe077df95160c1816e3bbc800797fbaab",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "3641a58ab2587aaa98beedadac21891fab6c4061dced0b4151083ff2eca004d4",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "govinfo_hr185_enrolled_dec4_2026",
+              "locator": "Enrolled-bill metadata and full enrolled text",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "e790560e620092e3fd1b0b0b3bf93ad6b75a5f161119c32678cbf103201a2fcf",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "d92d2ef2611c32f76cff19ca72e0131ec227c190f22b373b6bd9116b3a6ad9a5",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "truevote_hr185_presented_dec4_2026",
+              "locator": "Action history: presented to President December 4",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "d2fcec20e483d4b4725c53de762123565a7e7e9d647e9509b7abcb19cd051216",
+              "origin_group": "True Vote / official congressional action data",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "govinfo_hr185_enrolled_dec4_2026",
+              "locator": "December 4 enrolled-bill publication; no public-law status",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "e790560e620092e3fd1b0b0b3bf93ad6b75a5f161119c32678cbf103201a2fcf",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "ordered"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "e60743e3cdb26ec8164c0768023f63786b8337d17eb988ef593740845cf859e7",
+          "review_note": "Separately reviewed for consequences supported by the documented evidence stage."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "c6ac480e9ad6aab62d9a8f28a161edcf17b40f01a115d1f6b41574d42653a4e4",
+          "review_note": "Separately reviewed for the strongest relevant response and concrete follow-up tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "6dd0cd6c9f137140d8b6fc58d702f94baf9f74cb575093a4f618caee8e5a26df",
+          "review_note": "Separately reviewed to preserve uncertainty and state the evidence-bounded conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "What is the authoritative presidential disposition, and if enacted, what records are actually disclosed or obtained?"
+      ]
+    },
+    {
+      "review_id": "10.266.0:NAT-2026-12-04-003:f5da07fabe45",
+      "entry_id": "NAT-2026-12-04-003",
+      "content_sha256": "f5da07fabe45f2fffae6693e1111913920cd8066a0c4c7237d939e4a4c65851d",
+      "reviewed_at": "2026-12-06T05:11:19.457531Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "299e2bec468a5f5ca3819e4dbb84d9ee94032cb9e4c7c87ba120fce50baedddd",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dmass_jean_a_order_dec4_2026",
+              "locator": "Order and disposition, pp. 1 and 15–16",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "2230711ece836c9f50ef7629f5369d44820f210269643dfb7721e2586ac3954a",
+              "origin_group": "U.S. District Court for the District of Massachusetts",
+              "evidence_status": "enjoined"
+            },
+            {
+              "source_id": "ap_refugee_detention_vacatur_dec5_2026",
+              "locator": "Independent report of class certification and vacatur",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "fc37bf9e21a874ec894c577e893b650f05016e4b89c21255bdca6f727d28426e",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "cad75c58edfe0d15452f7f4b5a237766fe21ce6b1b224d3d59e430c5ee1f36be",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dmass_jean_a_order_dec4_2026",
+              "locator": "Policy history and Section 1159 analysis, pp. 3–15",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "2230711ece836c9f50ef7629f5369d44820f210269643dfb7721e2586ac3954a",
+              "origin_group": "U.S. District Court for the District of Massachusetts",
+              "evidence_status": "enjoined"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "59d868eb21b36803f8410d2e46aab968c118cab88d7742dff8654b16c444b340",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dmass_jean_a_order_dec4_2026",
+              "locator": "Footnote 10 limiting the holding, p. 15",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "2230711ece836c9f50ef7629f5369d44820f210269643dfb7721e2586ac3954a",
+              "origin_group": "U.S. District Court for the District of Massachusetts",
+              "evidence_status": "enjoined"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "11d184ef1ef73f59a61f065d8675595e1ab34a92ad4ce8f63ab413b027c6b751",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dmass_jean_a_order_dec4_2026",
+              "locator": "Government arguments and court analysis, pp. 5–15",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "2230711ece836c9f50ef7629f5369d44820f210269643dfb7721e2586ac3954a",
+              "origin_group": "U.S. District Court for the District of Massachusetts",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "ap_refugee_detention_vacatur_dec5_2026",
+              "locator": "No immediate additional administration response reported",
+              "inspected_at": "2026-12-06T05:11:19.457531Z",
+              "document_sha256": "fc37bf9e21a874ec894c577e893b650f05016e4b89c21255bdca6f727d28426e",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "ac9d4a70c09b4d3d2b145badda69eae055acac6660521e85ca651990f674ce07",
+          "review_note": "Separately reviewed for consequences supported by the documented evidence stage."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "9b99fb0c8479e1dcff1e6ea6c7ba1f8327670c4726ccddf4215de73c3fb37e91",
+          "review_note": "Separately reviewed for the strongest relevant response and concrete follow-up tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "f19d9da3bd8a70d664457984ac7276282d8764b20eb0a32f711febbb5a9dd579",
+          "review_note": "Separately reviewed to preserve uncertainty and state the evidence-bounded conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Whether the government seeks or obtains a stay or appeal and how agencies implement the vacatur."
       ]
     }
   ],
