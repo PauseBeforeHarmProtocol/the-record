@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from editorial_state import (SNAPSHOT_FILES, activity_date, artifact_names, digest,
                              entry_content_hash, load_state, parse_utc, post_content_hash,
-                             rolling_window, validate_snapshot, validate_frozen_artifacts, weekly_entries)
+                             render_coverage_notice, rolling_window, validate_snapshot,
+                             validate_frozen_artifacts, weekly_entries)
 from accept_release import execute_steps, scan_text, zip_gate
 from package_current_release import entry_pack_zip_time, stable_zip
 from update_truth_social_feed import pending_reviews, format_eastern, parse_timestamp
@@ -68,6 +69,15 @@ class ChronologyTests(unittest.TestCase):
 
     def test_utc_midnight_is_previous_indianapolis_date(self):
         self.assertEqual(format_eastern(parse_timestamp("2026-09-07T02:35:49Z")), "2026-09-06 10:35:49 PM EDT")
+
+    def test_visible_coverage_boundary_comes_from_active_release_metadata(self):
+        release = {
+            "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3.",
+            "research_window": {"from_utc": "2026-12-04T17:12:32.238222Z"},
+        }
+        visible = render_coverage_notice(release)
+        self.assertIn(release["research_window"]["from_utc"], visible)
+        self.assertNotIn("2026-12-03T17:14:16.317492Z", visible)
 
 
 class ReviewTests(unittest.TestCase):

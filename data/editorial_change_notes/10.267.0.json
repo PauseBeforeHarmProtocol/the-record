@@ -1,0 +1,95 @@
+{
+  "version": "10.267.0",
+  "checked_at_utc": "2026-12-06T17:13:29.539193Z",
+  "scope": "Exact-boundary noon review from 10.266.0 through 12:13:29 PM EST, with two selected-catch-up additions, two same-event material updates, ten reviewed Truth Social text leads, Trump TV metadata inspection, four external-archive checks and a homepage coverage-boundary display correction. The November 20–December 3 gap remains selected catch-up rather than exhaustive coverage.",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-04-004",
+      "kind": "added",
+      "summary": "The court imposed a six-month prison sentence and $2.25 million fine after Bolton’s guilty plea.",
+      "fields_changed": [
+        "checked_at",
+        "date",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "id",
+        "institutions",
+        "maybe_therefore",
+        "pack_filename",
+        "pack_path",
+        "review_status",
+        "scope",
+        "significance",
+        "sources",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-12-03-003",
+      "kind": "added",
+      "summary": "HUD opened investigations at 28 institutions without making a discrimination finding.",
+      "fields_changed": [
+        "checked_at",
+        "date",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "id",
+        "institutions",
+        "maybe_therefore",
+        "pack_filename",
+        "pack_path",
+        "review_status",
+        "scope",
+        "significance",
+        "sources",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-08-31-009",
+      "kind": "refreshed",
+      "summary": "Agency-reported trucking-enforcement totals materially advance the stable campaign record.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-08-27-008",
+      "kind": "refreshed",
+      "summary": "DOJ’s second Illinois complaint advances the stable in-state-tuition litigation campaign to 28 filed matters.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    }
+  ],
+  "engineering_changes": [
+    "The homepage now binds its visible current-run start to research_window.from_utc instead of carrying a copied timestamp literal.",
+    "A regression asserts that visible coverage uses the active release boundary while the separate selected-catch-up disclosure remains intact."
+  ]
+}

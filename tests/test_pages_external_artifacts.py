@@ -19,7 +19,7 @@ class PagesExternalArtifactsTest(unittest.TestCase):
 
     def test_inventory_is_exact_and_unique(self) -> None:
         self.assertEqual(self.payload["source_commit"], SOURCE_COMMIT)
-        self.assertEqual(self.payload["excluded_from_pages_count"], 562)
+        self.assertEqual(self.payload["excluded_from_pages_count"], 566)
         paths = [item["path"] for item in self.items]
         self.assertEqual(len(paths), len(set(paths)))
         self.assertEqual(
@@ -40,7 +40,7 @@ class PagesExternalArtifactsTest(unittest.TestCase):
             self.assertIn(Path(path).suffix.lower(), {".zip", ".pdf"})
             dates = re.findall(r"2026-\d{2}-\d{2}", Path(path).name)
             self.assertTrue(dates)
-            self.assertLess(dates[-1], "2026-11-20")
+            self.assertLess(dates[-1], "2026-12-03")
             self.assertNotIn(path, retained)
             self.assertTrue(
                 item["url"].startswith(

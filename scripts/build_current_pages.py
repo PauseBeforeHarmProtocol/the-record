@@ -8,7 +8,8 @@ from collections import defaultdict
 from pathlib import Path
 
 from editorial_state import (LOCAL_ZONE, activity_date, activity_key, artifact_names, developments,
-                             load_state, matching_review, parse_utc, rolling_window, weekly_entries)
+                             load_state, matching_review, parse_utc, render_coverage_notice,
+                             rolling_window, weekly_entries)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -620,7 +621,7 @@ def home_page(entries: list[dict], ledger: dict) -> str:
             f"{len(RELEASE['added_entry_ids'])} national additions and {len(RELEASE['refreshed_entry_ids'])} material refreshes accumulated since public release {CONSOLIDATION['base_public_release']} are consolidated here. "
             "Original source reviews and evidence times are retained; this publication is not a new research scan."
         )
-    coverage_note = RELEASE.get("editorial_coverage_notice")
+    coverage_note = render_coverage_notice(RELEASE)
     coverage_notice = f'<p>{esc(coverage_note)}</p>' if coverage_note else ""
     body = f'''<section class="hero"><div class="hero-inner"><div><div class="kicker">A living Trump accountability archive · updated {RELEASE_DATE}</div><h1>The full searchable archive, not just the latest headline.</h1><p>This page is the editorial front door: a concise view of newly verified developments. The full searchable archive currently renders {totals["full_archive_runtime_entries"]:,} active dated entries with {totals["full_archive_runtime_source_references"]:,} attached source references across years, topics, people, institutions, and the timeline; its coverage status and legacy review backlog remain disclosed.</p><div class="hero-actions"><a class="button button--primary" href="{site_path('the-record.html#home')}">Enter the full archive</a><a class="button button--secondary" href="{site_path('the-record.html#timeline')}">Search the timeline</a><a class="button button--ghost" href="{site_path('weekly/index.html')}">Latest seven days</a></div></div><aside class="hero-stamp"><div class="eyebrow">Archive state</div><strong>Current through {CHECKED_AT}</strong><p>{archive_state_summary}</p>{coverage_notice}</aside></div><figure class="hero-art"><img src="{site_path('assets/brand/the-record-hero.png')}" alt="An illuminated evidence archive connecting sourced records across a living accountability timeline" width="1672" height="941" fetchpriority="high" decoding="async"></figure></section>
 <div class="container"><section class="stats" aria-label="Archive and release statistics"><div class="stat"><strong>{totals["full_archive_runtime_entries"]:,}</strong><span>generated full-archive entries</span></div><div class="stat"><strong>{totals["full_archive_runtime_unique_urls"]:,}</strong><span>distinct full-archive source URLs</span></div><div class="stat"><strong>{national_count}</strong><span>verified current national entries</span></div><div class="stat"><strong>{len(weekly)}</strong><span>records in this seven-day window</span></div></section>

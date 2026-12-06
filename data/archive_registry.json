@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "active_registry",
-  "checked_at": "2026-12-06T05:11:19.457531Z",
+  "checked_at": "2026-12-06T17:13:29.539193Z",
   "registry_purpose": "Describe independent Trump-related archives as a federated research network without pretending that unlike record units are interchangeable or additive.",
   "invariants": [
     "An upstream archive is a discovery and corroboration source, not an automatic authority for The Record.",
@@ -115,26 +115,26 @@
         {
           "metric_id": "trump_archive.total_items",
           "as_reported_label": "total items",
-          "value": 16384,
+          "value": 16392,
           "unit": "public_statement_or_document_item",
           "scope": "all items displayed in the archive monthly index",
           "comparability_group": "raw_public_expression",
-          "observed_at": "2026-12-06T05:11:19.457531Z",
+          "observed_at": "2026-12-06T17:13:29.539193Z",
           "source_url": "https://trump-archive.com/archive",
           "upstream_display_date": null,
-          "note": "Primary /archive index directly displayed 16,384 total items. No canonical import or sum with The Record events."
+          "note": "Primary /archive index directly displayed 16,392 total items. No canonical import or sum with The Record events."
         },
         {
           "metric_id": "trump_archive.truth_social_posts",
           "as_reported_label": "Truth Social posts",
-          "value": 13638,
+          "value": 13646,
           "unit": "truth_social_post",
           "scope": "Truth Social posts within the archive index",
           "comparability_group": "raw_public_expression",
-          "observed_at": "2026-12-06T05:11:19.457531Z",
+          "observed_at": "2026-12-06T17:13:29.539193Z",
           "source_url": "https://trump-archive.com/archive",
           "upstream_display_date": null,
-          "note": "Primary /archive index directly displayed 13,638 Truth Social posts. No canonical import or sum with The Record events."
+          "note": "Primary /archive index directly displayed 13,646 Truth Social posts. No canonical import or sum with The Record events."
         },
         {
           "metric_id": "trump_archive.speeches_transcripts",
@@ -192,14 +192,22 @@
         "content_import_permission_state": "license_review_required"
       },
       "last_check": {
-        "checked_at": "2026-12-04T17:12:32.238222Z",
-        "state": "verified_unchanged",
+        "checked_at": "2026-12-06T17:13:29.539193Z",
+        "state": "verified_changed",
         "verification_pages": [
           "https://trump-archive.com/archive"
         ],
-        "note": "Primary archive index displayed 16,339 total items, 13,596 Truth Social posts and 2,070 speeches/transcripts, unchanged from the prior verified measurement. Distinct units preserved; zero canonical imports."
+        "note": "Primary archive index displayed 16,392 total items, 13,646 Truth Social posts and 2,070 speeches/transcripts. Distinct units preserved; zero canonical imports."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-04T17:12:32.238222Z",
+          "state": "verified_unchanged",
+          "verification_pages": [
+            "https://trump-archive.com/archive"
+          ],
+          "note": "Primary archive index displayed 16,339 total items, 13,596 Truth Social posts and 2,070 speeches/transcripts, unchanged from the prior verified measurement. Distinct units preserved; zero canonical imports."
+        },
         {
           "checked_at": "2026-11-19T23:07:44.379855Z",
           "state": "verified_changed",
@@ -3197,14 +3205,22 @@
         "content_import_permission_state": "bulk_permission_or_feed_required"
       },
       "last_check": {
-        "checked_at": "2026-12-04T17:12:32.238222Z",
+        "checked_at": "2026-12-06T17:13:29.539193Z",
         "state": "verified_unchanged",
         "verification_pages": [
           "https://www.undotrump.com/"
         ],
-        "note": "Primary project page displayed 1,264 tracked actions, 995 active, 44 in courts and 42 restored, unchanged from the prior verified measurement. Distinct units preserved; zero canonical imports."
+        "note": "Primary project page remained at 1,264 tracked actions, 995 active, 44 in courts and 42 restored. Distinct units preserved; zero canonical imports."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-04T17:12:32.238222Z",
+          "state": "verified_unchanged",
+          "verification_pages": [
+            "https://www.undotrump.com/"
+          ],
+          "note": "Primary project page displayed 1,264 tracked actions, 995 active, 44 in courts and 42 restored, unchanged from the prior verified measurement. Distinct units preserved; zero canonical imports."
+        },
         {
           "checked_at": "2026-11-19T23:07:44.379855Z",
           "state": "verified_unchanged",
@@ -4390,14 +4406,22 @@
         "content_import_permission_state": "permission_or_documented_feed_required"
       },
       "last_check": {
-        "checked_at": "2026-12-04T17:12:32.238222Z",
+        "checked_at": "2026-12-06T17:13:29.539193Z",
         "state": "verified_unchanged",
         "verification_pages": [
           "https://immpolicytracking.org/policies/"
         ],
-        "note": "Primary policies page displayed 1,852 policies and actions, unchanged from the prior verified measurement. Distinct units preserved; zero canonical imports."
+        "note": "Primary policies page displayed 1,854 policy actions, unchanged from the prior verified measurement. Distinct units preserved; zero canonical imports."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-04T17:12:32.238222Z",
+          "state": "verified_unchanged",
+          "verification_pages": [
+            "https://immpolicytracking.org/policies/"
+          ],
+          "note": "Primary policies page displayed 1,852 policies and actions, unchanged from the prior verified measurement. Distinct units preserved; zero canonical imports."
+        },
         {
           "checked_at": "2026-11-19T23:07:44.379855Z",
           "state": "verified_changed",
@@ -5856,46 +5880,46 @@
         {
           "metric_id": "record47.approved_entries",
           "as_reported_label": "Entries",
-          "value": 7579,
+          "value": 8015,
           "unit": "executive_conduct_entry",
           "scope": "approved archive entries",
           "comparability_group": "structured_executive_conduct",
-          "observed_at": "2026-11-18T23:08:43.925219Z",
-          "source_url": "https://api.record47.org/entries?limit=1",
-          "note": "Verified against original public API response; count/entries totals agree. Homepage display is older and remains an unresolved source inconsistency. No external record was promoted."
+          "observed_at": "2026-12-06T17:13:29.539193Z",
+          "source_url": "https://record47.org/",
+          "note": "Primary project page displayed 8,015 approved executive-conduct entries. The unit remains separate and contributes zero canonical entries."
         },
         {
           "metric_id": "record47.social_posts",
           "as_reported_label": "social posts",
-          "value": 6348,
+          "value": 7083,
           "unit": "truth_social_or_twitter_post",
           "scope": "Truth Social and Twitter posts available for statement-to-record comparison",
           "comparability_group": "raw_public_expression",
-          "observed_at": "2026-11-18T23:08:43.925219Z",
+          "observed_at": "2026-12-06T17:13:29.539193Z",
           "source_url": "https://record47.org/",
-          "note": "Primary project page directly exposed this unchanged labeled value. The current approved-entry total remained inaccessible, so distinct feature units were retained without summing or canonical import."
+          "note": "Primary project page displayed 7,083 public statement and response posts. The unit remains separate and contributes zero canonical entries."
         },
         {
           "metric_id": "record47.primary_sources",
           "as_reported_label": "Primary Sources",
-          "value": 3539,
+          "value": 5879,
           "unit": "distinct_primary_source_document",
           "scope": "distinct primary-source documents in the archive",
           "comparability_group": "archive_feature_metric",
-          "observed_at": "2026-11-18T23:08:43.925219Z",
+          "observed_at": "2026-12-06T17:13:29.539193Z",
           "source_url": "https://record47.org/",
-          "note": "Primary project page directly exposed this unchanged labeled value. The current approved-entry total remained inaccessible, so distinct feature units were retained without summing or canonical import."
+          "note": "Primary project page displayed 5,879 distinct primary-source documents. The unit remains separate and contributes zero canonical entries."
         },
         {
           "metric_id": "record47.contradictions",
           "as_reported_label": "contradictions",
-          "value": 332,
+          "value": 335,
           "unit": "contradiction_record",
           "scope": "documented conflicts and course changes",
           "comparability_group": "archive_feature_metric",
-          "observed_at": "2026-11-18T23:08:43.925219Z",
+          "observed_at": "2026-12-06T17:13:29.539193Z",
           "source_url": "https://record47.org/",
-          "note": "Primary project page directly exposed this unchanged labeled value. The current approved-entry total remained inaccessible, so distinct feature units were retained without summing or canonical import."
+          "note": "Primary project page displayed 335 documented conflicts and course changes. The unit remains separate and contributes zero canonical entries."
         },
         {
           "metric_id": "record47.sequences",
@@ -5907,6 +5931,17 @@
           "observed_at": "2026-11-18T23:08:43.925219Z",
           "source_url": "https://record47.org/",
           "note": "Primary project page directly exposed this unchanged labeled value. The current approved-entry total remained inaccessible, so distinct feature units were retained without summing or canonical import."
+        },
+        {
+          "metric_id": "record47.total_records",
+          "as_reported_label": "Total records",
+          "value": 15098,
+          "unit": "archive_record_or_document",
+          "scope": "archive records and documents displayed by the project",
+          "comparability_group": "archive_feature_metric",
+          "observed_at": "2026-12-06T17:13:29.539193Z",
+          "source_url": "https://record47.org/",
+          "note": "Primary project page displayed 15,098 total records. This is not an event count and is not summed with entries, posts, source documents or The Record events."
         }
       ],
       "provenance": {
@@ -6020,15 +6055,23 @@
         "content_import_permission_state": "metadata_and_citation_allowed_full_content_license_review_required"
       },
       "last_check": {
-        "checked_at": "2026-12-04T17:12:32.238222Z",
-        "state": "partial_metric_access",
+        "checked_at": "2026-12-06T17:13:29.539193Z",
+        "state": "verified_changed",
         "verification_pages": [
-          "https://record47.org/",
-          "https://record47.org/entry/1672"
+          "https://record47.org/"
         ],
-        "note": "Primary project and record pages were inspected but did not expose stable current archive-wide counters in accessible text. Prior measurements were retained without inference; zero canonical imports."
+        "note": "Primary project rendering exposed 8,015 entries, 15,098 total records, 335 contradictions, 7,083 social posts and 5,879 primary sources. Distinct units preserved; zero canonical imports."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-04T17:12:32.238222Z",
+          "state": "partial_metric_access",
+          "verification_pages": [
+            "https://record47.org/",
+            "https://record47.org/entry/1672"
+          ],
+          "note": "Primary project and record pages were inspected but did not expose stable current archive-wide counters in accessible text. Prior measurements were retained without inference; zero canonical imports."
+        },
         {
           "checked_at": "2026-11-19T23:07:44.379855Z",
           "state": "partial_metric_access",
