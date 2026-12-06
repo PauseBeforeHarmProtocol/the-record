@@ -1,27 +1,48 @@
 {
-  "version": "10.265.1",
-  "run_changes": null,
+  "version": "10.266.0",
+  "run_changes": {
+    "added_entry_ids": [
+      "NAT-2026-12-04-003"
+    ],
+    "refreshed_entry_ids": [
+      "NAT-2026-10-05-005",
+      "NAT-2026-12-03-002",
+      "NAT-2026-12-02-002"
+    ],
+    "retained_entry_ids": []
+  },
   "research_window": {
-    "from_utc": "2026-12-04T05:04:41.755177Z",
-    "through_utc": "2026-12-04T17:12:32.238222Z",
+    "from_utc": "2026-12-04T17:12:32.238222Z",
+    "through_utc": "2026-12-06T05:11:19.457531Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior checked_at boundary through the final bounded source review. Four worthy developments passed the publication threshold without padding. The disclosed November 20–December 3 coverage gap remains a selected-catch-up limitation, not an exhaustive coverage claim."
+    "note": "Exact prior editorial boundary through the final bounded source review. Four worthy developments passed without padding. The November 20–December 3 gap remains selected catch-up, not an exhaustive claim."
   },
-  "release_iso": "2026-12-05",
-  "release_human": "December 5, 2026",
-  "checked_at": "2026-12-04 12:12 PM EST",
-  "previous_version": "10.265.0",
+  "release_iso": "2026-12-06",
+  "release_human": "December 6, 2026",
+  "checked_at": "2026-12-06 12:11 AM EST",
+  "previous_version": "10.265.1",
   "previous_checked_at": "2026-12-04 12:12 PM EST",
-  "window_started_at": "2026-12-04T05:04:41.755177Z",
-  "window_ended_at": "2026-12-04T17:12:32.238222Z",
-  "week_start": "2026-11-28",
-  "week_end": "2026-12-04",
-  "week_label": "November 28–December 4, 2026",
+  "window_started_at": "2026-12-04T17:12:32.238222Z",
+  "window_ended_at": "2026-12-06T05:11:19.457531Z",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "week_label": "November 30–December 6, 2026",
   "cutoff_start": "2026-07-13",
-  "new_entry_ids": [],
-  "added_entry_ids": [],
-  "refreshed_entry_ids": [],
+  "new_entry_ids": [
+    "NAT-2026-12-04-003",
+    "NAT-2026-10-05-005",
+    "NAT-2026-12-03-002",
+    "NAT-2026-12-02-002"
+  ],
+  "added_entry_ids": [
+    "NAT-2026-12-04-003"
+  ],
+  "refreshed_entry_ids": [
+    "NAT-2026-10-05-005",
+    "NAT-2026-12-03-002",
+    "NAT-2026-12-02-002"
+  ],
   "dedupe_resolutions": [
     {
       "entry_id": "NAT-2026-11-10-006",
@@ -639,7 +660,7 @@
       "entry_id": "NAT-2026-10-05-005",
       "target_id": "NAT-2026-10-05-005",
       "decision": "same_event_update",
-      "notes": "Trump’s October 15 cancellation of the planned public livestream changes the access policy for the same scheduled military execution; the 2013 conviction remains background. The stable Hasan record was refreshed rather than duplicated."
+      "notes": "The October 15 public-livestream cancellation and December 5 completed execution are stages of the same scheduled military sentence. The stable Hasan record was refreshed rather than duplicated."
     },
     {
       "entry_id": "NAT-2026-10-05-006",
@@ -1684,49 +1705,78 @@
       "target_id": "NAT-2026-12-02-002",
       "decision": "distinct_lifecycle_stage",
       "notes": "The House investigation findings and passage of the distinct H.R. 185 enforcement bill are separate lifecycle events."
+    },
+    {
+      "entry_id": "NAT-2026-12-04-003",
+      "target_id": "NAT-2026-10-13-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October record concerns a separate court-imposed response deadline for refugee-status review. The December record is a merits-based class ruling vacating the later mandatory detention policy; different orders, issues and consequences are preserved."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-002",
+      "target_id": "NAT-2026-12-02-002",
+      "decision": "same_event_update",
+      "notes": "Enrolled-text publication and December 4 presentment advance the existing H.R. 185 event. The stable record was refreshed rather than duplicated, and no signature, file release or compliance was inferred."
+    },
+    {
+      "entry_id": "NAT-2026-12-03-002",
+      "target_id": "NAT-2026-12-03-002",
+      "decision": "same_event_update",
+      "notes": "The Justice Department official list corrects and completes the same clemency batch; the stable record and timestamped correction preserve the earlier report."
+    },
+    {
+      "entry_id": "NAT-2026-12-03-002",
+      "target_id": "NAT-2026-09-03-012",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both clemency batches appear on the same continuously updated Justice Department index, but they are separate grants issued on September 3 and December 2 with different recipients and counts."
     }
   ],
   "rejected_candidates": [
     {
-      "title": "H.R. 185 presidential disposition",
-      "reason": "The cleared-Congress stage is already represented by NAT-2026-12-02-002. White House indexes exposed no authoritative signature or veto, and the ambiguous ‘Veto Corleone’ meme named no bill. No enactment, file release or compliance outcome was inferred.",
+      "title": "TSMC $365 billion investment claim",
+      "reason": "The White House and Trump repeated $365 billion, but Reuters reported that TSMC’s official Arizona commitment remained $265 billion and the cited $100 billion had been previously disclosed. No new commitment, expenditure or completed capacity was established; the discrepancy remains queued.",
       "source_urls": [
-        "https://www.govinfo.gov/app/details/BILLS-119hr185eh",
-        "https://truthsocial.com/@realDonaldTrump/117727813560277332"
+        "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+        "https://truthsocial.com/@realDonaldTrump/117735731412880054"
       ]
     },
     {
-      "title": "First Circuit No. 26-2210 later proceedings",
-      "reason": "The December 2 stay denial is already represented by NAT-2026-12-02-003. The official court page still exposed only that order; no later merits disposition was located.",
+      "title": "John Wayne executive-order renaming",
+      "reason": "The December 4 renaming direction was ceremonial and did not meet this run’s material national-policy threshold.",
       "source_urls": [
-        "https://www.ca1.uscourts.gov/opn/aci?OPINNUM=26-2210"
+        "https://www.whitehouse.gov/presidential-actions/"
       ]
     },
     {
-      "title": "East Potomac NCPC concept-plan vote",
-      "reason": "AP reported a December 3 vote, but NCPC’s project page still displayed ‘Action: Not found in database.’ Official staff materials verify the requested concept-comments stage, not final action text; the lead remains queued for a same-event update.",
+      "title": "White House press-secretary announcement",
+      "reason": "The personnel announcement was routine staff chatter without a separate material policy effect.",
       "source_urls": [
-        "https://www.ncpc.gov/review/project/8832/",
-        "https://apnews.com/article/80e080d99c1ae1067b3112b5ec04da55"
+        "https://www.whitehouse.gov/news/"
       ]
     },
     {
       "title": "Other post-boundary Truth Social material",
-      "reason": "Eight posts newer than the prior snapshot were reviewed, including market and military graphics, political collages, private commentary, a Joe Louis pardon image and an ambiguous veto meme. None independently established another qualifying action or finding; the pardon image was deduplicated to NAT-2026-12-03-002.",
+      "reason": "Thirteen image posts and one text post were reviewed. Promotional, architectural, military, environmental and declassification graphics did not independently establish qualifying actions; Hasan and Joe Louis material was deduplicated to canonical records, and the TSMC claim remains queued.",
       "source_urls": [
-        "https://truthsocial.com/@realDonaldTrump/117727822354142681",
-        "https://truthsocial.com/@realDonaldTrump/117727822070978218",
-        "https://truthsocial.com/@realDonaldTrump/117727821553968595",
-        "https://truthsocial.com/@realDonaldTrump/117727820817813779",
-        "https://truthsocial.com/@realDonaldTrump/117727819893453508",
-        "https://truthsocial.com/@realDonaldTrump/117727819363959528",
-        "https://truthsocial.com/@realDonaldTrump/117727813560277332",
-        "https://truthsocial.com/@realDonaldTrump/117727781789223548"
+        "https://truthsocial.com/@realDonaldTrump/117735686269185590",
+        "https://truthsocial.com/@realDonaldTrump/117735691468187190",
+        "https://truthsocial.com/@realDonaldTrump/117735731412880054",
+        "https://truthsocial.com/@realDonaldTrump/117735732605160420",
+        "https://truthsocial.com/@realDonaldTrump/117735733257624851",
+        "https://truthsocial.com/@realDonaldTrump/117735737982099054",
+        "https://truthsocial.com/@realDonaldTrump/117735742853917269",
+        "https://truthsocial.com/@realDonaldTrump/117735792581848976",
+        "https://truthsocial.com/@realDonaldTrump/117735794220559275",
+        "https://truthsocial.com/@realDonaldTrump/117735801673599326",
+        "https://truthsocial.com/@realDonaldTrump/117735822548837377",
+        "https://truthsocial.com/@realDonaldTrump/117735897549301846",
+        "https://truthsocial.com/@realDonaldTrump/117735968946697810",
+        "https://truthsocial.com/@realDonaldTrump/117736151830056367"
       ]
     },
     {
       "title": "Trump TV material reviewed",
-      "reason": "The official channel, live hub, video library, remarks and news metadata were inspected. No post-boundary recording or transcript was accessible, complete playback and captions were not retrieved, and no qualifying new item was located in the material reviewed.",
+      "reason": "Official channel, live, video-library and remarks metadata were inspected. Footage and complete transcripts were not retrieved. No qualifying new item was located in the material reviewed.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -1739,25 +1789,31 @@
       "source_urls": []
     }
   ],
-  "corrections": [],
+  "corrections": [
+    {
+      "entry_id": "NAT-2026-12-03-002",
+      "timestamp": "2026-12-06T05:11:19.457531Z",
+      "note": "Corrected the earlier White House-reported count of 63 after the Justice Department published an official December 2 list totaling 64 grants: 59 pardons, two posthumous pardons and three commutations. The earlier report remains in version history; individual warrants were still marked forthcoming."
+    }
+  ],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-04T17:12:32.238222Z",
-    "checked_at_eastern": "2026-12-04 12:12 PM EST",
-    "inspection_status": "Official Trump TV, live, dated-library, remarks and news metadata inspected; complete audiovisual content unavailable",
+    "checked_at_utc": "2026-12-06T05:11:19.457531Z",
+    "checked_at_eastern": "2026-12-06 12:11 AM EST",
+    "inspection_status": "Official Trump TV, live, dated-library and remarks metadata inspected; titles and metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Official Trump TV, live hub, dated video library, remarks and news metadata were inspected. Stream ID A4gNgHfZ-v4 persisted. No post-boundary recording or transcript was exposed in the accessible metadata. Titles and stable links were inspected; complete playback, audio and official captions were not retrieved. Fallback text was not treated as outage proof, no qualifying new item was located in the material reviewed, and no broadcast boundary advanced.",
+    "summary": "The official Trump TV page, live hub, dated video library and remarks index were inspected. Stream ID A4gNgHfZ-v4 persisted. December 5 library metadata exposed TSMC, Joint Base Andrews and December 4 library-tour uploads, but footage, audio, captions and complete transcripts were not retrieved. The page fallback message was not treated as proof that the stream was offline. TSMC material duplicated a separately researched and withheld investment-figure lead. No qualifying new item was located in the material reviewed, and no broadcast-minute coverage boundary advanced.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
       "https://www.whitehouse.gov/videos/",
       "https://www.whitehouse.gov/remarks/",
-      "https://www.whitehouse.gov/news/"
+      "https://www.whitehouse.gov/releases/"
     ],
     "gaps": [
-      "Complete playback, audio and official captions/transcripts were not retrieved. Official page and library metadata were inspected; no claim is made that footage was watched or that every broadcast minute was reviewed."
+      "Complete playback, audio and official captions/transcripts were not retrieved. Only page titles and metadata were inspected; no claim is made that footage was watched or every broadcast minute was reviewed."
     ],
     "items": [
       {
@@ -1768,10 +1824,10 @@
         "posted_date": null,
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-04T17:12:32.238222Z",
-        "observed_at_eastern": "2026-12-04 12:12 PM EST",
+        "observed_at": "2026-12-06T05:11:19.457531Z",
+        "observed_at_eastern": "2026-12-06 12:11 AM EST",
         "format": "official channel page and stable stream-link metadata; audiovisual content unreviewed",
-        "inspection": "Stable CH47 stream ID remained A4gNgHfZ-v4. Fallback text was not treated as proof of stream state."
+        "inspection": "Stable stream ID remained A4gNgHfZ-v4. Fallback text was not treated as proof of stream state."
       },
       {
         "url": "https://www.whitehouse.gov/live/",
@@ -1781,61 +1837,82 @@
         "posted_date": null,
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-04T17:12:32.238222Z",
-        "observed_at_eastern": "2026-12-04 12:12 PM EST",
+        "observed_at": "2026-12-06T05:11:19.457531Z",
+        "observed_at_eastern": "2026-12-06 12:11 AM EST",
         "format": "official live-hub metadata; audiovisual content unreviewed",
-        "inspection": "Live-hub and channel-link metadata were inspected. No live/replay or continuous-coverage claim was made."
+        "inspection": "Live-hub metadata inspected; no live/replay or continuous-coverage claim made."
       },
       {
         "url": "https://www.whitehouse.gov/videos/",
         "video_ids": [],
-        "posted_date": "2026-12-03",
+        "posted_date": "2026-12-05",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-04T17:12:32.238222Z",
-        "observed_at_eastern": "2026-12-04 12:12 PM EST",
-        "format": "dated video-library metadata; audiovisual content unreviewed",
-        "inspection": "The latest accessible library entries remained dated December 3. No post-boundary recording, clip or caption was located in the material reviewed."
+        "observed_at": "2026-12-06T05:11:19.457531Z",
+        "observed_at_eastern": "2026-12-06 12:11 AM EST",
+        "format": "dated video-library titles and duration metadata; audiovisual content unreviewed",
+        "inspection": "Library listed TSMC Groundbreaking (00:34), a Joint Base Andrews gaggle (00:24), a December 4 library tour (01:09) and other clips. Titles and metadata only were inspected."
+      },
+      {
+        "url": "https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-upon-arrival-at-joint-base-andrews-md-dec-5-2026/",
+        "video_ids": [],
+        "posted_date": "2026-12-05",
+        "original_event_date": "2026-12-05",
+        "broadcast_time": null,
+        "observed_at": "2026-12-06T05:11:19.457531Z",
+        "observed_at_eastern": "2026-12-06 12:11 AM EST",
+        "format": "dated video item page; title and metadata only",
+        "inspection": "Posted date and title inspected; footage and transcript not retrieved."
+      },
+      {
+        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-library-tour-dec-4-2026/",
+        "video_ids": [],
+        "posted_date": "2026-12-05",
+        "original_event_date": "2026-12-04",
+        "broadcast_time": null,
+        "observed_at": "2026-12-06T05:11:19.457531Z",
+        "observed_at_eastern": "2026-12-06 12:11 AM EST",
+        "format": "dated replay/clip item page; title and metadata only",
+        "inspection": "New upload of a December 4 event; treated as a replay/clip, not a new government action."
       },
       {
         "url": "https://www.whitehouse.gov/remarks/",
         "video_ids": [],
-        "posted_date": "2026-09-28",
+        "posted_date": null,
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-04T17:12:32.238222Z",
-        "observed_at_eastern": "2026-12-04 12:12 PM EST",
+        "observed_at": "2026-12-06T05:11:19.457531Z",
+        "observed_at_eastern": "2026-12-06 12:11 AM EST",
         "format": "supplementary remarks index; not assumed complete",
-        "inspection": "No new post-boundary official transcript was exposed; the index was not treated as a complete transcript feed."
+        "inspection": "Index inspected as supplementary material and not treated as a complete transcript feed."
       }
     ],
     "inspected_items": []
   },
   "truth_social_inspection": {
-    "new_posts": 8,
-    "new_text_reviewed": 8,
-    "new_media_reviewed": 6,
+    "new_posts": 14,
+    "new_text_reviewed": 14,
+    "new_media_reviewed": 13,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-04T17:15:27.194555Z",
-    "checked_at_eastern": "2026-12-04 12:15:27 PM EST",
-    "latest_post_id": "117727822354142681",
-    "latest_post_at_eastern": "2026-12-04 6:33:28 AM EST",
+    "checked_at_utc": "2026-12-06T05:16:20.795822Z",
+    "checked_at_eastern": "2026-12-06 12:16:20 AM EST",
+    "latest_post_id": "117736151830056367",
+    "latest_post_at_eastern": "2026-12-05 5:51:45 PM EST",
     "counts": {
       "text_status": {
-        "not_recorded": 156,
-        "reviewed": 1829,
-        "pending": 1117
+        "not_recorded": 2,
+        "pending": 156,
+        "reviewed": 842
       },
       "media_status": {
-        "not_applicable": 1689,
-        "not_recorded": 19,
-        "unavailable": 299,
-        "pending": 643,
-        "reviewed": 452
+        "not_applicable": 626,
+        "pending": 134,
+        "reviewed": 223,
+        "unavailable": 17
       }
     },
-    "note": "Eight posts were newer than the prior validated 10.264.0 snapshot. A second post-cutoff validation at 12:15:27 PM EST found no additional post. The newest was published December 4 at 6:33:28 AM EST after converting its UTC timestamp to America/Indiana/Indianapolis. Text was reviewed for all eight and all six attached-media posts were visually inspected; no batch media remained pending. No post was treated as independent proof of claims inside it."
+    "note": "Fourteen posts were newer than the prior validated snapshot. Text was reviewed for all fourteen and every one of the thirteen attached-image posts was visually inspected. A second validation at 2026-12-06 12:16:20 AM EST found no newer post. The newest was published December 5 at 5:51:45 PM EST after converting its UTC timestamp to America/Indiana/Indianapolis. No post was treated as independent proof of claims inside it."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -1847,9 +1924,9 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-04 12:04 AM EST",
-    "checked_at_utc": "2026-12-04T05:04:27Z",
-    "summary": "All four registered primary project pages were checked as discovery inputs. Trump Archive displayed 16,339 total items, 13,596 Truth Social posts and 2,070 speeches/transcripts; UndoTrump remained at 1,264 actions; IPTP displayed 1,852 policy actions; Record47's current approved-entry total was not reliably exposed. Distinct units were not summed and zero external items entered the canonical archive.",
+    "checked_at": "2026-12-06 12:11 AM EST",
+    "checked_at_utc": "2026-12-06T05:11:19.457531Z",
+    "summary": "All four registered primary project pages were checked as discovery inputs. Trump Archive displayed 16,384 total items, 13,638 Truth Social posts and 2,070 speeches/transcripts; UndoTrump remained at 1,264 actions; IPTP displayed 1,854 policy actions; Record47 did not reliably expose a current numeric approved-entry total. Distinct units were not summed and zero external items entered the canonical archive.",
     "updated_archives": [
       "trump_archive",
       "immigration_policy_tracking_project"
@@ -1863,27 +1940,22 @@
     ]
   },
   "editorial_notes": [
-    "Published two new national records for implemented polysilicon import controls and EPA’s promulgated Section 401 rule, and materially refreshed the stable arch and Defense Production Act events.",
-    "Four candidates passed the threshold without adding a parallel event for any existing lifecycle.",
-    "H.R. 185 remains represented by NAT-2026-12-02-002 at the verified cleared-Congress stage; no presidential signature, veto, enactment or file-release outcome was inferred from the ambiguous ‘Veto Corleone’ image.",
-    "First Circuit No. 26-2210 remains represented by NAT-2026-12-02-003; no later merits order was located.",
-    "The reported East Potomac planning vote remains queued because NCPC’s official project page did not yet publish the action record.",
+    "Added the Jean A. refugee-detention class ruling and refreshed the stable Hasan, H.R. 185 and clemency events.",
+    "Four record changes passed the threshold without padding or creating a parallel event.",
+    "H.R. 185 was presented to the President on December 4; no signature, veto, enactment, file release or compliance was inferred.",
+    "The official Justice Department list corrected the preliminary clemency count from 63 to 64; the earlier report remains in timestamped history.",
+    "The TSMC $365 billion claim remains queued because independent reporting described the company’s official commitment as $265 billion.",
+    "The November 20–December 3 interval remains disclosed as selected catch-up rather than exhaustive coverage.",
     "The entry-pack timestamp baseline remains 2026-11-20 so unchanged entry packages do not churn."
   ],
   "retained_stages": [],
   "publication_transport_attempts": [],
   "maintenance_revision": null,
-  "engineering_revision": {
-    "base_editorial_version": "10.265.0",
-    "base_commit": "a36253e1c544075ba0a9cdb74f0c5440748bfcff",
-    "recorded_at": "2026-12-05T17:13:53Z",
-    "scope": "Repair GitHub Pages deployment without changing canonical facts or the December 4 evidence cutoff. Exactly 562 pre-November 20 aggregate ZIP/PDF files remain byte-for-byte in Git and are served through SHA-pinned accepted-commit links, while current pages, canonical data, individual entry packs, receipts, Markdown briefs, recent aggregate downloads and three July 18 compatibility packs remain inside the Pages payload. A deterministic inventory, staged-source budget, historical catalog and legacy-URL recovery path are enforced in local and CI acceptance.",
-    "publication_acceptance_authority": "Phillip Linstrum's standing instruction to repair the existing two-site release through normal validation and CI gates."
-  },
+  "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-04T05:04:41.755177Z",
+    "checked_at_utc": "2026-12-06T05:11:19.457531Z",
     "result": "queue_retained_no_material_change",
-    "summary": "No guarded historical correction made in this bounded run; legacy duplicate and source-health queues remain visible for later adjudication."
+    "summary": "No guarded historical correction was made in this bounded run; deployment recovery, four current records and source-level review took priority, and all disclosed legacy duplicate and source-health candidates remain visible."
   },
   "artifact_mode": "full",
   "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3; this bounded run began at the exact 2026-12-03T17:14:16.317492Z acceptance boundary and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",
