@@ -12,10 +12,10 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-CUTOFF = "2026-11-20"
+CUTOFF = "2026-12-03"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
 MAX_STAGED_SOURCE_BYTES = 650_000_000
-EXPECTED_EXTERNAL_COUNT = 562
+EXPECTED_EXTERNAL_COUNT = 566
 RETAINED_LEGACY_PACKS = {
     "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
     "artifacts/THE_RECORD_NATIONAL_UPDATE_PACK_2026-07-18.zip",
@@ -95,7 +95,7 @@ def manifest_bytes(items: list[dict[str, object]]) -> bytes:
         "schema_version": "1.0.0",
         "source_commit": SOURCE_COMMIT,
         "cutoff_rule": (
-            "Root aggregate ZIP/PDF artifacts dated before 2026-11-20 are served from "
+            "Root aggregate ZIP/PDF artifacts dated before 2026-12-03 are served from "
             "the exact accepted Git commit; three immutable July 18 candidate packs remain "
             "inside the Pages deployment. Canonical data and Git history remain unchanged."
         ),
@@ -144,7 +144,10 @@ def catalog_bytes(items: list[dict[str, object]]) -> bytes:
 
 
 def staged_source_bytes(excluded: set[str]) -> int:
-    tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).split(b"\0")
+    tracked = subprocess.check_output(
+        ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+        cwd=ROOT,
+    ).split(b"\0")
     paths = {item.decode() for item in tracked if item}
     paths.update(
         path.relative_to(ROOT).as_posix()
