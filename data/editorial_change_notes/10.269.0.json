@@ -1,0 +1,124 @@
+{
+  "version": "10.269.0",
+  "checked_at_utc": "2026-12-07T17:04:02.288089Z",
+  "scope": "Exact-boundary noon review from 10.268.0 through 12:04:02 PM EST, with two new national records, three same-event material updates, an explicit no-new-post Truth Social finding, Trump TV metadata inspection and four external-archive checks. The November 20–December 3 gap remains selected catch-up rather than exhaustive coverage.",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-07-001",
+      "kind": "added",
+      "summary": "Supreme Court certiorari denials leave Washington detention-condition and minimum-wage rulings in place without a merits opinion.",
+      "fields_changed": [
+        "checked_at",
+        "date",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "id",
+        "institutions",
+        "maybe_therefore",
+        "pack_filename",
+        "pack_path",
+        "review_status",
+        "scope",
+        "significance",
+        "sources",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-12-07-002",
+      "kind": "added",
+      "summary": "Bipartisan congressional leaders announced final negotiated aviation-safety language, still awaiting final passage.",
+      "fields_changed": [
+        "checked_at",
+        "date",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "id",
+        "institutions",
+        "maybe_therefore",
+        "pack_filename",
+        "pack_path",
+        "review_status",
+        "scope",
+        "significance",
+        "sources",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-09-16-008",
+      "kind": "refreshed",
+      "summary": "Added the December 6 negotiated five-year farm-bill text while preserving its proposed status.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-08-17-001",
+      "kind": "refreshed",
+      "summary": "Added CENTCOM's preliminary finding that another U.S. aircraft incorrectly targeted the F-16 lost December 4.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-08-25-004",
+      "kind": "refreshed",
+      "summary": "Added filed threshold-based 7-OH and MGPI orders while preserving their pending-publication legal status.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    }
+  ],
+  "engineering_changes": [
+    {
+      "scope": "Extended the existing SHA-pinned historical-download serving split to four immutable December 3 aggregate ZIPs after the accepted release would otherwise exceed the enforced GitHub Pages staging budget.",
+      "files": [
+        "scripts/build_pages_external_artifacts.py",
+        "tests/test_pages_external_artifacts.py",
+        "data/pages_external_artifacts.json",
+        "downloads/history/index.html",
+        "_config.yml"
+      ],
+      "integrity": "All four files remain byte-for-byte in Git and are added to the version-pinned catalog with their SHA-256 checksums and legacy-link recovery; no canonical data or historical artifact was removed or rewritten."
+    }
+  ]
+}
