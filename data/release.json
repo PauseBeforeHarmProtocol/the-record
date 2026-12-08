@@ -1,36 +1,47 @@
 {
-  "version": "10.270.0",
+  "version": "10.271.0",
   "run_changes": {
-    "added_entry_ids": [],
+    "added_entry_ids": [
+      "NAT-2026-12-08-001",
+      "NAT-2026-12-03-004"
+    ],
     "refreshed_entry_ids": [
-      "NAT-2026-09-02-014"
+      "NAT-2026-10-08-004",
+      "NAT-2026-12-02-004"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-07T17:04:02.288089Z",
-    "through_utc": "2026-12-08T05:11:38.741710Z",
+    "from_utc": "2026-12-08T05:11:38.741710Z",
+    "through_utc": "2026-12-08T17:11:46.857595Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior editorial boundary through the final bounded midnight source review. One existing appropriations event was materially refreshed; no item was added merely to meet a target."
+    "note": "Exact prior editorial boundary through the final bounded noon source review. Two records were added and two stable events were materially refreshed; no item was added merely to meet a target."
   },
   "release_iso": "2026-12-08",
   "release_human": "December 8, 2026",
-  "checked_at": "2026-12-08 12:11 AM EST",
-  "previous_version": "10.269.0",
-  "previous_checked_at": "2026-12-07 12:04 PM EST",
-  "window_started_at": "2026-12-07T17:04:02.288089Z",
-  "window_ended_at": "2026-12-08T05:11:38.741710Z",
+  "checked_at": "2026-12-08 12:11 PM EST",
+  "previous_version": "10.270.0",
+  "previous_checked_at": "2026-12-08 12:11 AM EST",
+  "window_started_at": "2026-12-08T05:11:38.741710Z",
+  "window_ended_at": "2026-12-08T17:11:46.857595Z",
   "week_start": "2026-12-02",
   "week_end": "2026-12-08",
   "week_label": "December 2–8, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-09-02-014"
+    "NAT-2026-12-08-001",
+    "NAT-2026-12-03-004",
+    "NAT-2026-10-08-004",
+    "NAT-2026-12-02-004"
   ],
-  "added_entry_ids": [],
+  "added_entry_ids": [
+    "NAT-2026-12-08-001",
+    "NAT-2026-12-03-004"
+  ],
   "refreshed_entry_ids": [
-    "NAT-2026-09-02-014"
+    "NAT-2026-10-08-004",
+    "NAT-2026-12-02-004"
   ],
   "dedupe_resolutions": [
     {
@@ -732,8 +743,8 @@
     {
       "entry_id": "NAT-2026-10-08-004",
       "target_id": "NAT-2026-10-08-004",
-      "decision": "false_positive",
-      "notes": "No existing current or legacy event, normalized title, source URL or recent maintenance pull request matched the newly public Nvidia transaction disclosure and policy-overlap issue."
+      "decision": "same_event_update",
+      "notes": "The named Megaspeed-linked superseding indictment advances the existing Nvidia conflict and enforcement record; the stable ID was materially refreshed rather than duplicated."
     },
     {
       "entry_id": "NAT-2026-10-08-001",
@@ -1730,12 +1741,61 @@
       "target_id": "NAT-2026-09-02-014",
       "decision": "same_event_update",
       "notes": "The December 11 funding deadline, conditional troop and aid threat, and reported Pentagon draft advance the September stopgap event. The stable record was refreshed rather than duplicated; no withdrawal, aid halt, signed directive or shutdown was inferred."
+    },
+    {
+      "entry_id": "NAT-2026-12-08-001",
+      "target_id": "NAT-2026-12-08-001",
+      "decision": "false_positive",
+      "notes": "No canonical event, normalized title, direct source URL or recent maintenance pull request covered the December 8 Baranskyi-network designations and blocked vessels."
+    },
+    {
+      "entry_id": "NAT-2026-12-03-004",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "false_positive",
+      "notes": "No canonical record covered the December 3 official declassification release. It is dated to the release and does not create a second count for the underlying 2016 meetings."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-004",
+      "target_id": "NAT-2026-12-02-004",
+      "decision": "same_event_update",
+      "notes": "Release of the complete sworn interview transcript advances the December 2 general-counsel interview event; the stable ID was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "117750593870113515",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "same_event_update",
+      "notes": "The raw post is publication evidence and a lead to the independently inspected official release; it remains in the Truth feed and is not separately counted."
+    },
+    {
+      "entry_id": "117750591710400921",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "same_event_update",
+      "notes": "The raw post repeats the same Crossfire release lead and is not an independent source or separate canonical event."
+    },
+    {
+      "entry_id": "117750307054553210",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "same_event_update",
+      "notes": "The raw post repeats the same Crossfire release lead and is not an independent source or separate canonical event."
+    },
+    {
+      "entry_id": "117750459401151560",
+      "target_id": "NAT-2026-10-08-004",
+      "decision": "same_event_update",
+      "notes": "The Nvidia praise post is rhetoric within the existing event family. The indictment and transcript were independently sourced; the post is not separately counted."
     }
   ],
   "rejected_candidates": [
     {
+      "title": "Interior/NPS/Fish and Wildlife reorganization delay",
+      "reason": "The consequential account relied mainly on three unnamed sources, no second independent confirmation or signed instrument was located, and OMB confirmed only that it had not received a plan. Withheld as reported planning, not implemented reorganization.",
+      "source_urls": [
+        "https://www.washingtonpost.com/climate-environment/2026/12/08/trump-interior-national-parks-reorganization-plan/"
+      ]
+    },
+    {
       "title": "H.R. 185 presidential disposition",
-      "reason": "GovInfo still showed the enrolled bill and December 4 presentment but no authoritative signature, veto or other final disposition. The stable EFTA2 record remains unchanged.",
+      "reason": "GovInfo still showed presentment but no authoritative signature, veto, enactment, file release or compliance outcome. The stable EFTA2 record remains unchanged.",
       "source_urls": [
         "https://www.govinfo.gov/app/details/BILLS-119hr185enr",
         "https://www.whitehouse.gov/briefings-statements/"
@@ -1743,28 +1803,19 @@
     },
     {
       "title": "First Circuit No. 26-2210",
-      "reason": "No later merits or procedural order was located after the December 2 stay denial already recorded.",
+      "reason": "No later merits or material procedural disposition was located after the December 2 stay denial already recorded.",
       "source_urls": [
         "https://www.ca1.uscourts.gov/opn/aci?OPINNUM=26-2210"
       ]
     },
     {
-      "title": "31-person ACA enrollment-fraud indictment",
-      "reason": "The Justice Department announced allegations and an aggregate intended-loss figure; no adjudicated finding or sufficiently distinct independent corroboration justified a separate national record in this bounded run.",
-      "source_urls": [
-        "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
-      ]
-    },
-    {
-      "title": "Boasberg memorandum confidentiality filing",
-      "reason": "A litigation declaration about document custody did not create a new ruling, executive action or independently established misconduct finding.",
-      "source_urls": [
-        "https://www.reuters.com/legal/government/us-judge-says-memo-boasbergs-comments-about-trump-was-meant-be-secret-2026-12-07/"
-      ]
+      "title": "Other new Truth Social posts",
+      "reason": "Twelve new texts were inspected. Crossfire links led to an independently sourced document-release record; the remaining ballroom defense, judicial-confirmation demand, Nvidia praise and retweet markers were rhetoric, duplicated context or insufficiently specific leads without a distinct qualifying action.",
+      "source_urls": []
     },
     {
       "title": "Trump TV material reviewed",
-      "reason": "Official channel, live, video-library, remarks and releases metadata were inspected. New library items were ceremonial or repeated already-recorded permitting material; footage and complete captions were not retrieved. No qualifying new item was located in the material reviewed.",
+      "reason": "Official channel, live, video-library, remarks and releases metadata were inspected. December 7 library items were ceremonial, repeated or already covered; footage, captions and complete transcripts were not retrieved. No qualifying new item was located in the material reviewed.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -1773,20 +1824,20 @@
     },
     {
       "title": "Legacy duplicate and source-health queues",
-      "reason": "No direct record-specific evidence justified a guarded historical revision in this bounded run; all disclosed legacy candidates remain visible.",
+      "reason": "No direct record-specific evidence justified a guarded historical revision in this bounded run; all disclosed candidates remain visible.",
       "source_urls": []
     }
   ],
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-08T05:11:38.741710Z",
-    "checked_at_eastern": "2026-12-08 12:11 AM EST",
+    "checked_at_utc": "2026-12-08T17:11:46.857595Z",
+    "checked_at_eastern": "2026-12-08 12:11 PM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases metadata inspected; titles and metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/@WhiteHouse",
     "stream_video_id": null,
     "last_successful_broadcast_review_through": null,
-    "summary": "Official channel and live-hub metadata were inspected without treating fallback text as proof of stream state. The video library exposed a Kennedy Center medallion ceremony, a vice-presidential fraud-task-force press conference and a repeated permitting-law clip. Titles, dates and durations were inspected; footage, audio, captions and complete transcripts were not retrieved. No qualifying new item was located in the material reviewed, and no broadcast-minute coverage boundary advanced.",
+    "summary": "Official channel and live-hub metadata were inspected without treating fallback text as proof of stream state. The dated library's newest visible items were the December 7 Kennedy Center Honors, a vice-presidential fraud-task-force press conference and a short permitting-law clip. Titles, dates and durations were inspected; footage, audio, captions and complete transcripts were not retrieved. No qualifying new item was located in the material reviewed, and no broadcast-minute coverage boundary advanced.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -1804,39 +1855,39 @@
         "posted_date": "2026-12-07",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-08T05:11:38.741710Z",
-        "observed_at_eastern": "2026-12-08 12:11 AM EST",
+        "observed_at": "2026-12-08T17:11:46.857595Z",
+        "observed_at_eastern": "2026-12-08 12:11 PM EST",
         "format": "dated video-library metadata; audiovisual content unreviewed",
-        "inspection": "Titles and durations inspected for the Kennedy Center ceremony, fraud-task-force press conference and permitting-law clip; no footage or complete transcript retrieved."
+        "inspection": "Titles and durations inspected for the Kennedy Center Honors, fraud-task-force press conference and permitting-law clip; no footage or complete transcript retrieved."
       }
     ],
     "inspected_items": []
   },
   "truth_social_inspection": {
-    "new_posts": 3,
-    "new_text_reviewed": 3,
+    "new_posts": 12,
+    "new_text_reviewed": 12,
     "new_media_reviewed": 0,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-08T05:20:31.290691Z",
-    "checked_at_eastern": "2026-12-08 12:20:31 AM EST",
-    "latest_post_id": "117746495643766092",
-    "latest_post_at_eastern": "2026-12-07 01:42:19 PM EST",
+    "checked_at_utc": "2026-12-08T17:03:31.958249Z",
+    "checked_at_eastern": "2026-12-08 12:03:31 PM EST",
+    "latest_post_id": "117750595489259961",
+    "latest_post_at_eastern": "2026-12-08 7:04:58 AM EST",
     "counts": {
       "text_status": {
         "not_recorded": 156,
-        "reviewed": 1891,
-        "pending": 1126
+        "pending": 1126,
+        "reviewed": 1903
       },
       "media_status": {
-        "not_applicable": 1715,
+        "not_applicable": 1727,
         "not_recorded": 19,
-        "unavailable": 320,
         "pending": 649,
-        "reviewed": 470
+        "reviewed": 470,
+        "unavailable": 320
       }
     },
-    "note": "Three posts were newer than the prior validated snapshot. All text was inspected; none had media. One conditional shutdown-linked troop and aid threat advanced an existing event after independent review. The Pearl Harbor remembrance was ceremonial and the later funding complaint was routine advocacy. A second validation refresh at 12:20:31 AM EST found no post newer than the December 7 1:42:19 PM EST item."
+    "note": "Twelve posts were newer than the prior validated snapshot. All text was inspected and none had media in the fallback. Three Crossfire links led to an independently verified official document release; claims inside the posts were not treated as verification. The other posts were routine advocacy, rhetoric, duplicated context or link-only retweets without a distinct qualifying action. The newest post was at 7:04:58 AM EST on December 8."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -1848,29 +1899,32 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-08 12:11 AM EST",
-    "checked_at_utc": "2026-12-08T05:11:38.741710Z",
-    "summary": "All four registered primary project pages were checked as discovery inputs. IPTP directly displayed 1,854 policy actions. Record47 exposed 332 contradictions, 3,539 primary sources, 38 sequences and 6,348 social posts but not a current approved-entry or total-record value; because these sharply differed from the prior dynamic measurement and the denominator could not be reconciled, no measurement was changed. Trump Archive and UndoTrump were inaccessible in the retrieval tool. Unlike units were not summed and zero external items entered the canonical archive.",
-    "updated_archives": [],
+    "checked_at": "2026-12-08 12:11 PM EST",
+    "checked_at_utc": "2026-12-08T17:11:46.857595Z",
+    "summary": "All four registered primary project pages were checked as discovery inputs. Trump Archive increased to 16,444 total items and 13,698 Truth Social posts while remaining at 2,070 speeches/transcripts. UndoTrump remained at 1,264 tracked actions, and IPTP remained at 1,854 policy actions. Record47's dynamic counters did not render, so prior measurements were retained. Unlike units were not summed and zero external items entered the canonical archive.",
+    "updated_archives": [
+      "trump_archive"
+    ],
     "unchanged_archives": [
+      "undotrump",
       "immigration_policy_tracking_project"
     ],
-    "observed_changed_archives": [],
+    "observed_changed_archives": [
+      "trump_archive"
+    ],
     "access_gap_archives": [
-      "trump_archive",
-      "undotrump",
       "record47"
     ]
   },
-  "editorial_notes": "One existing appropriations event was materially refreshed with the December 11 deadline, Trump’s conditional global troop and aid threat, and two independent reports on an unsigned Pentagon contingency draft. No action was portrayed as signed or implemented. No legacy entry or federated canonical record changed. The existing SHA-pinned historical-download serving split was extended to four immutable December 4 aggregate ZIPs so the accepted Pages staging tree remains within the 650 MB budget; the files remain in Git with checksums and compatibility recovery.",
+  "editorial_notes": "Two records were added for implemented Iranian-oil shipping sanctions and an official Crossfire Hurricane document release. Two stable Nvidia events were materially refreshed with a superseding indictment and a released sworn transcript. Charges, agency allegations, witness statements and administration effectiveness claims remain precisely bounded. No legacy entry or federated canonical record changed.",
   "retained_stages": [],
   "publication_transport_attempts": [],
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-08T05:11:38.741710Z",
+    "checked_at_utc": "2026-12-08T17:11:46.857595Z",
     "result": "queue_retained_no_material_change",
-    "summary": "No guarded historical correction was made in this bounded run; the mirror recovery, current-event refresh and source review took priority, and all disclosed legacy duplicate and source-health candidates remain visible."
+    "summary": "No direct record-specific evidence justified a guarded historical revision in this bounded run; all disclosed legacy duplicate and source-health candidates remain visible."
   },
   "artifact_mode": "full",
   "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3 and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",
