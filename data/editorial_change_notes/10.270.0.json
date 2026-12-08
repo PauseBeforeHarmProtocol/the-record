@@ -1,0 +1,41 @@
+{
+  "version": "10.270.0",
+  "checked_at_utc": "2026-12-08T05:11:38.741710Z",
+  "scope": "Exact-boundary midnight review from 10.269.0 through 12:11:38 AM EST, with one same-event material refresh, three newly reviewed Truth Social posts, Trump TV metadata inspection and four external-archive checks. The November 20–December 3 gap remains selected catch-up rather than exhaustive coverage.",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-09-02-014",
+      "kind": "refreshed",
+      "summary": "Added the December 11 funding-stage update, Trump’s conditional worldwide troop and aid threat, and two independent reports on an unsigned Pentagon contingency draft.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "institutions",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "tags",
+        "title",
+        "version_history"
+      ]
+    }
+  ],
+  "engineering_changes": [
+    {
+      "scope": "Extended the existing SHA-pinned historical-download serving split to four immutable December 4 aggregate ZIPs after the accepted release exceeded the 650 MB Pages staging budget.",
+      "files": [
+        "scripts/build_pages_external_artifacts.py",
+        "tests/test_pages_external_artifacts.py",
+        "data/pages_external_artifacts.json",
+        "pages_external_artifacts.json",
+        "_headers",
+        "404.html"
+      ],
+      "integrity": "All four artifacts remain byte-for-byte in Git and are published through the SHA-pinned catalog with SHA-256 checksums and legacy-path compatibility recovery; no canonical data or history was removed."
+    }
+  ]
+}
