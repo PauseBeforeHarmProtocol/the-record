@@ -12157,6 +12157,18 @@
       "provenance_path": "data/editorial_change_notes/10.269.0.json",
       "provenance_sha256": "ee9f9a38b22a2925491b641868dc5184bdd17d66c101dc6f1c5601d62cd671c0",
       "note": "Maybe the thresholds focus Schedule I enforcement on deliberately enhanced products while reducing uncertainty for botanical sellers, or testing limits and evolving science may create new boundary disputes. Therefore DEA has filed superseding orders scheduled for December 9 publication; the new threshold-based controls were not yet effective at this cutoff."
+    },
+    {
+      "change_id": "10.270.0:NAT-2026-09-02-014:refreshed",
+      "entry_id": "NAT-2026-09-02-014",
+      "as_of_utc": "2026-12-08T05:11:38.741710Z",
+      "timestamp_precision": "second",
+      "kind": "published_development",
+      "release_version": "10.270.0",
+      "summary": "Added the shutdown-linked troop and aid threat and independently reported unsigned Pentagon contingency draft.",
+      "provenance_path": "data/editorial_change_notes/10.270.0.json",
+      "provenance_sha256": "71e8c730173241e32b8aaf9061fd2636f5fdf6c95e95513e93d1a24087b4b337",
+      "note": "Maybe the threat and draft are bargaining pressure that never becomes operative because Congress reaches a deal, or they may be preparation for a consequential change in alliance posture and Ukraine support if funding lapses. Therefore the record confirms a presidential threat and independently reported unsigned contingency draft; it does not claim that troops moved, aid stopped, the memo was signed or a shutdown occurred."
     }
   ],
   "reviews": [
@@ -176670,6 +176682,145 @@
         }
       ],
       "unresolved_questions": []
+    },
+    {
+      "review_id": "10.270.0:NAT-2026-09-02-014:af3df9d100c8",
+      "entry_id": "NAT-2026-09-02-014",
+      "content_sha256": "af3df9d100c8af42348f5d7c16fced9e5c4609629a2aab1470dfc15f4eafb04e",
+      "reviewed_at": "2026-12-08T05:11:38.741710Z",
+      "reviewer": {
+        "name": "OpenAI editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "21c25494e0bf8f68bea3aa0d4c21291cbf9e123999b51684828a493113528f0c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr6500_signed_sep2",
+              "locator": "Official signing notice confirming H.R. 6500 enactment and temporary appropriations.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "47e40e136272988d0b24ff163b87d7ef2eae7bb001c6a63b9edc87b8c79555a4",
+              "origin_group": "The White House",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "a976410a82011eefbe9b01ba587d103fd89cc51722cb328578c0936b02b56458",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_shutdown_split_dec7_2026",
+              "locator": "Lines 160–191: funding deadline, House and Senate proposals, Trump threat and Wicker response.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "0c8994d0b30acecb4b3327b681c81804a6c5af8e3bdce888665d2a1860066b98",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "146fdc58e650e4c0612a407d314e43680aee51771d799dfca30b17e74e8ac58f",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "truth_trump_shutdown_troops_dec7_2026",
+              "locator": "Full text of post 117746419851110130 published December 7 at 1:23:03 PM EST.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "ef7774936549b3038089b5f875d22d68d890fcb02356e174e8842540b77ce90d",
+              "origin_group": "Donald J. Trump / Truth Social",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "21b67d0329ea516d4dea77a8fa5c4e2a32f361dfebddc56684a6549f9b59bf4a",
+          "relies_on_unnamed_sources": true,
+          "supports": [
+            {
+              "source_id": "reuters_hegseth_shutdown_memo_dec8_2026",
+              "locator": "Lines 152–177: Reuters review of unsigned draft, conditional Ukraine-support suspension and Europe redeployment.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "ba2b030e74353034928b902d4fe4575d7c6419f20085d16330c53075b78a1a20",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "abc_shutdown_troops_dec7_2026",
+              "locator": "Lines 66–82: ABC review of reported draft and Pentagon-official explanation of conditional signature.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "fa1df4cf862db8eb86c06c091ebd66d0717cd62588d9c61969b0ceda4a155ce1",
+              "origin_group": "ABC News",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "65edac7f7e6c81a09f605386e519b266d682bc5079c50a49491f1c6787286f6e",
+          "relies_on_unnamed_sources": true,
+          "supports": [
+            {
+              "source_id": "reuters_hegseth_shutdown_memo_dec8_2026",
+              "locator": "Lines 152–177: Reuters review of unsigned draft, conditional Ukraine-support suspension and Europe redeployment.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "ba2b030e74353034928b902d4fe4575d7c6419f20085d16330c53075b78a1a20",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "abc_shutdown_troops_dec7_2026",
+              "locator": "Lines 66–82: ABC review of reported draft and Pentagon-official explanation of conditional signature.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "fa1df4cf862db8eb86c06c091ebd66d0717cd62588d9c61969b0ceda4a155ce1",
+              "origin_group": "ABC News",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "7f176014b88cb90f2df5ef5b5e05b6a2b2996d4b0f71ef0c4f280b1412276cd2",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_shutdown_split_dec7_2026",
+              "locator": "Lines 160–191: funding deadline, House and Senate proposals, Trump threat and Wicker response.",
+              "inspected_at": "2026-12-08T05:11:38.741710Z",
+              "document_sha256": "0c8994d0b30acecb4b3327b681c81804a6c5af8e3bdce888665d2a1860066b98",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "e8be3ca7e667b022f61a328ad83daf5c8691399287ed3355c176af2280c42d93",
+          "review_note": "Separately reviewed for evidence-bounded national-security and appropriations consequences."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "352f0a7a3215466b4b70c98746126a267bddb8ad5fba028abdb76ca209ad7c10",
+          "review_note": "Separately reviewed for the strongest administration rationale, congressional response and concrete implementation tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "db6a285b895518a29da00ed7a9a7f840d010675377dcdf7dcdb3d86298aeff82",
+          "review_note": "Separately reviewed to preserve conditionality, plausible alternatives and the unsigned, unimplemented evidence stage."
+        }
+      ],
+      "unresolved_questions": [
+        "The underlying draft memorandum was not publicly released or independently authenticated beyond the two outlets’ reviews.",
+        "No signed directive, force count, statutory analysis or implementation record was available by cutoff."
+      ]
     }
   ],
   "deferred_candidates": []
