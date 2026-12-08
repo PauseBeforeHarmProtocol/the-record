@@ -14272,14 +14272,28 @@
     "candidate_id": "QUEUE-20261107-1207-NPS-FWS-REORG",
     "first_seen_at": "2026-11-07T17:07:52Z",
     "timestamp_precision": "second",
-    "status": "pending",
+    "status": "withheld",
     "title": "Reported Interior planning for National Park Service and Fish and Wildlife Service reorganization",
-    "reason": "Independent reporting described internal consideration, but no signed reorganization, closure, job action, budget instrument or implementation record was located.",
+    "reason": "December 8 reporting said an Interior reorganization decision had been delayed, but the consequential account relied mainly on three unnamed sources and no second independent outlet or signed departmental instrument was located. OMB confirmed only that it had not received a plan. No implemented organizational change is recorded.",
     "provenance": [
       "https://www.washingtonpost.com/climate-environment/2026/11/06/interior-national-park-service-fish-wildlife-reorganization/"
     ],
-    "recheck_trigger": "A formal departmental plan, signed order, appropriations action, implemented organizational change or verified personnel and service consequence.",
-    "revisions": []
+    "recheck_trigger": "A formal departmental plan, signed order, appropriations action, second independent confirmation, or verified personnel and service consequence.",
+    "revisions": [
+      {
+        "candidate_id": "QUEUE-20261107-1207-NPS-FWS-REORG",
+        "first_seen_at": "2026-11-07T17:07:52Z",
+        "timestamp_precision": "second",
+        "status": "pending",
+        "title": "Reported Interior planning for National Park Service and Fish and Wildlife Service reorganization",
+        "reason": "Independent reporting described internal consideration, but no signed reorganization, closure, job action, budget instrument or implementation record was located.",
+        "provenance": [
+          "https://www.washingtonpost.com/climate-environment/2026/11/06/interior-national-park-service-fish-wildlife-reorganization/"
+        ],
+        "recheck_trigger": "A formal departmental plan, signed order, appropriations action, implemented organizational change or verified personnel and service consequence.",
+        "revisions": []
+      }
+    ]
   },
   {
     "candidate_id": "QUEUE-20261107-1212-TRUTH-FOX-VIDEOS",
@@ -16655,13 +16669,29 @@
     "title": "Truth Social links to Crossfire Hurricane memo claims",
     "first_seen_at": "2026-12-06T12:15:28.933000Z",
     "timestamp_precision": "second",
-    "status": "withheld",
-    "reason": "The posts and attached screenshot were reviewed as publication evidence. The linked claim concerns previously released material; no new official declassification, finding or independently corroborated December action was located.",
-    "recheck_trigger": "A newly dated official declassification release, inspector-general or court finding, or independently corroborated material development.",
+    "status": "published",
+    "reason": "A White House PDF stamped declassified December 3 was independently inspected and published as NAT-2026-12-03-004. The record preserves the redactions, distinguishes the release from the 2016 events, and does not infer improper presidential direction.",
+    "recheck_trigger": "A fuller declassification, corroborating contemporaneous records, or a formal investigative or judicial finding that changes the evidence boundary.",
     "next_check_at": null,
     "provenance": [
       "https://truthsocial.com/@realDonaldTrump/117739312180960606"
-    ]
+    ],
+    "revisions": [
+      {
+        "candidate_id": "QUEUE-20261206-CROSSFIRE-TRUTH-LEAD",
+        "title": "Truth Social links to Crossfire Hurricane memo claims",
+        "first_seen_at": "2026-12-06T12:15:28.933000Z",
+        "timestamp_precision": "second",
+        "status": "withheld",
+        "reason": "The posts and attached screenshot were reviewed as publication evidence. The linked claim concerns previously released material; no new official declassification, finding or independently corroborated December action was located.",
+        "recheck_trigger": "A newly dated official declassification release, inspector-general or court finding, or independently corroborated material development.",
+        "next_check_at": null,
+        "provenance": [
+          "https://truthsocial.com/@realDonaldTrump/117739312180960606"
+        ]
+      }
+    ],
+    "canonical_id": "NAT-2026-12-03-004"
   },
   {
     "candidate_id": "QUEUE-20261206-IRAN-COMMENTARY-VIDEO",
@@ -16770,12 +16800,60 @@
     "title": "Reported DOJ examination of Nvidia chip exports",
     "first_seen_at": "2026-12-07T17:04:02.288089Z",
     "timestamp_precision": "second",
-    "status": "withheld",
-    "reason": "Reporting and a scheduled congressional hearing did not establish a published DOJ finding, enforcement action or completed policy change beyond the existing Nvidia oversight record.",
-    "recheck_trigger": "Named DOJ action, filed case, subpoena disclosure, formal agency finding or hearing evidence that materially changes the existing event.",
+    "status": "published",
+    "reason": "The named superseding indictment satisfied the stated trigger and materially refreshed NAT-2026-10-08-004. The separately released sworn general-counsel transcript materially refreshed NAT-2026-12-02-004; neither filing was treated as an adjudicated diversion or misconduct finding.",
+    "recheck_trigger": "Arraignment, plea, trial ruling, published evidence, formal agency finding or later congressional finding that changes either stable event.",
     "next_check_at": null,
     "provenance": [
       "https://www.reuters.com/world/us/us-lawmakers-summon-lutnick-testify-nvidia-chip-exports-2026-12-07/"
-    ]
+    ],
+    "revisions": [
+      {
+        "candidate_id": "QUEUE-20261207-NVIDIA-DOJ-REVIEW",
+        "title": "Reported DOJ examination of Nvidia chip exports",
+        "first_seen_at": "2026-12-07T17:04:02.288089Z",
+        "timestamp_precision": "second",
+        "status": "withheld",
+        "reason": "Reporting and a scheduled congressional hearing did not establish a published DOJ finding, enforcement action or completed policy change beyond the existing Nvidia oversight record.",
+        "recheck_trigger": "Named DOJ action, filed case, subpoena disclosure, formal agency finding or hearing evidence that materially changes the existing event.",
+        "next_check_at": null,
+        "provenance": [
+          "https://www.reuters.com/world/us/us-lawmakers-summon-lutnick-testify-nvidia-chip-exports-2026-12-07/"
+        ]
+      }
+    ],
+    "canonical_id": "NAT-2026-10-08-004"
+  },
+  {
+    "candidate_id": "QUEUE-20261208-TREASURY-OUTCAST",
+    "title": "OFAC sanctions Iranian-oil shipping network",
+    "first_seen_at": "2026-12-08T17:11:46.857595Z",
+    "timestamp_precision": "second",
+    "status": "published",
+    "reason": "Implemented OFAC designations, legal effects and independent confirmation passed the publication threshold as NAT-2026-12-08-001; underlying conduct and effectiveness claims remain attributed.",
+    "recheck_trigger": "OFAC amendments or delistings, enforcement records, litigation, licenses or measured export and revenue effects.",
+    "next_check_at": null,
+    "provenance": [
+      "https://home.treasury.gov/news/press-releases/sb0706/",
+      "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512"
+    ],
+    "canonical_id": "NAT-2026-12-08-001",
+    "revisions": []
+  },
+  {
+    "candidate_id": "QUEUE-20261208-TETER-TRANSCRIPT",
+    "title": "House releases complete Nvidia general-counsel interview transcript",
+    "first_seen_at": "2026-12-08T17:11:46.857595Z",
+    "timestamp_precision": "second",
+    "status": "published",
+    "reason": "The official release and exact locators materially improved the evidence for the existing December 2 interview event; NAT-2026-12-02-004 was refreshed rather than duplicated.",
+    "recheck_trigger": "Underlying correspondence, bipartisan committee findings, agency response or criminal-case evidence that changes the testimony's status.",
+    "next_check_at": null,
+    "provenance": [
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+      "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f"
+    ],
+    "canonical_id": "NAT-2026-12-02-004",
+    "revisions": []
   }
 ]
