@@ -12,10 +12,11 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-CUTOFF = "2026-12-05"
+CUTOFF = "2026-12-08"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
+ADDITIONAL_SOURCE_COMMIT = "846ef64803ce7adb60f486179cd7608b810771c9"
 MAX_STAGED_SOURCE_BYTES = 650_000_000
-EXPECTED_EXTERNAL_COUNT = 574
+EXPECTED_EXTERNAL_COUNT = 584
 RETAINED_LEGACY_PACKS = {
     "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
     "artifacts/THE_RECORD_NATIONAL_UPDATE_PACK_2026-07-18.zip",
@@ -46,9 +47,9 @@ def external_artifacts() -> list[Path]:
     return selected
 
 
-def source_tree() -> dict[str, tuple[str, int]]:
+def source_tree(commit: str) -> dict[str, tuple[str, int]]:
     output = subprocess.check_output(
-        ["git", "ls-tree", "-r", "-l", SOURCE_COMMIT, "--", "artifacts"],
+        ["git", "ls-tree", "-r", "-l", commit, "--", "artifacts"],
         cwd=ROOT,
         text=True,
     )
@@ -62,7 +63,10 @@ def source_tree() -> dict[str, tuple[str, int]]:
 
 
 def records(paths: list[Path]) -> list[dict[str, object]]:
-    tree = source_tree()
+    trees = {
+        SOURCE_COMMIT: source_tree(SOURCE_COMMIT),
+        ADDITIONAL_SOURCE_COMMIT: source_tree(ADDITIONAL_SOURCE_COMMIT),
+    }
     result = []
     for path in paths:
         relative = path.relative_to(ROOT).as_posix()
@@ -70,7 +74,11 @@ def records(paths: list[Path]) -> list[dict[str, object]]:
         blob_id = subprocess.check_output(
             ["git", "hash-object", relative], cwd=ROOT, text=True
         ).strip()
-        if relative not in tree or tree[relative] != (blob_id, len(data)):
+        source_commit = next(
+            (commit for commit, tree in trees.items() if tree.get(relative) == (blob_id, len(data))),
+            None,
+        )
+        if source_commit is None:
             raise ValueError(f"historical artifact differs from pinned source commit: {relative}")
         result.append(
             {
@@ -78,9 +86,10 @@ def records(paths: list[Path]) -> list[dict[str, object]]:
                 "size_bytes": len(data),
                 "sha256": digest(data),
                 "git_blob_sha": blob_id,
+                "source_commit": source_commit,
                 "url": (
                     "https://raw.githubusercontent.com/PauseBeforeHarmProtocol/the-record/"
-                    f"{SOURCE_COMMIT}/{quote(relative, safe='/')}"
+                    f"{source_commit}/{quote(relative, safe='/')}"
                 ),
             }
         )
@@ -94,9 +103,10 @@ def manifest_bytes(items: list[dict[str, object]]) -> bytes:
     payload = {
         "schema_version": "1.0.0",
         "source_commit": SOURCE_COMMIT,
+        "source_commits": [SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT],
         "cutoff_rule": (
-            "Root aggregate ZIP/PDF artifacts dated before 2026-12-05 are served from "
-            "the exact accepted Git commit; three immutable July 18 candidate packs remain "
+            "Root aggregate ZIP/PDF artifacts dated before 2026-12-08 are served from "
+            "exact accepted Git commits; three immutable July 18 candidate packs remain "
             "inside the Pages deployment. Canonical data and Git history remain unchanged."
         ),
         "excluded_from_pages_count": len(items),
@@ -135,7 +145,7 @@ def catalog_bytes(items: list[dict[str, object]]) -> bytes:
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="SHA-pinned historical aggregate downloads for The Record."><meta name="theme-color" content="#0b1320"><title>Historical downloads · The Record</title><link rel="icon" href="/the-record/assets/brand/the-record-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/the-record/assets/styles.css"></head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-inner"><a class="brand" href="/the-record/index.html"><img class="brand-mark" src="/the-record/assets/brand/the-record-mark.svg" width="48" height="48" alt=""><span><strong>THE RECORD</strong><span>Evidence · context · accountability</span></span></a><nav class="primary-nav" aria-label="Primary"><a href="/the-record/index.html">Home</a><a href="/the-record/the-record.html#home">The Archive</a><a href="/the-record/downloads/index.html" aria-current="page">Downloads</a></nav></div></header>
-<main id="main"><div class="container"><header class="page-head"><div class="eyebrow">Preserved outside the Pages payload</div><h1>Historical aggregate downloads</h1><p>These {len(items)} older aggregate ZIP/PDF files remain byte-for-byte in Git. Each link is pinned to accepted source commit <code>{SOURCE_COMMIT}</code>; the displayed SHA-256 is calculated from that exact file. Current pages, canonical data, individual entry packs, receipts, Markdown briefs and recent aggregate downloads remain directly deployed with the site.</p><div class="button-row"><a class="button button--primary" href="/the-record/downloads/index.html">Current downloads</a><a class="button button--ghost" href="/the-record/data/pages_external_artifacts.json">Machine-readable inventory</a></div></header>
+<main id="main"><div class="container"><header class="page-head"><div class="eyebrow">Preserved outside the Pages payload</div><h1>Historical aggregate downloads</h1><p>These {len(items)} older aggregate ZIP/PDF files remain byte-for-byte in Git. Each link is pinned to the accepted source commit recorded in the machine-readable inventory; the displayed SHA-256 is calculated from that exact file. Current pages, canonical data, individual entry packs, receipts, Markdown briefs and recent aggregate downloads remain directly deployed with the site.</p><div class="button-row"><a class="button button--primary" href="/the-record/downloads/index.html">Current downloads</a><a class="button button--ghost" href="/the-record/data/pages_external_artifacts.json">Machine-readable inventory</a></div></header>
 <div class="integrity-note"><h2>Legacy URL behavior</h2><p>Earlier <code>/artifacts/…</code> URLs are recognized by the site’s 404 recovery page and forwarded to the corresponding SHA-pinned file below. No artifact was deleted from the repository or rewritten to reduce the deployment.</p></div>
 <div class="table-wrap"><table><thead><tr><th>Artifact</th><th>Size</th><th>SHA-256</th></tr></thead><tbody>{rows}</tbody></table></div></div></main>
 <script src="/the-record/assets/site.js"></script></body></html>

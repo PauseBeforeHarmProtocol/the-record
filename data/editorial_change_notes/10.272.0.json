@@ -1,0 +1,147 @@
+{
+  "version": "10.272.0",
+  "checked_at_utc": "2026-12-09T05:12:07.829433Z",
+  "scope": "Exact-boundary midnight review from 10.271.0 through 12:12:07 AM EST, with three new records, three same-event material refreshes, six newly reviewed Truth Social posts, Trump TV metadata inspection and four external-archive checks. The November 20–December 3 gap remains selected catch-up rather than exhaustive coverage.",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-08-002",
+      "kind": "added",
+      "summary": "Recorded the filed federal challenge to Washington mask, cooperation and driver-data laws while keeping every allegation and requested remedy unadjudicated.",
+      "fields_changed": [
+        "checked_at",
+        "date",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "id",
+        "institutions",
+        "maybe_therefore",
+        "pack_filename",
+        "pack_path",
+        "review_status",
+        "scope",
+        "significance",
+        "sources",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-12-08-003",
+      "kind": "added",
+      "summary": "Recorded DOJ's formal Nashville Title VI compliance finding, deadline and Metro response without converting it into judicial liability.",
+      "fields_changed": [
+        "checked_at",
+        "date",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "id",
+        "institutions",
+        "maybe_therefore",
+        "pack_filename",
+        "pack_path",
+        "review_status",
+        "scope",
+        "significance",
+        "sources",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-12-08-004",
+      "kind": "added",
+      "summary": "Recorded specified warrant-backed precursor seizures while separating seized mass from projected drug yield, value and public-health effect.",
+      "fields_changed": [
+        "checked_at",
+        "date",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "id",
+        "institutions",
+        "maybe_therefore",
+        "pack_filename",
+        "pack_path",
+        "review_status",
+        "scope",
+        "significance",
+        "sources",
+        "tags",
+        "title"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-10-05-004",
+      "kind": "refreshed",
+      "summary": "Added the Ninth Circuit's published post-remand merits ruling, automatic-extension holding, temporary stay and DHS response.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "tags",
+        "title",
+        "version_history"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-09-02-014",
+      "kind": "refreshed",
+      "summary": "Added the formal March 19 continuing-resolution text, two full-year bills, material anomalies and congressional response while retaining proposed status.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "institutions",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "tags",
+        "title",
+        "version_history"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-09-10-007",
+      "kind": "refreshed",
+      "summary": "Added the rescission of Mar-a-Lago witness subpoenas and DOJ's active-investigation response without labeling the inquiry closed.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "institutions",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "tags",
+        "title",
+        "version_history"
+      ]
+    }
+  ],
+  "engineering_changes": [
+    {
+      "path": "scripts/build_pages_external_artifacts.py",
+      "summary": "Advanced the deterministic Pages external-artifact cutoff through December 7 after the staging-budget gate detected an overage. The ten additional aggregate ZIPs remain byte-identical in Git, use exact accepted-commit URLs and hashes, and join rather than replace the existing SHA-pinned catalog; the regression now verifies both accepted source commits, the 584-item inventory and the December 8 boundary."
+    }
+  ]
+}
