@@ -12,11 +12,11 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-CUTOFF = "2026-12-08"
+CUTOFF = "2026-12-09"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
 ADDITIONAL_SOURCE_COMMIT = "846ef64803ce7adb60f486179cd7608b810771c9"
 MAX_STAGED_SOURCE_BYTES = 650_000_000
-EXPECTED_EXTERNAL_COUNT = 584
+EXPECTED_EXTERNAL_COUNT = 588
 RETAINED_LEGACY_PACKS = {
     "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
     "artifacts/THE_RECORD_NATIONAL_UPDATE_PACK_2026-07-18.zip",
@@ -105,7 +105,7 @@ def manifest_bytes(items: list[dict[str, object]]) -> bytes:
         "source_commit": SOURCE_COMMIT,
         "source_commits": [SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT],
         "cutoff_rule": (
-            "Root aggregate ZIP/PDF artifacts dated before 2026-12-08 are served from "
+            "Root aggregate ZIP/PDF artifacts dated before 2026-12-09 are served from "
             "exact accepted Git commits; three immutable July 18 candidate packs remain "
             "inside the Pages deployment. Canonical data and Git history remain unchanged."
         ),

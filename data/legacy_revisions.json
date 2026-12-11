@@ -14520,5 +14520,87 @@
         ]
       }
     ]
+  },
+  {
+    "revision_id": "LR-2026-12-11-127",
+    "recorded_at": "2026-12-11",
+    "legacy_id": "LEG-004713",
+    "kind": "fact-source-status-and-reasoning-correction",
+    "summary": "Replace overstatement about asylum access and future metering with the Supreme Court's precise statutory holding, preserve the administration's rationale, and add direct opinion and docket sources.",
+    "provenance": [
+      {
+        "type": "primary-court-opinion",
+        "supports": "The Supreme Court's slip opinion states the 6-3 holding, statutory reasoning, disposition and the government's description of the rescinded metering policy.",
+        "url": "https://www.supremecourt.gov/opinions/25pdf/25-5_86qd.pdf"
+      },
+      {
+        "type": "primary-court-docket",
+        "supports": "The official docket identifies the case, judgment and procedural history.",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-5.html"
+      },
+      {
+        "type": "independent-court-reporting",
+        "supports": "NPR reported the ruling and the parties' competing accounts of its practical implications.",
+        "url": "https://www.npr.org/2026/06/25/nx-s1-5838860/supreme-court-asylum-policy"
+      }
+    ],
+    "changes": [
+      {
+        "field": "review_status",
+        "expected": "legacy-unreviewed",
+        "replacement": "corrected"
+      },
+      {
+        "field": "text",
+        "expected": "In Mullin v. Al Otro Lado, the Supreme Court ruled 6-3, in an opinion by Justice Alito, that migrants who present themselves at ports of entry from the Mexican side of the border have not 'arrived' in the United States and therefore are not entitled to apply for asylum or be inspected by an immigration officer. The decision, split along ideological lines, clears the administration to revive and expand 'metering,' in which agents physically block asylum seekers from stepping onto U.S. soil. Immigration groups said the ruling permits the government to prevent asylum applications entirely at the southern border when combined with existing entry restrictions.",
+        "replacement": "In Mullin v. Al Otro Lado, the Supreme Court held 6-3 that a noncitizen standing in Mexico at a port of entry has not ‘arrived in the United States’ within the relevant inspection statute. The Court reversed and remanded the Ninth Circuit's contrary judgment. The government told the Court that it had rescinded the earlier metering memoranda but viewed metering as a tool it could resume if conditions warranted; the decision did not itself adopt a new metering policy, close the border or adjudicate the legality of a particular future implementation."
+      },
+      {
+        "field": "sig",
+        "expected": "A statutory rewrite of the border: asylum, a right Congress attached to arrival, can now be defeated by preventing arrival itself. **Pattern-fit: judicially ratified closure of legal pathways, channeling protection claims into physically blocked queues.**",
+        "replacement": "The ruling narrows when the statutory inspection duty attaches at land ports and can give the executive branch more room to control the pace of entry. It does not itself create a new policy or resolve every statutory or constitutional challenge to a future policy that prevents people from reaching U.S. territory."
+      },
+      {
+        "field": "goal",
+        "expected": "\"The statute's text turns on arrival in the United States; people standing in Mexico are not in the United States, and sovereign control of ports of entry is the government's most basic power.\"",
+        "replacement": "The majority read ‘arriving in the United States’ territorially and said people still in Mexico have not arrived; the administration argues that this preserves sovereign control and orderly port management. The dissent and immigration advocates warn that the interpretation can let the government prevent access to asylum by blocking arrival. The tests are any new written policy, notice and access at ports, implementation evidence, litigation and measured effects on protection claims."
+      },
+      {
+        "field": "mt",
+        "expected": "Maybe the textual reading of 'arrives in' has force, and orderly port management is legitimate. Therefore the entry still records it because the practical effect is that persecution claims can go unheard at an entire land border, an outcome Congress's asylum framework did not contemplate.",
+        "replacement": "Maybe the territorial reading is the best fit for the statutory phrase and permits legitimate queue management, or future use may prevent protection claims from ever being presented. Therefore the Court resolved the arrival question and remanded; it did not order metering, approve every future port restriction or establish that asylum access has ended."
+      },
+      {
+        "field": "src",
+        "expected": [
+          {
+            "t": "NPR",
+            "url": "https://www.npr.org/2026/06/25/nx-s1-5838860/supreme-court-asylum-policy"
+          },
+          {
+            "t": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/6/25/us-supreme-court-paves-way-for-government-to-block-asylum-seekers-at-border"
+          },
+          {
+            "t": "NOTUS",
+            "url": "https://www.notus.org/immigration/supreme-court-ruling-asylum-border-mullin-v-al-otro-lado"
+          }
+        ],
+        "replacement": [
+          {
+            "t": "Supreme Court opinion, Mullin v. Al Otro Lado",
+            "url": "https://www.supremecourt.gov/opinions/25pdf/25-5_86qd.pdf"
+          },
+          {
+            "t": "Supreme Court docket 25-5",
+            "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-5.html"
+          },
+          {
+            "t": "NPR",
+            "url": "https://www.npr.org/2026/06/25/nx-s1-5838860/supreme-court-asylum-policy"
+          }
+        ]
+      }
+    ]
   }
 ]
