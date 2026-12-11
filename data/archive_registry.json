@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "active_registry",
-  "checked_at": "2026-12-10T17:12:54.209428Z",
+  "checked_at": "2026-12-11T05:05:28.069910Z",
   "registry_purpose": "Describe independent Trump-related archives as a federated research network without pretending that unlike record units are interchangeable or additive.",
   "invariants": [
     "An upstream archive is a discovery and corroboration source, not an automatic authority for The Record.",
@@ -115,26 +115,26 @@
         {
           "metric_id": "trump_archive.total_items",
           "as_reported_label": "total items",
-          "value": 16465,
+          "value": 16468,
           "unit": "public_statement_or_document_item",
           "scope": "all items displayed in the archive monthly index",
           "comparability_group": "raw_public_expression",
-          "observed_at": "2026-12-10T17:12:54.209428Z",
+          "observed_at": "2026-12-11T05:05:28.069910Z",
           "source_url": "https://trump-archive.com/archive",
           "upstream_display_date": null,
-          "note": "Primary /archive index directly displayed 16,465 total items. No canonical import or sum with The Record events."
+          "note": "Primary /archive index directly displayed 16,468 total items. No canonical import or sum with The Record events."
         },
         {
           "metric_id": "trump_archive.truth_social_posts",
           "as_reported_label": "Truth Social posts",
-          "value": 13718,
+          "value": 13719,
           "unit": "truth_social_post",
           "scope": "Truth Social posts within the archive index",
           "comparability_group": "raw_public_expression",
-          "observed_at": "2026-12-10T17:12:54.209428Z",
+          "observed_at": "2026-12-11T05:05:28.069910Z",
           "source_url": "https://trump-archive.com/archive",
           "upstream_display_date": null,
-          "note": "Primary /archive index directly displayed 13,718 Truth Social posts. No canonical import or sum with The Record events."
+          "note": "Primary /archive index directly displayed 13,719 Truth Social posts. No canonical import or sum with The Record events."
         },
         {
           "metric_id": "trump_archive.speeches_transcripts",
@@ -192,14 +192,22 @@
         "content_import_permission_state": "license_review_required"
       },
       "last_check": {
-        "checked_at": "2026-12-10T17:12:54.209428Z",
+        "checked_at": "2026-12-11T05:05:28.069910Z",
         "state": "verified_changed",
         "verification_pages": [
           "https://trump-archive.com/archive"
         ],
-        "note": "Primary index directly displayed 16,465 total items, 13,718 Truth Social posts and 2,070 speeches/transcripts; distinct units were preserved and zero canonical items were imported."
+        "note": "Primary index directly displayed 16,468 total items, 13,719 Truth Social posts and 2,070 speeches/transcripts; distinct units were preserved and zero canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-10T17:12:54.209428Z",
+          "state": "verified_changed",
+          "verification_pages": [
+            "https://trump-archive.com/archive"
+          ],
+          "note": "Primary index directly displayed 16,465 total items, 13,718 Truth Social posts and 2,070 speeches/transcripts; distinct units were preserved and zero canonical items were imported."
+        },
         {
           "checked_at": "2026-12-09T05:12:07.829433Z",
           "state": "verified_changed",
@@ -3097,6 +3105,47 @@
               "note": "Primary /archive index directly displayed this distinct unit and scope. No canonical import or sum with The Record events."
             }
           ]
+        },
+        {
+          "observed_at": "2026-12-11T05:05:28.069910Z",
+          "prior_measurements": [
+            {
+              "metric_id": "trump_archive.total_items",
+              "as_reported_label": "total items",
+              "value": 16465,
+              "unit": "public_statement_or_document_item",
+              "scope": "all items displayed in the archive monthly index",
+              "comparability_group": "raw_public_expression",
+              "observed_at": "2026-12-10T17:12:54.209428Z",
+              "source_url": "https://trump-archive.com/archive",
+              "upstream_display_date": null,
+              "note": "Primary /archive index directly displayed 16,465 total items. No canonical import or sum with The Record events."
+            },
+            {
+              "metric_id": "trump_archive.truth_social_posts",
+              "as_reported_label": "Truth Social posts",
+              "value": 13718,
+              "unit": "truth_social_post",
+              "scope": "Truth Social posts within the archive index",
+              "comparability_group": "raw_public_expression",
+              "observed_at": "2026-12-10T17:12:54.209428Z",
+              "source_url": "https://trump-archive.com/archive",
+              "upstream_display_date": null,
+              "note": "Primary /archive index directly displayed 13,718 Truth Social posts. No canonical import or sum with The Record events."
+            },
+            {
+              "metric_id": "trump_archive.speeches_transcripts",
+              "as_reported_label": "speeches & transcripts",
+              "value": 2070,
+              "unit": "speech_or_transcript",
+              "scope": "speeches and transcripts within the archive index",
+              "comparability_group": "raw_public_expression",
+              "observed_at": "2026-11-18T23:08:43.925219Z",
+              "source_url": "https://trump-archive.com/archive",
+              "upstream_display_date": null,
+              "note": "Primary /archive index directly displayed this distinct unit and scope. No canonical import or sum with The Record events."
+            }
+          ]
         }
       ]
     },
@@ -3286,14 +3335,22 @@
         "content_import_permission_state": "bulk_permission_or_feed_required"
       },
       "last_check": {
-        "checked_at": "2026-12-10T17:12:54.209428Z",
+        "checked_at": "2026-12-11T05:05:28.069910Z",
         "state": "verified_unchanged",
         "verification_pages": [
           "https://www.undotrump.com/"
         ],
-        "note": "Primary page directly displayed 1,264 actions tracked, 995 still active, 44 in the courts and 42 restored; distinct units were preserved and zero canonical items were imported."
+        "note": "Primary page remained at 1,264 actions tracked; distinct units were preserved and zero canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-10T17:12:54.209428Z",
+          "state": "verified_unchanged",
+          "verification_pages": [
+            "https://www.undotrump.com/"
+          ],
+          "note": "Primary page directly displayed 1,264 actions tracked, 995 still active, 44 in the courts and 42 restored; distinct units were preserved and zero canonical items were imported."
+        },
         {
           "checked_at": "2026-12-09T05:12:07.829433Z",
           "state": "verified_unchanged",
@@ -4420,27 +4477,27 @@
         {
           "metric_id": "iptp.trump_actions_home",
           "as_reported_label": "Trump Actions (2017-2021)",
-          "value": 1854,
+          "value": 1867,
           "unit": "immigration_policy_action",
           "scope": "The homepage labels this as 2017-2021 even though the project now covers both Trump 1.0 and 2.0; preserve that upstream label until the publisher clarifies the denominator.",
           "comparability_group": "domain_policy_action",
-          "observed_at": "2026-12-06T05:11:19.457531Z",
+          "observed_at": "2026-12-11T05:05:28.069910Z",
           "source_url": "https://immpolicytracking.org/",
           "upstream_display_date": null,
           "quality_flag": "upstream_scope_label_needs_clarification",
-          "note": "Primary project page directly displayed 1,854 policy actions. The upstream scope label is preserved, unlike units are not summed and zero canonical items were imported."
+          "note": "Primary project page directly displayed 1,867 policy actions. The upstream scope label is preserved, unlike units are not summed and zero canonical items were imported."
         },
         {
           "metric_id": "iptp.policy_actions_browse",
           "as_reported_label": "Policy Actions",
-          "value": 1854,
+          "value": 1867,
           "unit": "immigration_policy_action",
           "scope": "all policies shown on the policies browse page",
           "comparability_group": "domain_policy_action",
-          "observed_at": "2026-12-06T05:11:19.457531Z",
+          "observed_at": "2026-12-11T05:05:28.069910Z",
           "source_url": "https://immpolicytracking.org/policies/",
           "upstream_display_date": null,
-          "note": "Primary project page directly displayed 1,854 policy actions. The upstream scope label is preserved, unlike units are not summed and zero canonical items were imported."
+          "note": "Primary project page directly displayed 1,867 policy actions. The upstream scope label is preserved, unlike units are not summed and zero canonical items were imported."
         }
       ],
       "trump_1_current_status_breakdown": [
@@ -4533,14 +4590,23 @@
         "content_import_permission_state": "permission_or_documented_feed_required"
       },
       "last_check": {
-        "checked_at": "2026-12-10T17:12:54.209428Z",
-        "state": "verified_unchanged",
+        "checked_at": "2026-12-11T05:05:28.069910Z",
+        "state": "verified_changed",
         "verification_pages": [
-          "https://www.immpolicytracking.org/policies/?page=1"
+          "https://immpolicytracking.org/",
+          "https://immpolicytracking.org/policies/"
         ],
-        "note": "Primary policy index directly displayed 1,854 policy actions; no external item was promoted."
+        "note": "Primary project pages directly displayed 1,867 policy actions; the upstream scope label and distinct unit were preserved and zero canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-10T17:12:54.209428Z",
+          "state": "verified_unchanged",
+          "verification_pages": [
+            "https://www.immpolicytracking.org/policies/?page=1"
+          ],
+          "note": "Primary policy index directly displayed 1,854 policy actions; no external item was promoted."
+        },
         {
           "checked_at": "2026-12-09T05:12:07.829433Z",
           "state": "verified_unchanged",
@@ -6013,6 +6079,36 @@
               "note": "Primary project page directly displayed 1,841 policy actions. The homepage retains a legacy 2017–2021 label despite the project describing Trump 1.0 and 2.0 coverage; the scope caveat and distinct unit are preserved, with zero canonical imports."
             }
           ]
+        },
+        {
+          "observed_at": "2026-12-11T05:05:28.069910Z",
+          "prior_measurements": [
+            {
+              "metric_id": "iptp.trump_actions_home",
+              "as_reported_label": "Trump Actions (2017-2021)",
+              "value": 1854,
+              "unit": "immigration_policy_action",
+              "scope": "The homepage labels this as 2017-2021 even though the project now covers both Trump 1.0 and 2.0; preserve that upstream label until the publisher clarifies the denominator.",
+              "comparability_group": "domain_policy_action",
+              "observed_at": "2026-12-06T05:11:19.457531Z",
+              "source_url": "https://immpolicytracking.org/",
+              "upstream_display_date": null,
+              "quality_flag": "upstream_scope_label_needs_clarification",
+              "note": "Primary project page directly displayed 1,854 policy actions. The upstream scope label is preserved, unlike units are not summed and zero canonical items were imported."
+            },
+            {
+              "metric_id": "iptp.policy_actions_browse",
+              "as_reported_label": "Policy Actions",
+              "value": 1854,
+              "unit": "immigration_policy_action",
+              "scope": "all policies shown on the policies browse page",
+              "comparability_group": "domain_policy_action",
+              "observed_at": "2026-12-06T05:11:19.457531Z",
+              "source_url": "https://immpolicytracking.org/policies/",
+              "upstream_display_date": null,
+              "note": "Primary project page directly displayed 1,854 policy actions. The upstream scope label is preserved, unlike units are not summed and zero canonical items were imported."
+            }
+          ]
         }
       ]
     },
@@ -6225,14 +6321,22 @@
         "content_import_permission_state": "metadata_and_citation_allowed_full_content_license_review_required"
       },
       "last_check": {
-        "checked_at": "2026-12-10T17:12:54.209428Z",
-        "state": "verified_access_restored_scope_not_comparable",
+        "checked_at": "2026-12-11T05:05:28.069910Z",
+        "state": "verified_scope_mismatch_retained",
         "verification_pages": [
           "https://record47.org/"
         ],
-        "note": "Primary page was accessible and displayed 332 contradictions, 3,539 primary sources, 38 sequences and 6,348 social posts. A separate 14,993 'total records and documents' label was not substituted for the registry's approved-entry unit because its scope differs. Zero canonical items were imported."
+        "note": "Primary page displayed 332 contradictions, 3,539 primary sources, 38 sequences and 6,348 social posts. These route-specific values were below the registry's last verified measurements, and the 14,993 total-records-and-documents label is not the approved-entry unit, so measurements were retained pending scope reconciliation. Zero canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-10T17:12:54.209428Z",
+          "state": "verified_access_restored_scope_not_comparable",
+          "verification_pages": [
+            "https://record47.org/"
+          ],
+          "note": "Primary page was accessible and displayed 332 contradictions, 3,539 primary sources, 38 sequences and 6,348 social posts. A separate 14,993 'total records and documents' label was not substituted for the registry's approved-entry unit because its scope differs. Zero canonical items were imported."
+        },
         {
           "checked_at": "2026-12-09T05:12:07.829433Z",
           "state": "access_gap",
