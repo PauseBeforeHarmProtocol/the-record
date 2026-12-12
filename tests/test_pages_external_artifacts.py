@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data/pages_external_artifacts.json"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
 ADDITIONAL_SOURCE_COMMIT = "846ef64803ce7adb60f486179cd7608b810771c9"
-SOURCE_COMMITS = {SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT}
+DECEMBER_9_SOURCE_COMMIT = "062578cc02f995e9fcda17ae9fc65ce46fd61ce9"
+SOURCE_COMMITS = {SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT}
 
 
 class PagesExternalArtifactsTest(unittest.TestCase):
@@ -22,7 +23,7 @@ class PagesExternalArtifactsTest(unittest.TestCase):
     def test_inventory_is_exact_and_unique(self) -> None:
         self.assertEqual(self.payload["source_commit"], SOURCE_COMMIT)
         self.assertEqual(set(self.payload["source_commits"]), SOURCE_COMMITS)
-        self.assertEqual(self.payload["excluded_from_pages_count"], 588)
+        self.assertEqual(self.payload["excluded_from_pages_count"], 592)
         paths = [item["path"] for item in self.items]
         self.assertEqual(len(paths), len(set(paths)))
         self.assertEqual(
@@ -43,7 +44,7 @@ class PagesExternalArtifactsTest(unittest.TestCase):
             self.assertIn(Path(path).suffix.lower(), {".zip", ".pdf"})
             dates = re.findall(r"2026-\d{2}-\d{2}", Path(path).name)
             self.assertTrue(dates)
-            self.assertLess(dates[-1], "2026-12-09")
+            self.assertLess(dates[-1], "2026-12-10")
             self.assertNotIn(path, retained)
             self.assertIn(item["source_commit"], SOURCE_COMMITS)
             self.assertTrue(
