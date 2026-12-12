@@ -1,46 +1,46 @@
 {
-  "version": "10.278.0",
+  "version": "10.279.0",
   "run_changes": {
-    "added_entry_ids": [],
-    "refreshed_entry_ids": [
-      "NAT-2026-09-02-014",
-      "NAT-2026-10-05-004",
-      "NAT-2026-11-12-001",
-      "NAT-2026-09-09-002"
+    "added_entry_ids": [
+      "NAT-2026-12-11-004",
+      "NAT-2026-12-11-005",
+      "NAT-2026-12-11-006",
+      "NAT-2026-12-10-006"
     ],
+    "refreshed_entry_ids": [],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-11T17:05:09.832599Z",
-    "through_utc": "2026-12-12T05:07:58.794684Z",
+    "from_utc": "2026-12-12T05:07:58.794684Z",
+    "through_utc": "2026-12-12T17:08:28.482453Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through the final bounded midnight source review. Four same-event records were materially refreshed; no item was added merely to meet a target."
+    "note": "Exact prior accepted boundary through the final bounded noon source review, plus four explicitly labeled late December 10–11 selected catch-up records missed before the boundary. No strictly post-boundary item met the threshold, and no item was added merely to meet a target."
   },
   "release_iso": "2026-12-12",
   "release_human": "December 12, 2026",
-  "checked_at": "2026-12-12 12:07 AM EST",
-  "previous_version": "10.277.0",
-  "previous_checked_at": "2026-12-11 12:05 PM EST",
-  "window_started_at": "2026-12-11T17:05:09.832599Z",
-  "window_ended_at": "2026-12-12T05:07:58.794684Z",
+  "checked_at": "2026-12-12 12:08 PM EST",
+  "previous_version": "10.278.0",
+  "previous_checked_at": "2026-12-12 12:07 AM EST",
+  "window_started_at": "2026-12-12T05:07:58.794684Z",
+  "window_ended_at": "2026-12-12T17:08:28.482453Z",
   "week_start": "2026-12-06",
   "week_end": "2026-12-12",
   "week_label": "December 6–12, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-09-02-014",
-    "NAT-2026-10-05-004",
-    "NAT-2026-11-12-001",
-    "NAT-2026-09-09-002"
+    "NAT-2026-12-11-004",
+    "NAT-2026-12-11-005",
+    "NAT-2026-12-11-006",
+    "NAT-2026-12-10-006"
   ],
-  "added_entry_ids": [],
-  "refreshed_entry_ids": [
-    "NAT-2026-09-02-014",
-    "NAT-2026-10-05-004",
-    "NAT-2026-11-12-001",
-    "NAT-2026-09-09-002"
+  "added_entry_ids": [
+    "NAT-2026-12-11-004",
+    "NAT-2026-12-11-005",
+    "NAT-2026-12-11-006",
+    "NAT-2026-12-10-006"
   ],
+  "refreshed_entry_ids": [],
   "dedupe_resolutions": [
     {
       "entry_id": "NAT-2026-11-10-006",
@@ -1811,6 +1811,30 @@
       "target_id": "NAT-2026-09-09-002",
       "decision": "same_event_update",
       "notes": "Added OLC’s withdrawal of the 1988 apportionment memorandum without treating the pending census proposal as final or implemented."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-004",
+      "target_id": "NAT-2026-12-11-004",
+      "decision": "false_positive",
+      "notes": "No current or legacy event, normalized title, stored source URL or recent maintenance pull request matched NSPM-19's governmentwide cybersecurity inventory, risk-review and remediation-plan requirements."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-005",
+      "target_id": "NAT-2026-12-11-005",
+      "decision": "false_positive",
+      "notes": "No existing record covered the conditional presidential permit for the new Douglas commercial land port. The separate project page supplies construction context but does not turn the permitted project into a completed crossing."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-006",
+      "target_id": "NAT-2026-12-11-006",
+      "decision": "false_positive",
+      "notes": "The Supreme Court's consolidated certiorari grants concern the appointment and tenure of acting U.S. attorneys. Existing prosecutor-removal and appointment records involve different offices, courts or procedural stages; the grants are not a merits ruling."
+    },
+    {
+      "entry_id": "NAT-2026-12-10-006",
+      "target_id": "NAT-2026-12-10-006",
+      "decision": "false_positive",
+      "notes": "No current or legacy event, normalized title, source URL or recent maintenance pull request matched the charging and arrest of former State Department adviser Joseph Rittenhouse over alleged consular-record removal. The allegation remains unproved."
     }
   ],
   "rejected_candidates": [
@@ -1837,15 +1861,29 @@
       ]
     },
     {
-      "title": "Christmas Eve federal closure order",
-      "reason": "The December 11 order closes most executive departments and agencies on December 24. It is a routine one-day administrative closure and did not satisfy the archive’s material national-policy threshold.",
+      "title": "H.R. 1520 aviation-safety funding",
+      "reason": "The existing stable event already records Senate passage. No official presidential signature or enactment record was located by cutoff, so pending legislation was not described as enacted.",
       "source_urls": [
-        "https://www.whitehouse.gov/presidential-actions/"
+        "https://www.congress.gov/bill/119th-congress/house-bill/1520"
+      ]
+    },
+    {
+      "title": "Planned Trump–Xi G20 dinner",
+      "reason": "Reporting described a planned dinner and said no announcements were expected. The preview did not establish an implemented action, formal proposal or other independently qualifying development.",
+      "source_urls": [
+        "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/"
+      ]
+    },
+    {
+      "title": "Immigration-judge pressure allegations",
+      "reason": "The consequential allegations were not independently confirmed by a second strong outlet by cutoff. They remain a research lead rather than a finding or canonical record.",
+      "source_urls": [
+        "https://www.washingtonpost.com/politics/2026/12/12/key-house-democrat-vows-accountability-after-judges-report-pressure-deport/"
       ]
     },
     {
       "title": "Trump TV material reviewed",
-      "reason": "Official pages and dated metadata were inspected. The stream identifier and latest Congressional Ball replay were unchanged; playback, captions and complete transcripts were unavailable, and no qualifying new item was located in the material reviewed.",
+      "reason": "Official pages and dated metadata were inspected. The stream identifier remained unchanged and no December 12 dated video appeared; playback, captions and complete transcripts were unavailable, and no qualifying new item was located in the material reviewed.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -1856,7 +1894,7 @@
     },
     {
       "title": "External archive discovery leads",
-      "reason": "All four registered project pages were checked. Trump Archive displayed a three-item downward correction to 16,465 total items and one fewer Truth Social post; unlike units remained separate, Record47’s scope inconsistency remained unresolved and zero external items entered the canonical archive.",
+      "reason": "All four registered project pages were checked. Trump Archive increased to 16,471 total items and 13,719 Truth Social posts, and Immigration Policy Tracking Project increased to 1,868 policy actions. Unlike units remained separate, Record47’s scope inconsistency remained unresolved and zero external items entered the canonical archive.",
       "source_urls": [
         "https://trump-archive.com/archive",
         "https://www.undotrump.com/",
@@ -1868,13 +1906,13 @@
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-12T05:06:45Z",
-    "checked_at_eastern": "2026-12-12 12:06 AM EST",
+    "checked_at_utc": "2026-12-12T17:07:32Z",
+    "checked_at_eastern": "2026-12-12 12:07 PM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; titles, dates, durations and embedded identifiers only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "The official stream identifier remained A4gNgHfZ-v4. The dated library still led with the 30:35 Congressional Ball replay dated December 11; no later listing appeared. Only metadata was accessible, the fallback error text was not treated as proof the stream was offline, no qualifying new item was located in the material reviewed, and no broadcast-minute coverage boundary advanced.",
+    "summary": "The official stream identifier remained A4gNgHfZ-v4. The dated library still led with the 30:35 Congressional Ball replay, labeled December 11 in the library while its detail page displayed December 10; no December 12 listing appeared. Only metadata was accessible, the fallback error text was not treated as proof the stream was offline, no qualifying new item was located in the material reviewed, and no broadcast-minute coverage boundary advanced.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -1890,7 +1928,8 @@
     "inspected_items": [
       {
         "title": "President Trump and the First Lady Host the Congressional Ball",
-        "event_date": "2026-12-11",
+        "event_date": null,
+        "date_note": "The video library labeled the item December 11, while the detail page displayed December 10; no single event date was treated as verified.",
         "format": "replay metadata",
         "duration": "30:35",
         "video_id": "ujwqpYo_hOs",
@@ -1913,8 +1952,8 @@
     "new_media_reviewed": 0,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-12T05:04:55.312648Z",
-    "checked_at_eastern": "2026-12-12 12:04:55 AM EST",
+    "checked_at_utc": "2026-12-12T17:01:24.108123Z",
+    "checked_at_eastern": "2026-12-12 12:01:24 PM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
     "counts": {},
@@ -1930,15 +1969,15 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-12 12:07 AM EST",
-    "checked_at_utc": "2026-12-12T05:07:58.794684Z",
-    "summary": "All four registered primary project pages were checked as discovery inputs. Trump Archive displayed 16,465 total items, 13,718 Truth Social posts and 2,070 speeches/transcripts, a verified downward correction of three total items and one post from the last stored observation. Immigration Policy Tracking Project remained at 1,867 policy actions and UndoTrump at 1,264 tracked actions. Record47 continued to expose lower route-specific counts and a differently scoped total, so stored measurements were retained pending scope reconciliation. Unlike units were not summed and zero external items entered the canonical archive.",
+    "checked_at": "2026-12-12 12:08 PM EST",
+    "checked_at_utc": "2026-12-12T17:08:28.482453Z",
+    "summary": "All four registered primary project pages were checked as discovery inputs. Trump Archive displayed 16,471 total items, 13,719 Truth Social posts and 2,070 speeches/transcripts, increases of six total items and one post. Immigration Policy Tracking Project displayed 1,868 policy actions, one more than the prior observation, and UndoTrump remained at 1,264 tracked actions. Record47 continued to expose lower route-specific counts and a differently scoped total, so stored measurements were retained pending scope reconciliation. Unlike units were not summed and zero external items entered the canonical archive.",
     "updated_archives": [
-      "trump_archive"
+      "trump_archive",
+      "immigration_policy_tracking_project"
     ],
     "unchanged_archives": [
-      "undotrump",
-      "immigration_policy_tracking_project"
+      "undotrump"
     ],
     "observed_changed_archives": [],
     "access_gap_archives": [],
@@ -1946,13 +1985,13 @@
       "record47"
     ]
   },
-  "editorial_notes": "Materially refreshed four stable records: Senate passage of H.R. 1520, Justice Kagan’s temporary Venezuela TPS stay, postponement of HUD’s mixed-status housing rule, and OLC’s withdrawal of its 1988 apportionment memo. H.R. 185 remains at presentment with no authoritative presidential disposition. No legacy entry was changed; the objective duplicate and source-health queues remain visible for a later evidence-complete batch.",
+  "editorial_notes": "Added four explicitly labeled late December 10–11 selected catch-up records: NSPM-19 cybersecurity planning, the conditional Douglas commercial land-port permit, the Supreme Court’s consolidated grants in the U.S.-attorney appointment disputes, and the allegation-stage Rittenhouse consular-record charge. No strictly post-boundary item met the threshold. H.R. 185 remains at presentment with no authoritative presidential disposition. No legacy entry was changed; the objective duplicate and source-health queues remain visible for a later evidence-complete batch.",
   "retained_stages": [],
   "publication_transport_attempts": [],
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-12T05:07:58.794684Z",
+    "checked_at_utc": "2026-12-12T17:08:28.482453Z",
     "result": "no_material_change",
     "summary": "The generated duplicate and source-health queues were reviewed after the prior guarded correction. No additional historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed."
   },
