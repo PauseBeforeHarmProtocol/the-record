@@ -12,13 +12,14 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-CUTOFF = "2026-12-11"
+CUTOFF = "2026-12-12"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
 ADDITIONAL_SOURCE_COMMIT = "846ef64803ce7adb60f486179cd7608b810771c9"
 DECEMBER_9_SOURCE_COMMIT = "062578cc02f995e9fcda17ae9fc65ce46fd61ce9"
 DECEMBER_10_SOURCE_COMMIT = "cb4bfd3e43ddc1493be1653ec552c6a5afc10c43"
+DECEMBER_11_SOURCE_COMMIT = "0d58799e4bc252404ca083bbff527c4699a9cdeb"
 MAX_STAGED_SOURCE_BYTES = 650_000_000
-EXPECTED_EXTERNAL_COUNT = 596
+EXPECTED_EXTERNAL_COUNT = 600
 RETAINED_LEGACY_PACKS = {
     "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
     "artifacts/THE_RECORD_NATIONAL_UPDATE_PACK_2026-07-18.zip",
@@ -70,6 +71,7 @@ def records(paths: list[Path]) -> list[dict[str, object]]:
         ADDITIONAL_SOURCE_COMMIT: source_tree(ADDITIONAL_SOURCE_COMMIT),
         DECEMBER_9_SOURCE_COMMIT: source_tree(DECEMBER_9_SOURCE_COMMIT),
         DECEMBER_10_SOURCE_COMMIT: source_tree(DECEMBER_10_SOURCE_COMMIT),
+        DECEMBER_11_SOURCE_COMMIT: source_tree(DECEMBER_11_SOURCE_COMMIT),
     }
     result = []
     for path in paths:
@@ -107,9 +109,9 @@ def manifest_bytes(items: list[dict[str, object]]) -> bytes:
     payload = {
         "schema_version": "1.0.0",
         "source_commit": SOURCE_COMMIT,
-        "source_commits": [SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT, DECEMBER_10_SOURCE_COMMIT],
+        "source_commits": [SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT, DECEMBER_10_SOURCE_COMMIT, DECEMBER_11_SOURCE_COMMIT],
         "cutoff_rule": (
-            "Root aggregate ZIP/PDF artifacts dated before 2026-12-11 are served from "
+            "Root aggregate ZIP/PDF artifacts dated before 2026-12-12 are served from "
             "exact accepted Git commits; three immutable July 18 candidate packs remain "
             "inside the Pages deployment. Canonical data and Git history remain unchanged."
         ),

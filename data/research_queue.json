@@ -17313,14 +17313,29 @@
     "first_seen_at": "2026-12-12T18:08:38Z",
     "next_check_at": "2026-12-15T17:00:00Z",
     "provenance": [
-      "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
-      "https://apnews.com/article/g20-trump-xi-erdogan-vietnam-trade-deal"
+      "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/"
     ],
-    "reason": "Reuters and AP reported a White House preview of a future signing, but no signed text, formal joint statement or completed agreement was available. The India and China discussions were also prospective.",
+    "reason": "USTR described tariff terms and a planned Monday signing, but no signed text, formal joint statement, final instrument or implemented customs change was available by cutoff.",
     "recheck_trigger": "A signed agreement, published joint text, tariff instrument or implemented customs change.",
     "status": "withheld",
     "timestamp_precision": "second",
-    "title": "Planned U.S.–Vietnam trade-agreement signing at G20"
+    "title": "Planned U.S.–Vietnam trade-agreement signing at G20",
+    "revisions": [
+      {
+        "candidate_id": "QUEUE-20261213-VIETNAM-TRADE-PREVIEW",
+        "first_seen_at": "2026-12-12T18:08:38Z",
+        "next_check_at": "2026-12-15T17:00:00Z",
+        "provenance": [
+          "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+          "https://apnews.com/article/g20-trump-xi-erdogan-vietnam-trade-deal"
+        ],
+        "reason": "Reuters and AP reported a White House preview of a future signing, but no signed text, formal joint statement or completed agreement was available. The India and China discussions were also prospective.",
+        "recheck_trigger": "A signed agreement, published joint text, tariff instrument or implemented customs change.",
+        "status": "withheld",
+        "timestamp_precision": "second",
+        "title": "Planned U.S.–Vietnam trade-agreement signing at G20"
+      }
+    ]
   },
   {
     "candidate_id": "QUEUE-20261213-TRUTH-NO-NEW",
@@ -17352,5 +17367,65 @@
     "status": "blocked",
     "timestamp_precision": "second",
     "title": "Trump TV and official White House video metadata midnight check"
+  },
+  {
+    "candidate_id": "QUEUE-20261213-EAST-POTOMAC-PI",
+    "canonical_id": "NAT-2026-10-10-001",
+    "first_seen_at": "2026-12-13T05:04:24Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.188.0.pdf",
+      "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.189.0.pdf",
+      "https://www.reuters.com/legal/litigation/judge-deals-blow-trumps-washington-golf-course-project-2026-12-13/",
+      "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d"
+    ],
+    "reason": "Published as a same-event refresh after the primary opinion and order established continuing access, maintenance and operation terms; preliminary relief is not described as a final merits judgment.",
+    "recheck_trigger": "Compliance with the January 15 deadline, appeal or stay, final merits, operator arrangement, funding or construction action.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "East Potomac preliminary injunction and operation deadline"
+  },
+  {
+    "candidate_id": "QUEUE-20261213-DOJ-ANTITRUST-IMMIGRATION-CASES",
+    "first_seen_at": "2026-12-13T17:13:08.786743Z",
+    "next_check_at": "2026-12-14T17:00:00Z",
+    "provenance": [
+      "https://www.washingtonpost.com/national-security/2026/12/13/doj-antitrust-lawyers-immigration-cases/"
+    ],
+    "reason": "The consequential staffing claim rests on an internal memo described by one outlet and unnamed current and former officials. No primary memo or second independent confirmation was located.",
+    "recheck_trigger": "The primary directive, named-source confirmation, court filings showing assignments or a second independent report.",
+    "status": "withheld",
+    "timestamp_precision": "second",
+    "title": "Reported Antitrust Division assignment to immigration habeas cases"
+  },
+  {
+    "candidate_id": "QUEUE-20261213-TRUTH-NO-NEW-NOON",
+    "first_seen_at": "2026-12-13T17:08:37.211723Z",
+    "next_check_at": "2026-12-14T05:00:00Z",
+    "provenance": [
+      "https://truthsocial.com/@realDonaldTrump/117763600257404139"
+    ],
+    "reason": "The validated fallback refreshed successfully but contained no post newer than the prior snapshot. The newest retained post remained December 10 at 2:12:15 PM EST.",
+    "recheck_trigger": "A materially newer validated fallback post or independently qualifying action.",
+    "status": "withheld",
+    "timestamp_precision": "second",
+    "title": "Truth Social fallback noon check"
+  },
+  {
+    "candidate_id": "QUEUE-20261213-TRUMP-TV-NOON",
+    "first_seen_at": "2026-12-13T17:13:08.786743Z",
+    "next_check_at": "2026-12-14T05:00:00Z",
+    "provenance": [
+      "https://www.whitehouse.gov/trumptv/",
+      "https://www.whitehouse.gov/live/",
+      "https://www.whitehouse.gov/videos/",
+      "https://www.whitehouse.gov/remarks/",
+      "https://www.whitehouse.gov/releases/"
+    ],
+    "reason": "Official Trump TV, live, dated video, remarks and releases pages were inspected. December 12 metadata remained newest; playback, captions and complete transcripts were unavailable, and no qualifying new item was located in the material reviewed.",
+    "recheck_trigger": "Accessible recording, captions or transcript, a changed stream identifier or corroborated material policy announcement.",
+    "status": "blocked",
+    "timestamp_precision": "second",
+    "title": "Trump TV and official White House video metadata noon check"
   }
 ]
