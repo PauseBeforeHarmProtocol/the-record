@@ -1,0 +1,96 @@
+{
+  "version": "10.283.0",
+  "checked_at_utc": "2026-12-14T17:05:22.015250Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-14-001",
+      "kind": "new_entry",
+      "summary": "Added the published FDIC final GENIUS Act framework with its future effective date, deposit-insurance boundary and unresolved implementation outcomes.",
+      "fields_changed": [
+        "all"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-10-09-002",
+      "kind": "material_refresh",
+      "summary": "Added the committee's no-active-criminal-investigation disclosure and the closed hearing's commencement without Cook, preserving pending findings and decision.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-10-10-001",
+      "kind": "material_refresh",
+      "summary": "Added the reported notice of appeal while preserving the injunction's operative status and the absence of a stay ruling.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "fdic_stablecoin_rule_dec10_2026",
+      "normalized_summary": "The FDIC Board approved a final GENIUS Act rule establishing an application process and prudential requirements for FDIC-supervised depository-institution subsidiaries that seek to issue payment stablecoins; the rule takes effect January 18, 2027.",
+      "sha256": "4abc7deefeb98685e19e6b2457d52bba38c04a5336888d29b71e627c66e36497"
+    },
+    {
+      "source_id": "fdic_stablecoin_fil_dec10_2026",
+      "normalized_summary": "FDIC Financial Institution Letter 26-26 summarizes final requirements for reserves, capital and liquidity, risk management, redemption, custody, disclosures and reporting, and says qualifying tokenized deposits remain deposits.",
+      "sha256": "97a44dfb18857f7631d548971ab1fdee7637f4c2069ca18f45d87142a56cd383"
+    },
+    {
+      "source_id": "govinfo_fdic_stablecoin_dec14_2026",
+      "normalized_summary": "The Federal Register published the FDIC final rule at 91 FR 82356 on December 14, 2026. The text establishes 12 CFR part 350, says payment stablecoins are not FDIC-insured, addresses reserve deposits and redemption, and sets a January 18, 2027 effective date.",
+      "sha256": "7f558d68b76908e6dd80db49a7880077e59d5112fe54f832581c35a958b3c53d"
+    },
+    {
+      "source_id": "coindesk_fdic_stablecoin_dec10_2026",
+      "normalized_summary": "CoinDesk independently reported the FDIC Board approval and industry reaction, noting that the rule completes another major regulator's framework while the Federal Reserve's part remained pending.",
+      "sha256": "16816f57935ab4af5701583aceadc24069ec1c62bd1f9adabd0f35d01f3642c8"
+    },
+    {
+      "source_id": "reuters_cook_no_active_probe_dec14_2026",
+      "normalized_summary": "Reuters reported that a White House inquiry-committee letter said the Justice Department had no active criminal investigation of Lisa Cook and that no grand-jury process had gathered evidence for the December 14 hearing; civil DOJ lawyers continued consulting with the panel.",
+      "sha256": "8e5d94321ff23edc86e50405cfed65aa21d32ea987beb8fdeaf9641f52dcc678"
+    },
+    {
+      "source_id": "ap_cook_no_active_probe_dec14_2026",
+      "normalized_summary": "Associated Press independently reported the committee letter, the absence of an active criminal investigation, Cook's nonattendance after procedural demands were rejected, and the committee's stated plan to evaluate the evidence and make a recommendation.",
+      "sha256": "89218cece6a99d82c2709a4de7d2030778a0776fa8943cfc48627905f1017e3d"
+    },
+    {
+      "source_id": "wapo_cook_no_active_probe_dec14_2026",
+      "normalized_summary": "The Washington Post independently reported the no-active-investigation disclosure, the closed hearing, Cook's absence and the dispute over committee membership and advance evidence disclosure.",
+      "sha256": "9a10e77fcf817a9e72bfb19291b688d29d84802c60ad73608393b0fd4413eab4"
+    },
+    {
+      "source_id": "wapo_east_potomac_appeal_dec14_2026",
+      "normalized_summary": "The Washington Post reported from the court docket that the administration filed a notice late December 13 appealing the December 12 East Potomac preliminary injunction. The report did not establish a stay, and the underlying order remained operative.",
+      "sha256": "6f1ce64ac313088a9cbd7e88207b75b0a83e06b323c56495eabfeb6351dae6ac"
+    }
+  ],
+  "engineering_changes": [
+    "Advanced the deterministic Pages external-artifact cutoff through December 12 after the accepted release crossed the 650 MB staging ceiling. Four immutable aggregate ZIPs remain byte-for-byte in Git and move to the existing SHA-pinned historical catalog; canonical data, entry packs and current artifacts remain directly deployed."
+  ],
+  "scope": "Exact-boundary noon review from 10.282.0 through 12:05:22 PM EST. One final regulation was added and two stable events were materially refreshed; no item was added merely to meet a target."
+}
