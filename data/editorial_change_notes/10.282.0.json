@@ -1,0 +1,86 @@
+{
+  "version": "10.282.0",
+  "checked_at_utc": "2026-12-14T05:06:34.106438Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-09-29-001",
+      "kind": "material_refresh",
+      "summary": "Refreshed the stable America.gov record with the implemented limited DS-11 passport pilot and the later White House promotional-video metadata.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    },
+    {
+      "entry_id": "NAT-2026-07-18-004",
+      "kind": "material_refresh",
+      "summary": "Refreshed the stable Iran war-powers record with Trump's conditional defense-bill veto and offensive-action threat while preserving pending legislative and operational status.",
+      "fields_changed": [
+        "checked_at",
+        "dek",
+        "display_date",
+        "evidence",
+        "facts",
+        "goalpost",
+        "maybe_therefore",
+        "significance",
+        "sources",
+        "title",
+        "version_history"
+      ]
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "wh_passport_video_dec13_2026",
+      "normalized_summary": "White House video-library metadata identified a 45-second edited clip titled The First Ever Passport Application on Your Phone, published December 13, 2026, with YouTube embed JCYAWybCOGI; only metadata and embed ID were inspected, not playback or a transcript.",
+      "sha256": "aed4d573b7993ced7af6e5f94e513800a025acd5dccb1d77d524a59cdc1a5519"
+    },
+    {
+      "source_id": "state_passport_pilot_dec11_2026",
+      "normalized_summary": "State Department announced that select adults who otherwise would apply in person can complete a DS-11 application through America.gov; more than three million may qualify initially, routine processing applies, expedite service is unavailable, a recorded oath and ordinary fees remain, and human adjudication continues.",
+      "sha256": "5c2df10f2448c53365056c20e3f4eab096f7952edd553896ed54184622a6791d"
+    },
+    {
+      "source_id": "gsa_passport_pilot_dec11_2026",
+      "normalized_summary": "GSA announced the end-to-end America.gov passport workflow with Login.gov identity verification, photo upload, video oath and payment, describing the initial phase of a broader planned rollout.",
+      "sha256": "75d690a2d01606edff60281c5c6bed67f000d2624ddb5da247b3a54ce0ee10f6"
+    },
+    {
+      "source_id": "govinfo_passport_pilot_nov16_2026",
+      "normalized_summary": "Federal Register notice established a phased DS-11 online pilot effective November 16, 2026 through November 20, 2027, limited initially to specified adult applicants; it retained the execution fee and identified time saved and costs as outcomes to be learned.",
+      "sha256": "8751ff13a2d33f5efade46f85a615870fd929e2e95ea33474f00ad28fe5e36af"
+    },
+    {
+      "source_id": "wapo_passport_pilot_dec11_2026",
+      "normalized_summary": "The Washington Post independently reported the December 11 launch, initial eligibility of more than three million people, adult eligibility limits and the administration claim that the online process takes less than 30 minutes.",
+      "sha256": "4f588f0308795b178a0802dcd7f674661195274a30ff95e003c2d17ebce2393f"
+    },
+    {
+      "source_id": "reuters_trump_iran_veto_dec14_2026",
+      "normalized_summary": "Reuters reported Trump said on December 13 he might veto a defense authorization bill if it included restrictions on funding military action in Iran and said the United States may go offensive; no veto or offensive order was reported.",
+      "sha256": "fc91c741d6e587303968618060a1265ef5b029e6ba9d84942df3925e9521c2fd"
+    },
+    {
+      "source_id": "abc_trump_iran_veto_dec13_2026",
+      "normalized_summary": "ABC News independently reported Trump’s December 13 response that he might veto the defense bill if it carried Iran restrictions and quoted his offensive-action statement; it separately described the December 10 House war-powers vote.",
+      "sha256": "a0f367fe86d248b03883c11c746d2c03dadbcd1ea55d3c59d700f727f9ac9109"
+    },
+    {
+      "source_id": "ap_ndaa_iran_dec11_2026",
+      "normalized_summary": "Associated Press reported that House and Senate negotiators had not completed one NDAA text and described both versions’ Iran-war reporting requirements and other defense provisions.",
+      "sha256": "c66f1d4cf74438cb99e68fd0283a00aa88c239317d52c5c3dff22fb1cc49b075"
+    }
+  ],
+  "engineering_changes": [],
+  "scope": "Exact-boundary midnight review from 10.281.0 through 12:06:34 AM EST. Two same-event records were materially refreshed; no item was added merely to meet a target."
+}
