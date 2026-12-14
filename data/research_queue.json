@@ -17427,5 +17427,82 @@
     "status": "blocked",
     "timestamp_precision": "second",
     "title": "Trump TV and official White House video metadata noon check"
+  },
+  {
+    "candidate_id": "QUEUE-20261214-IRAN-VETO-THREAT",
+    "canonical_id": "NAT-2026-07-18-004",
+    "first_seen_at": "2026-12-14T02:12:25Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
+      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+      "https://apnews.com/article/b49a62fa840d3f07852ac4d8a1e23993"
+    ],
+    "reason": "Published as a same-event refresh: the conditional veto and offensive-action statement materially changes risk while no veto, order or final bill is treated as completed.",
+    "recheck_trigger": "Final defense-bill text, Senate war-powers action, veto or override, enacted funding condition or implemented offensive operation.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "Trump threatens defense-bill veto over Iran restrictions"
+  },
+  {
+    "candidate_id": "QUEUE-20261214-AMERICAGOV-PASSPORT-PILOT",
+    "canonical_id": "NAT-2026-09-29-001",
+    "first_seen_at": "2026-12-14T05:03:00Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://travel.state.gov/en/newsroom/passports/2026/state-department-launches-pilot-to-expand-online-u-s--passport-a.html",
+      "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026",
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-16/html/2026-23317.htm",
+      "https://www.washingtonpost.com/politics/2026/12/11/more-first-time-us-passport-applicants-can-now-apply-online/",
+      "https://www.whitehouse.gov/videos/the-first-ever-passport-application-on-your-phone/"
+    ],
+    "reason": "Published as a same-event America.gov implementation refresh after official primary records and independent reporting established a limited end-to-end passport pilot; the later clip was treated only as promotion metadata.",
+    "recheck_trigger": "Eligibility expansion, permanent rule, verified time or completion outcomes, security/privacy findings or program termination.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "America.gov online passport-application pilot"
+  },
+  {
+    "candidate_id": "QUEUE-20261214-FARM-BILL-FIXES",
+    "first_seen_at": "2026-12-13T19:00:26Z",
+    "next_check_at": "2026-12-14T17:00:00Z",
+    "provenance": [
+      "https://www.reuters.com/world/us/us-house-plans-votes-fix-farm-bill-problems-speaker-says-2026-12-13/"
+    ],
+    "reason": "Speaker Johnson described planned House votes to fix unspecified problems, but no amendment text, bill identifier or completed vote was available by cutoff.",
+    "recheck_trigger": "Published amendment text, House or Senate vote, enrolled bill or presidential disposition.",
+    "status": "withheld",
+    "timestamp_precision": "second",
+    "title": "Planned farm-bill corrections"
+  },
+  {
+    "candidate_id": "QUEUE-20261214-TRUTH-NO-NEW-MIDNIGHT",
+    "first_seen_at": "2026-12-14T05:02:10.061003Z",
+    "next_check_at": "2026-12-14T17:00:00Z",
+    "provenance": [
+      "https://truthsocial.com/@realDonaldTrump/117763600257404139"
+    ],
+    "reason": "The validated fallback refreshed successfully but contained no post newer than the prior snapshot. The newest retained post remained December 10 at 2:12:15 PM EST.",
+    "recheck_trigger": "A materially newer validated fallback post or independently qualifying action.",
+    "status": "withheld",
+    "timestamp_precision": "second",
+    "title": "Truth Social fallback midnight check"
+  },
+  {
+    "candidate_id": "QUEUE-20261214-TRUMP-TV-MIDNIGHT",
+    "first_seen_at": "2026-12-14T05:06:34.106438Z",
+    "next_check_at": "2026-12-14T17:00:00Z",
+    "provenance": [
+      "https://www.whitehouse.gov/trumptv/",
+      "https://www.whitehouse.gov/live/",
+      "https://www.whitehouse.gov/videos/",
+      "https://www.whitehouse.gov/remarks/",
+      "https://www.whitehouse.gov/releases/"
+    ],
+    "reason": "Official live pages exposed stream A4gNgHfZ-v4 and new dated metadata. The passport clip led to a corroborated same-event implementation refresh; other reviewed metadata yielded no qualifying item. Playback and complete transcripts were not retrieved.",
+    "recheck_trigger": "Accessible recording, captions or transcript, changed stream identifier or corroborated material policy announcement.",
+    "status": "blocked",
+    "timestamp_precision": "second",
+    "title": "Trump TV and official White House video metadata midnight check"
   }
 ]
