@@ -1,0 +1,41 @@
+{
+  "version": "10.286.0",
+  "checked_at_utc": "2026-12-15T18:27:01.224095Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-11-19-001",
+      "kind": "material_refresh",
+      "summary": "Added OFAC's December 15 scam-compound enabler designations, DOJ's unsealed facilitator complaint and administration-reported cross-border infrastructure disruption."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "treasury_scam_enablers_dec15_2026",
+      "normalized_summary": "Treasury reported OFAC designation of six entities and two individuals tied to telecommunications or security services for Southeast Asian scam compounds and stated the resulting blocking consequences.",
+      "sha256": "27677f3e5be61dd0ee6cb6cd1e3e0c72c6e58074efd4fc6e8e49add7001e8488"
+    },
+    {
+      "source_id": "ofac_cyber_designations_dec15_2026",
+      "normalized_summary": "OFAC listed Phat Kimleap, Ban Sophat and six named entities as December 15 cyber-related SDN additions.",
+      "sha256": "23f380c9de93bb7cc8a19c6b407da104d7cb1a2614db8ed435783112a53c5733"
+    },
+    {
+      "source_id": "doj_scam_facilitator_dec15_2026",
+      "normalized_summary": "DOJ unsealed a complaint alleging Wu Huagang facilitated Tai Chang connectivity through Laos Mobile and reported more than 18,000 IP disruptions affecting service at more than 40 compounds during the prior month.",
+      "sha256": "4488fca389c3e3877fbc58ace094d1ba6d09f0b70df73df9a54d8289e9c55803"
+    }
+  ],
+  "engineering_changes": [
+    {
+      "summary": "Extended the existing SHA-pinned Pages artifact split through accepted release 10.285.0 so both prior aggregate ZIPs remain byte-identical in Git while the deployed source stays within its measured budget.",
+      "files": [
+        "scripts/build_pages_external_artifacts.py",
+        "data/pages_external_artifacts.json",
+        "downloads/history/index.html",
+        "_config.yml",
+        "tests/test_pages_external_artifacts.py"
+      ]
+    }
+  ],
+  "scope": "Bounded national maintenance from the exact prior accepted boundary; one same-event material refresh, no new event count and no padding."
+}
