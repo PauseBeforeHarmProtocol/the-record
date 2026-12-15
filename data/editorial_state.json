@@ -12901,9 +12901,206 @@
       "provenance_path": "data/editorial_change_notes/10.285.0.json",
       "provenance_sha256": "b8ed476a970164935963ed87bf79bc8e150f9fa11d8b56617799e173072d30f5",
       "note": "Selected catch-up is explicitly bounded where the underlying decision or filing predates the strict window; evidence status and unresolved stages remain preserved."
+    },
+    {
+      "change_id": "10.286.0:NAT-2026-11-19-001:material_refresh",
+      "entry_id": "NAT-2026-11-19-001",
+      "as_of_utc": "2026-12-15T18:27:01.224095Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.286.0",
+      "summary": "OFAC added eight scam-compound enablers, DOJ unsealed a facilitator complaint and officials reported cross-border infrastructure disruption.",
+      "provenance_path": "data/editorial_change_notes/10.286.0.json",
+      "provenance_sha256": "c6bfccb89c9d9d612eb26384b7fab6585d6f188a2a8f2f2545fcd23343649ee8",
+      "note": "The existing November 19 event was refreshed rather than duplicated. Sanctions are implemented; criminal allegations remain unadjudicated and disruption durability is not independently measured."
     }
   ],
   "reviews": [
+    {
+      "review_id": "10.286.0:NAT-2026-11-19-001:c9c26a621ab3",
+      "entry_id": "NAT-2026-11-19-001",
+      "content_sha256": "c9c26a621ab3a5773fdbd64b3a36fb5865fbacdf9d0d163a836be7d6f0decf13",
+      "reviewed_at": "2026-12-15T18:27:01.224095Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "ca7ec1144386f4a671d69405d013ffd75b92251392ddca513c48858eaf723cc3",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_cyber_scam_sanctions_nov19",
+              "locator": "Official release inspected for targets, authority, allegations and blocking consequences.",
+              "inspected_at": "2026-11-19T17:16:06.304958Z",
+              "document_sha256": "06bf0ef746bda2fee18049cf01d2996d19492948ed321ee40d9d7f761e41c12c",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "reuters_cyber_scam_sanctions_nov19",
+              "locator": "Independent report inspected for confirmation of the targets and Treasury's action.",
+              "inspected_at": "2026-11-19T17:16:06.304958Z",
+              "document_sha256": "4519ed0d0864cdbcbf6e434ed285a602f41ffdbab4961e23e32753d3be91d002",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "550c9540c756acd16db9064406d79bc1298626d72d38bd20748e60adbea22041",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_cyber_scam_sanctions_nov19",
+              "locator": "Official release inspected for targets, authority, allegations and blocking consequences.",
+              "inspected_at": "2026-11-19T17:16:06.304958Z",
+              "document_sha256": "06bf0ef746bda2fee18049cf01d2996d19492948ed321ee40d9d7f761e41c12c",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "c277d180a6bc03e8cd802d647bbfe9bba9d9867f028052a2c4f6568ad90f5cb7",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_cyber_scam_sanctions_nov19",
+              "locator": "Official release inspected for targets, authority, allegations and blocking consequences.",
+              "inspected_at": "2026-11-19T17:16:06.304958Z",
+              "document_sha256": "06bf0ef746bda2fee18049cf01d2996d19492948ed321ee40d9d7f761e41c12c",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "reuters_cyber_scam_sanctions_nov19",
+              "locator": "Independent report inspected for confirmation of the targets and Treasury's action.",
+              "inspected_at": "2026-11-19T17:16:06.304958Z",
+              "document_sha256": "4519ed0d0864cdbcbf6e434ed285a602f41ffdbab4961e23e32753d3be91d002",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "ab1034288f286b79b0f418faa23df62995e8564999136b9315f1ea1f0511dd1b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_cyber_scam_sanctions_nov19",
+              "locator": "Official release inspected for targets, authority, allegations and blocking consequences.",
+              "inspected_at": "2026-11-19T17:16:06.304958Z",
+              "document_sha256": "06bf0ef746bda2fee18049cf01d2996d19492948ed321ee40d9d7f761e41c12c",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "4026ebe878d86186d54213c9761b140ecaf895e889b2d4ca9a65b411cc6c1659",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_scam_enablers_dec15_2026",
+              "locator": "Treasury release lines 331–365, including target descriptions and sanctions implications; normalized evidence summary retained in the release change note.",
+              "inspected_at": "2026-12-15T18:27:01.224095Z",
+              "document_sha256": "27677f3e5be61dd0ee6cb6cd1e3e0c72c6e58074efd4fc6e8e49add7001e8488",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "ofac_cyber_designations_dec15_2026",
+              "locator": "OFAC SDN list update lines 19–41; normalized evidence summary retained in the release change note.",
+              "inspected_at": "2026-12-15T18:27:01.224095Z",
+              "document_sha256": "23f380c9de93bb7cc8a19c6b407da104d7cb1a2614db8ed435783112a53c5733",
+              "origin_group": "Office of Foreign Assets Control",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "e645d11b5e0dc21e2ad9d4f0e7ec174105bf41bb80e74c623e5afd49bc7bce5b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_scam_facilitator_dec15_2026",
+              "locator": "DOJ announcement lines 40–69 and 107, including complaint status and presumption of innocence; normalized evidence summary retained in the release change note.",
+              "inspected_at": "2026-12-15T18:27:01.224095Z",
+              "document_sha256": "4488fca389c3e3877fbc58ace094d1ba6d09f0b70df73df9a54d8289e9c55803",
+              "origin_group": "U.S. Department of Justice",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 6,
+          "fact_sha256": "e359527e0ba6abb5538b113b641dc3eb094045d948d3b2a957991c36b032e557",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_scam_facilitator_dec15_2026",
+              "locator": "DOJ announcement lines 85–90, including the official infrastructure-disruption metrics and continuing-operation qualification; normalized evidence summary retained in the release change note.",
+              "inspected_at": "2026-12-15T18:27:01.224095Z",
+              "document_sha256": "4488fca389c3e3877fbc58ace094d1ba6d09f0b70df73df9a54d8289e9c55803",
+              "origin_group": "U.S. Department of Justice",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 7,
+          "fact_sha256": "1c103cb9666c28d6b817f7f644ade393e0f92fd06d57908171b80cb6ffb5f9bb",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_scam_enablers_dec15_2026",
+              "locator": "Treasury release lines 331–367 for the administration rationale, legal effects and behavioral-change statement.",
+              "inspected_at": "2026-12-15T18:27:01.224095Z",
+              "document_sha256": "27677f3e5be61dd0ee6cb6cd1e3e0c72c6e58074efd4fc6e8e49add7001e8488",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "doj_scam_facilitator_dec15_2026",
+              "locator": "DOJ announcement lines 85–107 for reported disruption, continuing investigation and allegation status.",
+              "inspected_at": "2026-12-15T18:27:01.224095Z",
+              "document_sha256": "4488fca389c3e3877fbc58ace094d1ba6d09f0b70df73df9a54d8289e9c55803",
+              "origin_group": "U.S. Department of Justice",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "a8ab5562d6e7bae53059d566280dafa7004bc6198075c6910ce446ef192bebbe",
+          "review_note": "Separately reviewed to distinguish implemented financial restrictions and reported disruption from unmeasured durability, prosecution and victim recovery."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "36134286d184eddcc23c2c6eb4f841bd2e9bfd22af2e7a4660a8b132e6719a57",
+          "review_note": "Separately reviewed against Treasury and DOJ's rationale with concrete tests for enforcement, adjudication, network substitution and victim outcomes."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "0fbd23e04c585180ac0105a0dc857ebbb779407b564a2f43071b198425b6532b",
+          "review_note": "Separately reviewed to preserve plausible network adaptation and to avoid converting charges or official disruption metrics into convictions or measured success."
+        }
+      ],
+      "unresolved_questions": [
+        "Arrest, appearance, plea, trial and disposition of the complaint remain unresolved.",
+        "Asset freezes, service substitution, duration of disruption, victim recovery and independently measured loss changes remain unresolved."
+      ]
+    },
     {
       "review_id": "10.183.0:NAT-2026-09-10-008:e120e2b52f49",
       "entry_id": "NAT-2026-09-10-008",
