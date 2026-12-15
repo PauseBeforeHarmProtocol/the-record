@@ -489,6 +489,7 @@ def build_outputs() -> dict[Path, bytes]:
             "# NATIONAL update pack\n\n"
             f"Release: {VERSION} · {RELEASE_HUMAN}\nEditorial cutoff: {CHECKED_AT}\n"
             f"Contains {len(national_entries)} national records. {national_release_note}"
+            "Entry-pack digests are consolidated in entries/SHA256SUMS.txt.\n"
         ).encode(),
         NATIONAL_BRIEF_NAME: brief_bytes,
         RUN_RECEIPT_NAME: receipt_bytes,
@@ -497,12 +498,15 @@ def build_outputs() -> dict[Path, bytes]:
         "source_ledger.csv": (ROOT / "data/source_ledger.csv").read_bytes(),
         "source_ledger.json": (ROOT / "data/source_ledger.json").read_bytes(),
     }
+    national_entry_checksums = []
     for entry in national_entries:
         pack_path = ENTRY_DIR / entry["pack_filename"]
-        national_files[f'entries/{entry["pack_filename"]}'] = artifact_bytes(pack_path)
-        national_files[f'entries/{entry["pack_filename"]}.sha256'] = artifact_bytes(
-            pack_path.with_suffix(pack_path.suffix + ".sha256")
-        )
+        pack_bytes = artifact_bytes(pack_path)
+        national_files[f'entries/{entry["pack_filename"]}'] = pack_bytes
+        national_entry_checksums.append(f'{digest(pack_bytes)}  {entry["pack_filename"]}')
+    national_files["entries/SHA256SUMS.txt"] = (
+        "\n".join(national_entry_checksums) + "\n"
+    ).encode()
     # Aggregate packs already contain compressed entry ZIPs. Store their members
     # without an outer DEFLATE pass so the bytes remain identical across zlib
     # patch versions used by local builders and GitHub Actions.
@@ -520,6 +524,7 @@ def build_outputs() -> dict[Path, bytes]:
             f"Contains {len(national_entries)} national and {len(in6_entries)} IN-6 current-layer records. "
             "Each brief and entry pack preserves the individual record's evidence-check time; the release cutoff does not imply that every record was re-researched on that date. "
             "The national and IN-6 briefs at the pack root are generated from the current canonical layer. "
+            "Entry-pack digests are consolidated in entries/SHA256SUMS.txt. "
             "A separately labeled snapshots directory preserves the immutable July 18 IN-6 brief without presenting it as current. "
             f"The full searchable Trump archive renders {ARCHIVE_METRICS['totals']['full_archive_runtime_entries']:,} active canonical/bridged entries. "
             f"It retains {ARCHIVE_METRICS['totals']['superseded_legacy_tombstones']:,} duplicate tombstones outside that count. "
@@ -558,12 +563,15 @@ def build_outputs() -> dict[Path, bytes]:
             f"`../{IN6_CURRENT_BRIEF_NAME}`. The snapshot and current per-entry "
             "packs must not be treated as one contemporaneous package.\n"
         ).encode()
+    complete_entry_checksums = []
     for entry in entries:
         pack_path = ENTRY_DIR / entry["pack_filename"]
-        complete_files[f'entries/{entry["pack_filename"]}'] = artifact_bytes(pack_path)
-        complete_files[f'entries/{entry["pack_filename"]}.sha256'] = artifact_bytes(
-            pack_path.with_suffix(pack_path.suffix + ".sha256")
-        )
+        pack_bytes = artifact_bytes(pack_path)
+        complete_files[f'entries/{entry["pack_filename"]}'] = pack_bytes
+        complete_entry_checksums.append(f'{digest(pack_bytes)}  {entry["pack_filename"]}')
+    complete_files["entries/SHA256SUMS.txt"] = (
+        "\n".join(complete_entry_checksums) + "\n"
+    ).encode()
     complete_pack = stable_zip(complete_files, compress=True)
     complete_path = ARTIFACTS / COMPLETE_PACK_NAME
     outputs[complete_path] = complete_pack
