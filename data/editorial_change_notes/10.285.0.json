@@ -1,0 +1,98 @@
+{
+  "version": "10.285.0",
+  "checked_at_utc": "2026-12-15T17:09:49.712025Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-11-007",
+      "kind": "added",
+      "summary": "Published the binding refugee-removability precedent while preserving conditional scope, burden changes and unmeasured implementation."
+    },
+    {
+      "entry_id": "NAT-2026-12-14-005",
+      "kind": "added",
+      "summary": "Published the filed federal-workforce settlement while preserving the pending court-approval and implementation stages."
+    },
+    {
+      "entry_id": "NAT-2026-10-27-002",
+      "kind": "material_refresh",
+      "summary": "Added Matter of F-B-'s binding restriction on general administrative-closure and termination authority."
+    },
+    {
+      "entry_id": "NAT-2026-08-28-012",
+      "kind": "material_refresh",
+      "summary": "Added the government's emergency appellate stay request without converting the request into permission or construction."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "doj_eoir_matter_vi_dec11_2026",
+      "normalized_summary": "The Attorney General held refugee admission conditional until the section 1159 examination, applied inadmissibility rather than deportability after a failed admission, and overruled Matter of D-K- in part.",
+      "sha256": "e20486ee1b490c8cdd9d466e2112d8dcd54cbcf60d98e2854ec378452fc27412"
+    },
+    {
+      "source_id": "irap_matter_vi_dec11_2026",
+      "normalized_summary": "IRAP described the precedent as exposing refugees to broader inadmissibility grounds and a more adverse burden framework.",
+      "sha256": "ffb7f34b4e90bd62e7244ea46d031903186011a5a17ccd578a8607a732078c75"
+    },
+    {
+      "source_id": "doj_eoir_matter_fb_dec11_2026",
+      "normalized_summary": "The Attorney General held the Texas judgment rendered the 2024 rule inoperative and that general regulations do not authorize administrative closure or termination.",
+      "sha256": "dd8f4ae26292c88eff1bf1d00f0b583c63ff0b32161354d10ac2418652a83b62"
+    },
+    {
+      "source_id": "aila_matter_fb_dec11_2026",
+      "normalized_summary": "AILA argued the precedent removes immigration-judge tools used to manage cases while collateral relief is pending.",
+      "sha256": "77cb7b3b5b08f3164458bca992c02626796468d651f086f39c8131273f840755"
+    },
+    {
+      "source_id": "ndcal_afge_settlement_dec14_2026",
+      "normalized_summary": "The joint filing records rescissions, hiring preference, future RIF process, transparency, Signal instruction, FEMA terms, fees, no-admission language and a proposed enforcement order through April 2028.",
+      "sha256": "a45579631e87e0d88a1e90e001a2761cc90be6e596d41b977a39e90c3083ff06"
+    },
+    {
+      "source_id": "reuters_afge_settlement_dec14_2026",
+      "normalized_summary": "Reuters independently reported the filed settlement, hiring preference, rescission terms, future 60-day notice and unresolved approval stage.",
+      "sha256": "483ceb865dacab6a3ba1c0ad6098baa9eb07d0fb7ffdf3e78f46cbbbb3e6f84c"
+    },
+    {
+      "source_id": "democracyforward_afge_settlement_dec14_2026",
+      "normalized_summary": "Plaintiff counsel announced the settlement and described the challengers' claimed workforce and public-service stakes.",
+      "sha256": "649c5dfd67ab1518a45531b63f7db41d98df3429295e8e995c38abe6ee66eb6f"
+    },
+    {
+      "source_id": "cadc_lemmon_docket_26_5421",
+      "normalized_summary": "The appellate docket establishes No. 26-5421 and the administration's notice of appeal from the D.C. preliminary injunction.",
+      "sha256": "86651b6efa41a8575f4a6e41e01f3bf368ea90b423a2042d0d45f69fb98dcb54"
+    },
+    {
+      "source_id": "reuters_arch_stay_dec15_2026",
+      "normalized_summary": "Reuters reported and quoted the emergency stay motion, its alternative site-preparation request, security rationale and unchanged injunction posture.",
+      "sha256": "afdbef31475b15337dc35030e0015db195548ec6c5ac9cc4bf8c24e47ac6f623"
+    }
+  ],
+  "engineering_changes": [
+    {
+      "summary": "Extended the existing SHA-pinned Pages artifact split through the prior accepted release so all historical files remain in Git while the deployed source stays within its measured budget.",
+      "files": [
+        "scripts/build_pages_external_artifacts.py",
+        "data/pages_external_artifacts.json",
+        "downloads/history/index.html",
+            "_config.yml",
+            "tests/test_pages_external_artifacts.py"
+      ]
+    },
+    {
+      "summary": "Consolidated redundant per-entry checksum sidecars inside the two aggregate ZIPs into entries/SHA256SUMS.txt while preserving every entry pack, digest, standalone adjacent checksum and repository manifest.",
+      "files": [
+        "scripts/package_current_release.py"
+      ]
+    },
+    {
+      "summary": "Compacted whitespace in canonical current_entries.json without changing its parsed data, field order or lossless version-history prefixes so the exact accepted UTF-8 blob fits the authenticated GitData transport envelope.",
+      "files": [
+        "data/current_entries.json"
+      ]
+    }
+  ],
+  "scope": "Bounded national maintenance from the exact prior accepted boundary plus explicitly disclosed selected catch-up; four evidence-qualified developments, no padding and no external-archive imports."
+}

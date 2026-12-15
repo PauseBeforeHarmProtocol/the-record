@@ -1,50 +1,47 @@
 {
-  "version": "10.284.0",
+  "version": "10.285.0",
   "run_changes": {
     "added_entry_ids": [
-      "NAT-2026-12-14-002",
-      "NAT-2026-12-14-003",
-      "NAT-2026-12-14-004"
+      "NAT-2026-12-11-007",
+      "NAT-2026-12-14-005"
     ],
     "refreshed_entry_ids": [
-      "NAT-2026-09-28-005",
-      "NAT-2026-10-26-002"
+      "NAT-2026-10-27-002",
+      "NAT-2026-08-28-012"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-14T17:05:22.015250Z",
-    "through_utc": "2026-12-15T05:00:10.294792Z",
+    "from_utc": "2026-12-15T05:00:10.294792Z",
+    "through_utc": "2026-12-15T17:09:49.712025Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through the final bounded midnight source review. Three new records and two same-event records were published; no item was added merely to meet a target."
+    "note": "Exact prior accepted boundary through the final bounded noon source review, with explicitly labeled selected catch-up for three material records first located after their publication dates. Two new records and two same-event records were published; no item was added merely to meet a target."
   },
   "release_iso": "2026-12-15",
   "release_human": "December 15, 2026",
-  "checked_at": "2026-12-15 12:00 AM EST",
-  "previous_version": "10.283.0",
-  "previous_checked_at": "2026-12-14 12:05 PM EST",
-  "window_started_at": "2026-12-14T17:05:22.015250Z",
-  "window_ended_at": "2026-12-15T05:00:10.294792Z",
+  "checked_at": "2026-12-15 12:09 PM EST",
+  "previous_version": "10.284.0",
+  "previous_checked_at": "2026-12-15 12:00 AM EST",
+  "window_started_at": "2026-12-15T05:00:10.294792Z",
+  "window_ended_at": "2026-12-15T17:09:49.712025Z",
   "week_start": "2026-12-09",
   "week_end": "2026-12-15",
   "week_label": "December 9–15, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-12-14-002",
-    "NAT-2026-12-14-003",
-    "NAT-2026-12-14-004",
-    "NAT-2026-09-28-005",
-    "NAT-2026-10-26-002"
+    "NAT-2026-12-11-007",
+    "NAT-2026-12-14-005",
+    "NAT-2026-10-27-002",
+    "NAT-2026-08-28-012"
   ],
   "added_entry_ids": [
-    "NAT-2026-12-14-002",
-    "NAT-2026-12-14-003",
-    "NAT-2026-12-14-004"
+    "NAT-2026-12-11-007",
+    "NAT-2026-12-14-005"
   ],
   "refreshed_entry_ids": [
-    "NAT-2026-09-28-005",
-    "NAT-2026-10-26-002"
+    "NAT-2026-10-27-002",
+    "NAT-2026-08-28-012"
   ],
   "dedupe_resolutions": [
     {
@@ -789,7 +786,7 @@
       "entry_id": "NAT-2026-08-28-012",
       "target_id": "NAT-2026-08-28-012",
       "decision": "same_event_update",
-      "notes": "Arlington County's lawsuit, the October 31 D.C.–Virginia filing, the October 21 conditional timetable, the November 2 rapid-notice order and the December 11 appropriations inquiry all concern the same proposed Memorial Circle arch, settlement-transfer and approval lifecycle. Current and active legacy headings, dates, facts, source URLs, queue and recent maintenance PRs were checked; the stable canonical ID was materially refreshed with no parallel count, and the oversight allegations remain distinct from findings or expenditures."
+      "notes": "Arlington County's lawsuit, the October 31 D.C.–Virginia filing, the October 21 conditional timetable, the November 2 rapid-notice order, the December 11 appropriations inquiry and the December 15 emergency appellate stay request all concern the same proposed Memorial Circle arch, settlement-transfer and approval lifecycle. Current and active legacy headings, dates, facts, source URLs, queue and recent maintenance PRs were checked; the stable canonical ID was materially refreshed with no parallel count, and neither the oversight allegations nor the stay request were treated as findings, expenditures or an appellate order."
     },
     {
       "entry_id": "NAT-2026-10-08-007",
@@ -1852,6 +1849,24 @@
       "target_id": "NAT-2026-12-10-004",
       "decision": "same_event_update",
       "notes": "The White House clip metadata promotes an already canonical National Compact action and is not a separate event or independent verification."
+    },
+    {
+      "entry_id": "NAT-2026-10-27-002",
+      "target_id": "NAT-2026-10-27-002",
+      "decision": "same_event_update",
+      "notes": "Matter of F-B- changes the same administrative-closure and termination event family already tracked with the Texas judgment and Supreme Court stay denial; the stable ID was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-007",
+      "target_id": "NAT-2026-12-11-007",
+      "decision": "false_positive",
+      "notes": "Date, formal precedent number, affected refugee statutory framework and source URLs did not match an existing canonical event."
+    },
+    {
+      "entry_id": "NAT-2026-12-14-005",
+      "target_id": "NAT-2026-12-14-005",
+      "decision": "false_positive",
+      "notes": "The global settlement resolves the governmentwide workforce litigation and is not a duplicate of agency-specific workforce rulings or prior reduction announcements."
     }
   ],
   "rejected_candidates": [
@@ -1866,7 +1881,6 @@
       "title": "H.R. 185 / Epstein Files Transparency Act II",
       "reason": "Official sources still showed no presidential signature, veto, slip law or authoritative final disposition beyond December 4 presentment.",
       "source_urls": [
-        "https://www.congress.gov/bill/119th-congress/house-bill/185",
         "https://www.govinfo.gov/app/details/BILLS-119hr185enr",
         "https://www.whitehouse.gov/briefings-statements/"
       ]
@@ -1879,29 +1893,37 @@
       ]
     },
     {
-      "title": "U.S.-Argentina Technology Prosperity Deal memorandum",
-      "reason": "The MOU is nonbinding, commits no funds and supplies no implementing contract, rule or measured consequence.",
+      "title": "Senate staff allegations about immigration-court pressure",
+      "reason": "The official report and primary packet were not public by cutoff; independent reporting described a forthcoming partisan staff report and EOIR denial.",
       "source_urls": [
-        "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/"
+        "https://www.washingtonpost.com/nation/2026/12/15/democratic-senate-report-alleges-improper-meddling-by-doj-immigration-courts/",
+        "https://www.judiciary.senate.gov/"
+      ]
+    },
+    {
+      "title": "Trump Route declaration",
+      "reason": "Best-efforts diplomatic language supplied no binding implementation, appropriation, contract or measured operational change.",
+      "source_urls": [
+        "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+      ]
+    },
+    {
+      "title": "FERC smart-grid guidance sunset",
+      "reason": "The narrow sunset of nonmandatory guidance did not meet the archive's national-materiality threshold.",
+      "source_urls": [
+        "https://www.federalregister.gov/d/2026-25535"
       ]
     },
     {
       "title": "Second Alien Terrorist Removal Court application",
-      "reason": "The application predates the window, remains pending and rests on unadjudicated allegations; no ruling or implemented removal was located.",
+      "reason": "The application remains pending on unadjudicated allegations; no ruling or implemented removal was located.",
       "source_urls": [
         "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led"
       ]
     },
     {
-      "title": "White House oversight-delay planning",
-      "reason": "The consequential claim still rests mainly on unnamed sources, without a primary plan or second independent confirmation.",
-      "source_urls": [
-        "https://www.reuters.com/world/us/white-house-plots-run-out-clock-democratic-investigations-sources-say-2026-12-14/"
-      ]
-    },
-    {
       "title": "Trump TV material reviewed",
-      "reason": "New G20, India and Vietnam recording metadata illustrated or repeated separately sourced developments; playback, captions and complete transcripts were unavailable, and no additional qualifying item was located in the material reviewed.",
+      "reason": "December 15 stream and library metadata were ceremonial or metadata-only; playback, captions and complete transcripts were unavailable, and no qualifying new item was located in the material reviewed.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -1912,7 +1934,7 @@
     },
     {
       "title": "External archive discovery leads",
-      "reason": "All four registered project pages were checked. Measurements were updated or retained by exact scope and access state; unlike units were not summed and zero external items entered the canonical archive.",
+      "reason": "All four registered project pages were checked. Measurements were updated or retained by exact scope; unlike units were not summed and zero external items entered the canonical archive.",
       "source_urls": [
         "https://trump-archive.com/archive",
         "https://www.undotrump.com/",
@@ -1924,13 +1946,13 @@
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-15T05:00:10.294792Z",
-    "checked_at_eastern": "2026-12-15 12:00 AM EST",
+    "checked_at_utc": "2026-12-15T17:09:49.712025Z",
+    "checked_at_eastern": "2026-12-15 12:09 PM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected live; titles, dates, durations and embed identifiers only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "The official Trump TV page retained stream A4gNgHfZ-v4. The dated library added G20 plenary, India bilateral and Vietnam signing-ceremony metadata; those recordings illustrated separately sourced developments and did not establish an additional government action. Playback, audio, captions and complete transcripts were not retrieved, and no broadcast-minute boundary advanced. No qualifying new item was located in the material reviewed beyond the independently sourced records published in this release.",
+    "summary": "Trump TV retained stream A4gNgHfZ-v4. The live page identified a December 15 G20 plenary stream, and the dated library added four G20 ceremonial clips. Playback, audio, captions and complete transcripts were not retrieved; no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -1944,72 +1966,116 @@
     ],
     "items": [
       {
-        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-bilateral-meeting-with-the-prime-minister-of-india/",
+        "url": "https://www.whitehouse.gov/live/",
         "video_ids": [
-          "UAbI2t_1Rgk"
+          "RlL2907AGDU"
         ],
-        "posted_date": "2026-12-14",
-        "original_event_date": "2026-12-14",
+        "posted_date": "2026-12-15",
+        "original_event_date": "2026-12-15",
         "broadcast_time": null,
-        "observed_at": "2026-12-15T05:00:10.294792Z",
-        "observed_at_eastern": "2026-12-15 12:00 AM EST",
-        "format": "event recording metadata; audiovisual content unreviewed",
-        "inspection": "The 16:51 page metadata and embed were inspected. The underlying trade announcement was independently sourced in NAT-2026-12-14-002; no playback or complete transcript was retrieved."
+        "observed_at": "2026-12-15T17:09:49.712025Z",
+        "observed_at_eastern": "2026-12-15 12:09 PM EST",
+        "format": "live-page metadata",
+        "inspection": "Metadata only; no distinct qualifying action established."
       },
       {
-        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-bilateral-signing-ceremony-with-the-general-secretary-of-vietnam/",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-a-g20-leaders-and-spouses-family-photo/",
         "video_ids": [
-          "pLyUmtXYYYs"
+          "Bx9iNKSgokk"
         ],
-        "posted_date": "2026-12-14",
-        "original_event_date": "2026-12-14",
+        "posted_date": "2026-12-15",
+        "original_event_date": "2026-12-15",
         "broadcast_time": null,
-        "observed_at": "2026-12-15T05:00:10.294792Z",
-        "observed_at_eastern": "2026-12-15 12:00 AM EST",
-        "format": "event recording metadata; audiovisual content unreviewed",
-        "inspection": "The 26:10 page metadata and embed were inspected. The underlying trade announcement was independently sourced in NAT-2026-12-14-003; no playback or complete transcript was retrieved."
+        "observed_at": "2026-12-15T17:09:49.712025Z",
+        "observed_at_eastern": "2026-12-15 12:09 PM EST",
+        "format": "edited event clip metadata",
+        "inspection": "Ceremonial metadata only; no distinct qualifying action established."
       },
       {
-        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-g20-plenary-session/",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-greet-the-president-of-the-peoples-republic-of-china/",
         "video_ids": [
-          "BBqtdu4nmqI"
+          "K5iR9may1As"
         ],
-        "posted_date": "2026-12-14",
-        "original_event_date": "2026-12-14",
+        "posted_date": "2026-12-15",
+        "original_event_date": "2026-12-15",
         "broadcast_time": null,
-        "observed_at": "2026-12-15T05:00:10.294792Z",
-        "observed_at_eastern": "2026-12-15 12:00 AM EST",
-        "format": "event recording metadata; audiovisual content unreviewed",
-        "inspection": "The 3:22:20 page metadata and embed were inspected. No distinct qualifying action was established from metadata alone."
+        "observed_at": "2026-12-15T17:09:49.712025Z",
+        "observed_at_eastern": "2026-12-15 12:09 PM EST",
+        "format": "edited event clip metadata",
+        "inspection": "Ceremonial metadata only; no distinct qualifying action established."
+      },
+      {
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-a-g20-banquet-dinner/",
+        "video_ids": [
+          "Uehem6DhXds"
+        ],
+        "posted_date": "2026-12-15",
+        "original_event_date": "2026-12-15",
+        "broadcast_time": null,
+        "observed_at": "2026-12-15T17:09:49.712025Z",
+        "observed_at_eastern": "2026-12-15 12:09 PM EST",
+        "format": "event recording metadata",
+        "inspection": "Ceremonial metadata only; no distinct qualifying action established."
+      },
+      {
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-greet-g20-leaders-and-spouses/",
+        "video_ids": [
+          "ffiXKXGZ57Q"
+        ],
+        "posted_date": "2026-12-15",
+        "original_event_date": "2026-12-15",
+        "broadcast_time": null,
+        "observed_at": "2026-12-15T17:09:49.712025Z",
+        "observed_at_eastern": "2026-12-15 12:09 PM EST",
+        "format": "edited event clip metadata",
+        "inspection": "Ceremonial metadata only; no distinct qualifying action established."
       }
     ],
     "inspected_items": [
       {
-        "duration": "16:51",
-        "event_date": "2026-12-14",
-        "format": "event recording metadata",
-        "review_result": "Metadata only; underlying trade announcement covered by NAT-2026-12-14-002.",
-        "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of India",
-        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-bilateral-meeting-with-the-prime-minister-of-india/",
-        "video_id": "UAbI2t_1Rgk"
-      },
-      {
-        "duration": "26:10",
-        "event_date": "2026-12-14",
-        "format": "event recording metadata",
-        "review_result": "Metadata only; underlying trade announcement covered by NAT-2026-12-14-003.",
-        "title": "President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam",
-        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-bilateral-signing-ceremony-with-the-general-secretary-of-vietnam/",
-        "video_id": "pLyUmtXYYYs"
-      },
-      {
-        "duration": "3:22:20",
-        "event_date": "2026-12-14",
-        "format": "event recording metadata",
+        "duration": null,
+        "event_date": "2026-12-15",
+        "format": "live-page metadata",
         "review_result": "Metadata only; no distinct qualifying action established.",
-        "title": "President Trump Participates in a G20 Plenary Session",
-        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-g20-plenary-session/",
-        "video_id": "BBqtdu4nmqI"
+        "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
+        "url": "https://www.whitehouse.gov/live/",
+        "video_id": "RlL2907AGDU"
+      },
+      {
+        "duration": "01:19",
+        "event_date": "2026-12-15",
+        "format": "edited event clip metadata",
+        "review_result": "Ceremonial metadata only; no distinct qualifying action established.",
+        "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-a-g20-leaders-and-spouses-family-photo/",
+        "video_id": "Bx9iNKSgokk"
+      },
+      {
+        "duration": "01:41",
+        "event_date": "2026-12-15",
+        "format": "edited event clip metadata",
+        "review_result": "Ceremonial metadata only; no distinct qualifying action established.",
+        "title": "President Trump and the First Lady Greet the President of the People's Republic of China",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-greet-the-president-of-the-peoples-republic-of-china/",
+        "video_id": "K5iR9may1As"
+      },
+      {
+        "duration": "16:36",
+        "event_date": "2026-12-15",
+        "format": "event recording metadata",
+        "review_result": "Ceremonial metadata only; no distinct qualifying action established.",
+        "title": "President Trump and the First Lady Participate in a G20 Banquet Dinner",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-a-g20-banquet-dinner/",
+        "video_id": "Uehem6DhXds"
+      },
+      {
+        "duration": "06:30",
+        "event_date": "2026-12-15",
+        "format": "edited event clip metadata",
+        "review_result": "Ceremonial metadata only; no distinct qualifying action established.",
+        "title": "President Trump and the First Lady Greet G20 Leaders and Spouses",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-greet-g20-leaders-and-spouses/",
+        "video_id": "ffiXKXGZ57Q"
       }
     ]
   },
@@ -2019,12 +2085,12 @@
     "new_media_reviewed": 0,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-15T05:03:48.841955Z",
-    "checked_at_eastern": "2026-12-15 12:03:48 AM EST",
+    "checked_at_utc": "2026-12-15T17:05:48.134026Z",
+    "checked_at_eastern": "2026-12-15 12:05:48 PM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
     "counts": {},
-    "note": "The validated fallback refreshed at the start of the run and was revalidated after cutoff. No post was newer than the prior accepted snapshot; the newest remained the December 10 post at 2:12:15 PM EST. Posts were treated only as publication evidence and research leads."
+    "note": "The validated fallback refreshed at the start of the run and contained no post newer than the prior accepted snapshot. The newest remained the December 10 post at 2:12:15 PM EST. Posts were treated only as publication evidence and research leads."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -2036,37 +2102,36 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-15 12:00 AM EST",
-    "checked_at_utc": "2026-12-15T05:00:10.294792Z",
-    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive advanced to 16,531 total items and 2,110 speeches/transcripts while retaining 13,739 Truth Social posts; the Immigration Policy Tracking Project remained at 1,868 actions. UndoTrump lacked a durable current total in the inspected material and Record47 did not expose one complete scope-consistent replacement set. Unlike units were not summed and zero external items entered the canonical archive.",
+    "checked_at": "2026-12-15 12:09 PM EST",
+    "checked_at_utc": "2026-12-15T17:09:49.712025Z",
+    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive advanced to 16,565 total items and 2,144 speeches/transcripts while retaining 13,739 Truth Social posts; UndoTrump displayed an unchanged 1,264 actions and the Immigration Policy Tracking Project remained at 1,868 actions. Record47 did not expose one complete scope-consistent replacement set. Unlike units were not summed and zero external items entered the canonical archive.",
     "updated_archives": [
       "trump_archive"
     ],
     "unchanged_archives": [
+      "undotrump",
       "immigration_policy_tracking_project"
     ],
     "observed_changed_archives": [
       "trump_archive"
     ],
-    "access_gap_archives": [
-      "undotrump"
-    ],
+    "access_gap_archives": [],
     "scope_reconciliation_archives": [
       "record47"
     ]
   },
-  "editorial_notes": "Published three new records for the substantially concluded but unsigned India and Vietnam trade agreements and the implemented Akira ransomware disruption, and materially refreshed the existing FEMA grant-condition and Comey prosecution records. The trade announcements are not presented as effective agreements, the disruption is not presented as elimination of the network, and the two court rulings retain their appellate and procedural limits. H.R. 185 and First Circuit 26-2210 remain unchanged. No legacy or federated record was changed.",
-  "retained_stages": [],
-  "publication_transport_attempts": [],
+  "editorial_notes": "Published Matter of V-I- and the filed AFGE workforce settlement, and materially refreshed Matter of F-B- and the arch litigation. Three records are explicitly selected catch-up; the strict window produced the arch appellate filing. Evidence states remain binding precedent, filed settlement awaiting approval, and requested appellate relief—not measured outcomes, approved judgment or granted stay.",
+  "retained_stages": 0,
+  "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-15T05:00:10.294792Z",
+    "checked_at_utc": "2026-12-15T17:09:49.712025Z",
     "result": "no_material_change",
     "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed."
   },
   "artifact_mode": "full",
-  "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3 and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",
+  "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3 and does not claim exhaustive coverage of the earlier gap or every broadcast minute. This run also includes an explicitly bounded December 11–14 selected catch-up for three primary records first located after their publication dates.",
   "entry_pack_timestamp_baseline": "2026-11-20",
   "editorial_snapshot": null
 }
