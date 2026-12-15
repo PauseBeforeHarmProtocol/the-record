@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "active_registry",
-  "checked_at": "2026-12-14T17:05:22.015250Z",
+  "checked_at": "2026-12-15T05:00:10.294792Z",
   "registry_purpose": "Describe independent Trump-related archives as a federated research network without pretending that unlike record units are interchangeable or additive.",
   "invariants": [
     "An upstream archive is a discovery and corroboration source, not an automatic authority for The Record.",
@@ -115,14 +115,14 @@
         {
           "metric_id": "trump_archive.total_items",
           "as_reported_label": "total items",
-          "value": 16491,
+          "value": 16531,
           "unit": "public_statement_or_document_item",
           "scope": "all items displayed in the archive monthly index",
           "comparability_group": "raw_public_expression",
-          "observed_at": "2026-12-14T17:05:22.015250Z",
+          "observed_at": "2026-12-15T05:00:10.294792Z",
           "source_url": "https://trump-archive.com/archive",
           "upstream_display_date": null,
-          "note": "Primary /archive index directly displayed 16,491 total items. No canonical import or sum with The Record events."
+          "note": "Primary /archive index directly displayed 16,531 total items. No canonical import or sum with The Record events."
         },
         {
           "metric_id": "trump_archive.truth_social_posts",
@@ -139,14 +139,14 @@
         {
           "metric_id": "trump_archive.speeches_transcripts",
           "as_reported_label": "speeches & transcripts",
-          "value": 2070,
+          "value": 2110,
           "unit": "speech_or_transcript",
           "scope": "speeches and transcripts within the archive index",
           "comparability_group": "raw_public_expression",
-          "observed_at": "2026-11-18T23:08:43.925219Z",
+          "observed_at": "2026-12-15T05:00:10.294792Z",
           "source_url": "https://trump-archive.com/archive",
           "upstream_display_date": null,
-          "note": "Primary /archive index directly displayed this distinct unit and scope. No canonical import or sum with The Record events."
+          "note": "Primary /archive index directly displayed 2,110 speeches & transcripts. No canonical import or sum with The Record events."
         }
       ],
       "provenance": {
@@ -192,14 +192,22 @@
         "content_import_permission_state": "license_review_required"
       },
       "last_check": {
-        "checked_at": "2026-12-14T17:05:22.015250Z",
+        "checked_at": "2026-12-15T05:00:10.294792Z",
         "state": "verified_changed",
         "verification_pages": [
           "https://trump-archive.com/archive"
         ],
-        "note": "Primary archive index displayed 16,491 total items, 13,739 Truth Social posts and 2,070 speeches/transcripts. Changed units were updated separately; the unchanged speech measurement retained its observation time and zero canonical items were imported."
+        "note": "Primary archive index displayed 16,531 total items, 13,739 Truth Social posts and 2,110 speeches/transcripts. Changed units were updated separately; the unchanged Truth Social measurement retained its prior observation time and zero canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-15T05:00:10.294792Z",
+          "state": "verified_changed",
+          "verification_pages": [
+            "https://trump-archive.com/archive"
+          ],
+          "note": "Primary archive index displayed 16,531 total items, 13,739 Truth Social posts and 2,110 speeches/transcripts. Changed units were updated separately; the unchanged Truth Social measurement retained its prior observation time and zero canonical items were imported."
+        },
         {
           "checked_at": "2026-12-14T17:05:22.015250Z",
           "state": "verified_changed",
@@ -3235,6 +3243,47 @@
               "note": "Primary /archive index directly displayed this distinct unit and scope. No canonical import or sum with The Record events."
             }
           ]
+        },
+        {
+          "observed_at": "2026-12-15T05:00:10.294792Z",
+          "prior_measurements": [
+            {
+              "metric_id": "trump_archive.total_items",
+              "as_reported_label": "total items",
+              "value": 16491,
+              "unit": "public_statement_or_document_item",
+              "scope": "all items displayed in the archive monthly index",
+              "comparability_group": "raw_public_expression",
+              "observed_at": "2026-12-14T17:05:22.015250Z",
+              "source_url": "https://trump-archive.com/archive",
+              "upstream_display_date": null,
+              "note": "Primary /archive index directly displayed 16,491 total items. No canonical import or sum with The Record events."
+            },
+            {
+              "metric_id": "trump_archive.truth_social_posts",
+              "as_reported_label": "Truth Social posts",
+              "value": 13739,
+              "unit": "truth_social_post",
+              "scope": "Truth Social posts within the archive index",
+              "comparability_group": "raw_public_expression",
+              "observed_at": "2026-12-14T17:05:22.015250Z",
+              "source_url": "https://trump-archive.com/archive",
+              "upstream_display_date": null,
+              "note": "Primary /archive index directly displayed 13,739 Truth Social posts. No canonical import or sum with The Record events."
+            },
+            {
+              "metric_id": "trump_archive.speeches_transcripts",
+              "as_reported_label": "speeches & transcripts",
+              "value": 2070,
+              "unit": "speech_or_transcript",
+              "scope": "speeches and transcripts within the archive index",
+              "comparability_group": "raw_public_expression",
+              "observed_at": "2026-11-18T23:08:43.925219Z",
+              "source_url": "https://trump-archive.com/archive",
+              "upstream_display_date": null,
+              "note": "Primary /archive index directly displayed this distinct unit and scope. No canonical import or sum with The Record events."
+            }
+          ]
         }
       ]
     },
@@ -3424,14 +3473,22 @@
         "content_import_permission_state": "bulk_permission_or_feed_required"
       },
       "last_check": {
-        "checked_at": "2026-12-14T17:05:22.015250Z",
+        "checked_at": "2026-12-15T05:00:10.294792Z",
         "state": "access_gap_retained",
         "verification_pages": [
           "https://www.undotrump.com/"
         ],
-        "note": "The primary page remained behind a verification interstitial, so the last durable 1,264-action measurement was retained and no canonical items were imported."
+        "note": "The primary page did not expose a durable current total in the inspected material, so the last verified 1,264-action measurement was retained and no canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-15T05:00:10.294792Z",
+          "state": "access_gap_retained",
+          "verification_pages": [
+            "https://www.undotrump.com/"
+          ],
+          "note": "The primary page did not expose a durable current total in the inspected material, so the last verified 1,264-action measurement was retained and no canonical items were imported."
+        },
         {
           "checked_at": "2026-12-14T17:05:22.015250Z",
           "state": "access_gap_retained",
@@ -4727,7 +4784,7 @@
         "content_import_permission_state": "permission_or_documented_feed_required"
       },
       "last_check": {
-        "checked_at": "2026-12-14T17:05:22.015250Z",
+        "checked_at": "2026-12-15T05:00:10.294792Z",
         "state": "verified_unchanged",
         "verification_pages": [
           "https://immpolicytracking.org/policies/"
@@ -4735,6 +4792,14 @@
         "note": "The primary policy index displayed 1,868 policy actions, unchanged from the latest durable measurement; its unit was preserved and zero canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-15T05:00:10.294792Z",
+          "state": "verified_unchanged",
+          "verification_pages": [
+            "https://immpolicytracking.org/policies/"
+          ],
+          "note": "The primary policy index displayed 1,868 policy actions, unchanged from the latest durable measurement; its unit was preserved and zero canonical items were imported."
+        },
         {
           "checked_at": "2026-12-14T17:05:22.015250Z",
           "state": "verified_unchanged",
@@ -6508,14 +6573,22 @@
         "content_import_permission_state": "metadata_and_citation_allowed_full_content_license_review_required"
       },
       "last_check": {
-        "checked_at": "2026-12-14T17:05:22.015250Z",
+        "checked_at": "2026-12-15T05:00:10.294792Z",
         "state": "verified_scope_mismatch_retained",
         "verification_pages": [
           "https://record47.org/"
         ],
-        "note": "The loaded primary page exposed lower edge values—332 contradictions, 3,539 primary sources, 38 sequences and 6,348 social posts—than the last durable measurement. Scope-inconsistent values were not substituted or summed and zero canonical items were imported."
+        "note": "The primary project page did not expose one complete, scope-consistent replacement measurement set in the inspected material. Last durable values were retained, unlike units were not summed and zero canonical items were imported."
       },
       "check_history": [
+        {
+          "checked_at": "2026-12-15T05:00:10.294792Z",
+          "state": "verified_scope_mismatch_retained",
+          "verification_pages": [
+            "https://record47.org/"
+          ],
+          "note": "The primary project page did not expose one complete, scope-consistent replacement measurement set in the inspected material. Last durable values were retained, unlike units were not summed and zero canonical items were imported."
+        },
         {
           "checked_at": "2026-12-14T17:05:22.015250Z",
           "state": "verified_scope_mismatch_retained",
