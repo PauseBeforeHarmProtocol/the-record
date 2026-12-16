@@ -12961,6 +12961,54 @@
       "provenance_path": "data/editorial_change_notes/10.287.0.json",
       "provenance_sha256": "84c647338ae45856b87a0a4c3c35cca573faaf321afe581ea68b706439596646",
       "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.288.0:NAT-2026-12-16-001:added",
+      "entry_id": "NAT-2026-12-16-001",
+      "as_of_utc": "2026-12-16T17:00:28.387423Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.288.0",
+      "summary": "OFAC added 17 people, six entities and a Cessna aircraft tied to a Bahamas-based network to sanctions lists under Executive Order 14059; Treasury's trafficking and corruption descriptions remain agency allegations.",
+      "provenance_path": "data/editorial_change_notes/10.288.0.json",
+      "provenance_sha256": "b11137b425237afeb3dcdb90ead21705c3000feaf74c20336c4b0a35b3cd3cea",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.288.0:NAT-2026-12-16-002:added",
+      "entry_id": "NAT-2026-12-16-002",
+      "as_of_utc": "2026-12-16T17:00:28.387423Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.288.0",
+      "summary": "Treasury published draft eligibility, cost, disclosure and reporting criteria for institutions seeking placement on TrumpIRA.gov and opened feedback through February 16, 2027; no provider has been approved under final criteria.",
+      "provenance_path": "data/editorial_change_notes/10.288.0.json",
+      "provenance_sha256": "b11137b425237afeb3dcdb90ead21705c3000feaf74c20336c4b0a35b3cd3cea",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.288.0:NAT-2026-12-16-003:added",
+      "entry_id": "NAT-2026-12-16-003",
+      "as_of_utc": "2026-12-16T17:00:28.387423Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.288.0",
+      "summary": "The Supreme Court granted the United States' petition asking whether the government may replace Trump as defendant under the Westfall Act in E. Jean Carroll's $83.3 million defamation case; the Court did not decide the merits or take Trump's separate immunity appeal.",
+      "provenance_path": "data/editorial_change_notes/10.288.0.json",
+      "provenance_sha256": "b11137b425237afeb3dcdb90ead21705c3000feaf74c20336c4b0a35b3cd3cea",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.288.0:NAT-2026-12-16-004:added",
+      "entry_id": "NAT-2026-12-16-004",
+      "as_of_utc": "2026-12-16T17:00:28.387423Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.288.0",
+      "summary": "The Defense Department removed Novogene from its Section 1260H Chinese military companies list, without prejudice to relisting on other grounds, citing compliance with the D.C. Circuit's August Hesai decision.",
+      "provenance_path": "data/editorial_change_notes/10.288.0.json",
+      "provenance_sha256": "b11137b425237afeb3dcdb90ead21705c3000feaf74c20336c4b0a35b3cd3cea",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
     }
   ],
   "reviews": [
@@ -196941,6 +196989,438 @@
       ],
       "unresolved_questions": [
         "publication of the motion and Dec. 31 agenda, the final public vote, legal challenges, funding and contracting records, environmental and historic review, and any construction authorization."
+      ]
+    },
+    {
+      "review_id": "10.288.0:NAT-2026-12-16-001:8ab1b3f75965",
+      "entry_id": "NAT-2026-12-16-001",
+      "content_sha256": "8ab1b3f759653eaf616f9264d1f5d97da3d8c24789e11251dfb56f29b59777ec",
+      "reviewed_at": "2026-12-16T17:00:28.387423Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "14de9cd2bd1925d41af0618cf874eed1c2e43d4bf34791fe0ed38ba86638ea24",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ofac_bahamas_designations_dec16",
+              "locator": "OFAC's official recent-action page lists the 17 people, six entities and C6-JET addition under the illicit-drugs program.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "7e0334692d74610d0f767babb657af8fb4e667e8fb2170016244b6874b3ede7f",
+              "origin_group": "Office of Foreign Assets Control",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "treasury_bahamas_sanctions_dec16",
+              "locator": "Treasury announced 17 people, six entities and one aircraft in a Bahamas-based network and stated the legal consequences and alleged trafficking and corruption conduct.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "5bca79bfdd534b2aaea88b944ad420045ae9fd044fb40557ff765db949febf10",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "c86466eb32ae170e293090cfc5e3bb2051e1fe8242efc248e5d83c9c0ea15b2a",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_bahamas_sanctions_dec16",
+              "locator": "Treasury announced 17 people, six entities and one aircraft in a Bahamas-based network and stated the legal consequences and alleged trafficking and corruption conduct.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "5bca79bfdd534b2aaea88b944ad420045ae9fd044fb40557ff765db949febf10",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "5731b9b53f590c59eb2d94a7883a7cd5a850448d0ed4d67ab334b530908ba237",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_bahamas_sanctions_dec16",
+              "locator": "Treasury announced 17 people, six entities and one aircraft in a Bahamas-based network and stated the legal consequences and alleged trafficking and corruption conduct.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "5bca79bfdd534b2aaea88b944ad420045ae9fd044fb40557ff765db949febf10",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "a01f8b962bfa00ebcb56d28ea297d2b2af1603b1130859888c99fb0d5b27769f",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_bahamas_sanctions_dec16",
+              "locator": "Treasury announced 17 people, six entities and one aircraft in a Bahamas-based network and stated the legal consequences and alleged trafficking and corruption conduct.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "5bca79bfdd534b2aaea88b944ad420045ae9fd044fb40557ff765db949febf10",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "cf295e395a0d03b073023149a52945671893f741d70dca1147d5d7bec0ab3bb6",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "4853d1e11b9e6615cf3300b4345bd25bd021ab031d1da5a19ea59d9a5d95c21b",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "194c6ad35c0fb28c91ec95741119bb0c1ba40da43a74661dfc0b38a70d856137",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.288.0:NAT-2026-12-16-002:e8cd8b662804",
+      "entry_id": "NAT-2026-12-16-002",
+      "content_sha256": "e8cd8b662804cadf7feccaeeff3d937ad7266315b913d31c2a8433f55fcfdc61",
+      "reviewed_at": "2026-12-16T17:00:28.387423Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "2b5142256f97957981d79d2301d34ff88e5e3bcf75bdce46f259efbc11d9d07c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_trumpira_criteria_dec16",
+              "locator": "Treasury announced four draft provider and data documents, feedback through February 16, 2027 and submissions only after finalization.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "b69857d2924632a5982f211a7d5b1538c341bf8a2fffd7ceee32500df16da0d3",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "proposed"
+            },
+            {
+              "source_id": "federal_register_trumpira_dec16",
+              "locator": "The notice proposes a new collection with 200 respondents, 2,400 annual responses, 4,800 burden hours and a February 16 comment deadline.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "a7d21c28ad968269b6928ffddbb80aece42d893d6c3d4aedc8bdb7ee72a8fd7a",
+              "origin_group": "Federal Register / U.S. Department of the Treasury",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "899887f91bb9b7ba94e7a3e92655f0b801cf5af0b281da66d0bccc748ce8ae4d",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_trumpira_draft_dec16",
+              "locator": "The eight-page draft sets provider eligibility, Saver First, disclosure and aggregate reporting criteria.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "aba5f0e252d1cec532b4e97ab36f6ea21ab7bdabfd5e3a8735e64c27454da063",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "417cbc56de52a1820014e1dcdbfb71de2311a97de7a91fec13adcd43d7df24ac",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "federal_register_trumpira_dec16",
+              "locator": "The notice proposes a new collection with 200 respondents, 2,400 annual responses, 4,800 burden hours and a February 16 comment deadline.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "a7d21c28ad968269b6928ffddbb80aece42d893d6c3d4aedc8bdb7ee72a8fd7a",
+              "origin_group": "Federal Register / U.S. Department of the Treasury",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "ce0acc3e58094431e52ed9cec403048519151e54be32723d8fcf0278c67261a6",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "treasury_trumpira_criteria_dec16",
+              "locator": "Treasury announced four draft provider and data documents, feedback through February 16, 2027 and submissions only after finalization.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "b69857d2924632a5982f211a7d5b1538c341bf8a2fffd7ceee32500df16da0d3",
+              "origin_group": "U.S. Department of the Treasury",
+              "evidence_status": "proposed"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "3d6f179ecfd7e6c72113a723dbc8cee8ee05dca37621a34dce455772d5cd180a",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "01b1725d66ac73c2e0ee86f23af39e3a08dd353bc133a3153edd9cda5c3f1a63",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "b3a4eb9f8d2b50c3f8f8ea61494bef609fcfe9460925442d248892c466e2fa34",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.288.0:NAT-2026-12-16-003:a47dd969deeb",
+      "entry_id": "NAT-2026-12-16-003",
+      "content_sha256": "a47dd969deeb624d9faae7de4c353878105e1cae95d1a5fb1ef0a350fdc599c2",
+      "reviewed_at": "2026-12-16T17:00:28.387423Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "46115e1438d5e6b02461a4f1bdcfe31489f5bfa5f671c3fe678d1a04b0c104dc",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "scotus_carroll_docket_dec16",
+              "locator": "The official docket for No. 26-142 records Petition GRANTED on December 16, 2026.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "0856efc42fddb4d9343695eff3e23e389ca8b3fafcab8f018091beaba6619ef0",
+              "origin_group": "Supreme Court of the United States",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "ap_carroll_cert_dec16",
+              "locator": "AP independently distinguished the DOJ Westfall Act appeal, unchanged judgment and separate personal immunity petition not taken.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "a445a4b761be51bd584c15d86a78d891298092de34a652a0cae58b3c3c2a5907",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "55d45eec92ff33554124dc3c8a47ee59bb688742d8446cff547fb806cc8d4663",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_carroll_cert_dec16",
+              "locator": "Reuters confirmed the cert grant, lower-court posture, separate appeal and DOJ explanation.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "81a877d1b8ef4a45345d5e247eed151a8eae65cc1be8b4330d7bfc3e157f1b6e",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "ap_carroll_cert_dec16",
+              "locator": "AP independently distinguished the DOJ Westfall Act appeal, unchanged judgment and separate personal immunity petition not taken.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "a445a4b761be51bd584c15d86a78d891298092de34a652a0cae58b3c3c2a5907",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "78da3a05a9724a7176d41633aba8a1f7b54baee9ad4d7a56c3b0743630bb9ed5",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_carroll_cert_dec16",
+              "locator": "AP independently distinguished the DOJ Westfall Act appeal, unchanged judgment and separate personal immunity petition not taken.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "a445a4b761be51bd584c15d86a78d891298092de34a652a0cae58b3c3c2a5907",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "reuters_carroll_cert_dec16",
+              "locator": "Reuters confirmed the cert grant, lower-court posture, separate appeal and DOJ explanation.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "81a877d1b8ef4a45345d5e247eed151a8eae65cc1be8b4330d7bfc3e157f1b6e",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "6ae697bc77568f12cf7538ba7844edf696cf546e10eb90f1f92dc89efa3ca22d",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_carroll_cert_dec16",
+              "locator": "AP independently distinguished the DOJ Westfall Act appeal, unchanged judgment and separate personal immunity petition not taken.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "a445a4b761be51bd584c15d86a78d891298092de34a652a0cae58b3c3c2a5907",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "reuters_carroll_cert_dec16",
+              "locator": "Reuters confirmed the cert grant, lower-court posture, separate appeal and DOJ explanation.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "81a877d1b8ef4a45345d5e247eed151a8eae65cc1be8b4330d7bfc3e157f1b6e",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "ce424c23387d108849ad4259f5699bc0eade5c71a367704944b5f36093942be7",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "7c05ad8bb35f94a60e42ff29ea126d4909b3c6b77f17d4e2149193d4ba927203",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "2e51b9426203c3191f6a17b90343bb5c069de21d543dd8492db2d68d21bcfae4",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.288.0:NAT-2026-12-16-004:fb5aed656e24",
+      "entry_id": "NAT-2026-12-16-004",
+      "content_sha256": "fb5aed656e242038e1e518efa693c33bb5fdd5ee9d91f641be2c88eac3ca1832",
+      "reviewed_at": "2026-12-16T17:00:28.387423Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "6d00b2cdaf36f55bb93c9a7fc4b8f99a26fb18d8e92ce3753b30f969f6b874f0",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dod_novogene_delisting_dec16",
+              "locator": "Defense's notice removes Novogene without prejudice to relisting and ties the action to compliance with the August Hesai decision.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "6f2ce87f37a37eae5def7777a830c994b889a022014c0b733018e28595652734",
+              "origin_group": "Department of Defense / Federal Register",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "222de67a7eae9ba2cd3ccaf8a5621d0f82c187949f1535c8e1673f1ccda7b002",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dod_novogene_delisting_dec16",
+              "locator": "Defense's notice removes Novogene without prejudice to relisting and ties the action to compliance with the August Hesai decision.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "6f2ce87f37a37eae5def7777a830c994b889a022014c0b733018e28595652734",
+              "origin_group": "Department of Defense / Federal Register",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "b7fdd96ac53334f21fcc501313d4d66df5ea8e1744366dbe2b8e096149ef5117",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dod_1260h_list_jun8",
+              "locator": "The prior official list identified Novogene and stated Defense's then-existing affiliation basis.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "1ea3fa104b8aa865543c2fb15e10548f84440237f5053050903c14894b6ff18c",
+              "origin_group": "Department of Defense",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "reuters_novogene_suit_nov4",
+              "locator": "Reuters reported Novogene's lawsuit, denial and contracting consequences before delisting.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "c18dca3dc4255b6b339e4552b0b0a42475bc8eb2a9fa3dc3c2171a7cf7e1c152",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "a8079a6e63fb8362167087137ab8c6f35098595a20fe869934242d203a6dcb3f",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dod_novogene_delisting_dec16",
+              "locator": "Defense's notice removes Novogene without prejudice to relisting and ties the action to compliance with the August Hesai decision.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "6f2ce87f37a37eae5def7777a830c994b889a022014c0b733018e28595652734",
+              "origin_group": "Department of Defense / Federal Register",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "reuters_novogene_suit_nov4",
+              "locator": "Reuters reported Novogene's lawsuit, denial and contracting consequences before delisting.",
+              "inspected_at": "2026-12-16T16:59:30Z",
+              "document_sha256": "c18dca3dc4255b6b339e4552b0b0a42475bc8eb2a9fa3dc3c2171a7cf7e1c152",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "8b70816afd58988f3247e47dcf44facf94fbc11af8e4c5d8a5423cdc983545a4",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "103eed44e13a5b3a988bec6450024d19eeacdbc4758da5a996e209e3378bfc49",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "f5f95f63e6e809f2ab5d71a6174fc5f2dba03b15df4111ceb6d4422397fe1d98",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
       ]
     }
   ],
