@@ -1,0 +1,106 @@
+{
+  "version": "10.287.0",
+  "checked_at_utc": "2026-12-16T05:16:29.583294Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-15-001",
+      "kind": "added",
+      "summary": "A divided appellate panel held that federal labor statutes channel the unions challenges through specialized labor bodies before appellate review, vacating three preliminary injunctions without deciding whether the executive order national-security exclusions are lawful."
+    },
+    {
+      "entry_id": "NAT-2026-12-15-002",
+      "kind": "added",
+      "summary": "A Senate Judiciary minority-staff report based on a survey of 30 current and former immigration judges and 11 interviews alleges pressure over outcomes, retaliation and rushed proceedings; DOJ immigration-court office rejects the characterization."
+    },
+    {
+      "entry_id": "NAT-2026-12-15-003",
+      "kind": "added",
+      "summary": "An Associated Press review found more than 40 cases since early 2025 in which judges determined that ICE testimony or records contained false information; DHS disputes many conclusions and says substantiated misconduct is investigated."
+    },
+    {
+      "entry_id": "NAT-2026-12-15-004",
+      "kind": "added",
+      "summary": "Three outlets report that the National Capital Planning Commission voted 7-3 in a closed executive session to place a proposed Lincoln Promenade review exemption into a Dec. 31 recommendation package; the final exemption vote remains pending."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "cadc_union_dec15",
+      "normalized_summary": "The D.C. Circuit held the labor statutes channel the three union challenges through specialized bodies, vacated the injunctions for lack of jurisdiction and did not decide the merits.",
+      "sha256": "709478f6fc913db82f1b1f24ef90fddcc6670ebfc2fcedcc5fb64b9383551018"
+    },
+    {
+      "source_id": "reuters_union_dec15",
+      "normalized_summary": "Reuters independently reported the 2-1 ruling, bargaining exclusions, prior injunctions and majority and dissent positions.",
+      "sha256": "35c6654f07e86e8a1cdbaefa6bba83b1bb629e22ef50cfbf3e9b35c442535395"
+    },
+    {
+      "source_id": "nteu_union_dec15",
+      "normalized_summary": "NTEU stated it would seek rehearing and characterized the ruling as procedural.",
+      "sha256": "0d797b6f2eebff07ef157b93b301d5eb3dbe33660b923e991e287dd7d7a09f60"
+    },
+    {
+      "source_id": "sjc_eoir_report_dec15",
+      "normalized_summary": "The minority-staff report describes its 30-response survey and 11 interviews, allegations, sample limits and recommendations.",
+      "sha256": "34b2fdf426225e2fcb5e1d6b3a867544ea5050e4d5a9e9d92a118d5cea125356"
+    },
+    {
+      "source_id": "sjc_eoir_release_dec15",
+      "normalized_summary": "The committee minority release identifies the investigation, findings and recommendations while attributing claims to the report.",
+      "sha256": "f301dc5656384a9aed01fcf3b1aec4ba48e5cf71141a5d999f4521bff0270a9e"
+    },
+    {
+      "source_id": "wapo_eoir_report_dec15",
+      "normalized_summary": "The Washington Post reported the allegations and included EOIR denial and performance-management explanation.",
+      "sha256": "2f2ced2ac15d6189f9632d760f586844276c410107a67a65328b21f0947813a5"
+    },
+    {
+      "source_id": "ap_ice_false_dec15",
+      "normalized_summary": "AP reported more than 40 judicial findings from hundreds of opinions, described the count as incomplete and included DHS response.",
+      "sha256": "0dfa5de881f6f1d717d38b963dc0af535cfd3b1be25ab079456a4575595cb806"
+    },
+    {
+      "source_id": "dor_ice_false_dec11",
+      "normalized_summary": "The Oregon order found intentional false information in Form I-213 and documented injunction violations in the specific case.",
+      "sha256": "67a9c6518e26564b83feb4d0e6c49b66a0f283d18ee45bff1a626fb3dbb784a1"
+    },
+    {
+      "source_id": "bloomberg_ice_false_dec11",
+      "normalized_summary": "Bloomberg Law independently identified at least 12 court decisions flagging false or misleading ICE statements.",
+      "sha256": "e88eabb591d1651c62c02708d67b672c614f14f5640db90a44ac247e2335d4dd"
+    },
+    {
+      "source_id": "ap_ncpc_vote_dec15",
+      "normalized_summary": "AP reported that NCPC advanced a proposed review exemption in a closed session and that a final decision remained pending.",
+      "sha256": "f4ce8f690f06317d02a59a35178038436af4e55cdd395d667f57855af60f440d"
+    },
+    {
+      "source_id": "axios_ncpc_vote_dec16",
+      "normalized_summary": "Axios reported from a source with knowledge that NCPC voted privately to put the waiver into the Dec. 31 package.",
+      "sha256": "d951b4e514e3f2ef769fc7107a6153c42ac49905f07f62ed36868078d012c311"
+    },
+    {
+      "source_id": "wapo_ncpc_vote_dec15",
+      "normalized_summary": "The Washington Post reported from two anonymous sources that the motion passed 7-3 and distinguished the pending final vote.",
+      "sha256": "3bb1eaaf7aff7daa01b451f6003c8b5497f0f914f3bcb64f589ecf3260946e14"
+    },
+    {
+      "source_id": "ncpc_meeting_dec31",
+      "normalized_summary": "NCPC official page confirms the special Dec. 31 meeting but does not verify the closed vote.",
+      "sha256": "05db2c48038019409161e4bcb7f36e689daf6d3930a51ad1ed1a41d6e3e607ef"
+    }
+  ],
+  "engineering_changes": [
+    {
+      "summary": "Extended the existing SHA-pinned Pages artifact split through accepted release 10.286.0 so both prior aggregate ZIPs remain byte-identical in Git while the deployed source stays within its measured budget.",
+      "files": [
+        "scripts/build_pages_external_artifacts.py",
+        "data/pages_external_artifacts.json",
+        "downloads/history/index.html",
+        "_config.yml",
+        "tests/test_pages_external_artifacts.py"
+      ]
+    }
+  ],
+  "scope": "Bounded national maintenance from the exact prior accepted boundary; four evidence-complete records added without padding."
+}

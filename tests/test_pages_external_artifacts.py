@@ -15,6 +15,7 @@ DECEMBER_10_SOURCE_COMMIT = "cb4bfd3e43ddc1493be1653ec552c6a5afc10c43"
 DECEMBER_11_SOURCE_COMMIT = "0d58799e4bc252404ca083bbff527c4699a9cdeb"
 DECEMBER_15_SOURCE_COMMIT = "7a51a853f17a0aeae8a84c06a7a8ee4e3d183d07"
 DECEMBER_15_NOON_SOURCE_COMMIT = "17ac717172edd00a0843d52277bd0cc4b42847ff"
+DECEMBER_15_AFTERNOON_SOURCE_COMMIT = "c0aee46cd30ca0316c903e996ead89b435c75301"
 SOURCE_COMMITS = {
     SOURCE_COMMIT,
     ADDITIONAL_SOURCE_COMMIT,
@@ -23,6 +24,7 @@ SOURCE_COMMITS = {
     DECEMBER_11_SOURCE_COMMIT,
     DECEMBER_15_SOURCE_COMMIT,
     DECEMBER_15_NOON_SOURCE_COMMIT,
+    DECEMBER_15_AFTERNOON_SOURCE_COMMIT,
 }
 
 
@@ -35,7 +37,7 @@ class PagesExternalArtifactsTest(unittest.TestCase):
     def test_inventory_is_exact_and_unique(self) -> None:
         self.assertEqual(self.payload["source_commit"], SOURCE_COMMIT)
         self.assertEqual(set(self.payload["source_commits"]), SOURCE_COMMITS)
-        self.assertEqual(self.payload["excluded_from_pages_count"], 616)
+        self.assertEqual(self.payload["excluded_from_pages_count"], 618)
         paths = [item["path"] for item in self.items]
         self.assertEqual(len(paths), len(set(paths)))
         self.assertEqual(
