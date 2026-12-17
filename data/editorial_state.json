@@ -13009,6 +13009,54 @@
       "provenance_path": "data/editorial_change_notes/10.288.0.json",
       "provenance_sha256": "b11137b425237afeb3dcdb90ead21705c3000feaf74c20336c4b0a35b3cd3cea",
       "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.289.0:NAT-2026-12-16-005:added",
+      "entry_id": "NAT-2026-12-16-005",
+      "as_of_utc": "2026-12-17T05:11:13.940708Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.289.0",
+      "summary": "The governments said negotiations were substantially concluded and described proposed tariff and regulatory commitments; a final text, signature and entry into force remain pending.",
+      "provenance_path": "data/editorial_change_notes/10.289.0.json",
+      "provenance_sha256": "298c74a9b2f54ad8336f7740c203646dc32cdf640178ba96db545132dfc660be",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.289.0:NAT-2026-12-16-006:added",
+      "entry_id": "NAT-2026-12-16-006",
+      "as_of_utc": "2026-12-17T05:11:13.940708Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.289.0",
+      "summary": "The House voted 333–88 to amend S. 1353 with a Section 702 extension through June 17, 2027; Senate passage and presidential action remain required.",
+      "provenance_path": "data/editorial_change_notes/10.289.0.json",
+      "provenance_sha256": "298c74a9b2f54ad8336f7740c203646dc32cdf640178ba96db545132dfc660be",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.289.0:NAT-2026-12-02-002:material_refresh",
+      "entry_id": "NAT-2026-12-02-002",
+      "as_of_utc": "2026-12-17T05:11:13.940708Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.289.0",
+      "summary": "Trump returned H.R. 185 without approval on December 16, ending this bill's enactment path unless Congress overrides; the veto does not establish a new file release or compliance outcome.",
+      "provenance_path": "data/editorial_change_notes/10.289.0.json",
+      "provenance_sha256": "298c74a9b2f54ad8336f7740c203646dc32cdf640178ba96db545132dfc660be",
+      "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
+    },
+    {
+      "change_id": "10.289.0:NAT-2026-10-14-002:material_refresh",
+      "entry_id": "NAT-2026-10-14-002",
+      "as_of_utc": "2026-12-17T05:11:13.940708Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.289.0",
+      "summary": "A D.C. U.S. Attorney report says subpoenaed records showed viewpoint-related account closures, including Trump-linked accounts, while expressly finding no federal-law violations and bringing no charges.",
+      "provenance_path": "data/editorial_change_notes/10.289.0.json",
+      "provenance_sha256": "298c74a9b2f54ad8336f7740c203646dc32cdf640178ba96db545132dfc660be",
+      "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
     }
   ],
   "reviews": [
@@ -197416,6 +197464,552 @@
         {
           "field": "maybe_therefore",
           "text_sha256": "f5f95f63e6e809f2ab5d71a6174fc5f2dba03b15df4111ceb6d4422397fe1d98",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.289.0:NAT-2026-12-16-005:5c24a0e81b7c",
+      "entry_id": "NAT-2026-12-16-005",
+      "content_sha256": "5c24a0e81b7c87b78e490733e2eaf2c25732d68b21674ae2f266e931e15aa82d",
+      "reviewed_at": "2026-12-17T05:11:13.940708Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "9652a9ae8112067e2ee518df7dc54f593ac19898ea06da1c085539a25851c797",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_colombia_trade_framework_dec16_2026",
+              "locator": "The joint statement says negotiations were substantially concluded and finalization and domestic procedures remain ahead.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "1cebafff23cffea61d51a5dbdaecdf2fc20948954f70628a2ccf1c61a5af2a90",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "reuters_colombia_trade_dec16_2026",
+              "locator": "Reuters independently reported the framework stage and attributed Colombia's prospective tariff-relief estimates.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "7ecdd3cb8e60384d0117a8c35356eec4fb8945e6cc81f398188dba0117c5ff01",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "5b09092e996424ccf82106edbc8f65568bf04a4e0e2668722446c13b45821257",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ustr_colombia_trade_fact_dec16_2026",
+              "locator": "The USTR fact sheet lists proposed tariff, non-tariff, digital, labor, environment, customs and security commitments.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "ef20be89db9238dd86f5023e4f781c6deb3d94bd9e9777b0a8c17f618f0ae660",
+              "origin_group": "Office of the United States Trade Representative",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "5df27b7dfd1d656ee29e7f973292c26d8382f46f41aaf02d9d614e70b998e99a",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_colombia_trade_dec16_2026",
+              "locator": "Reuters independently reported the framework stage and attributed Colombia's prospective tariff-relief estimates.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "7ecdd3cb8e60384d0117a8c35356eec4fb8945e6cc81f398188dba0117c5ff01",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "ustr_colombia_trade_fact_dec16_2026",
+              "locator": "The USTR fact sheet lists proposed tariff, non-tariff, digital, labor, environment, customs and security commitments.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "ef20be89db9238dd86f5023e4f781c6deb3d94bd9e9777b0a8c17f618f0ae660",
+              "origin_group": "Office of the United States Trade Representative",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "05c46f3441cabae3433befb8dd4e397faf3ef4334d046c873c6593c4cced01d6",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ustr_colombia_trade_framework_dec16_2026",
+              "locator": "USTR described the announced framework and its market-access purpose without claiming entry into force.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "d19a151b6b638df7a5c728183aeaddfcdb442d8b2d8e674cffe99719e7a8b841",
+              "origin_group": "Office of the United States Trade Representative",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "reuters_colombia_trade_dec16_2026",
+              "locator": "Reuters independently reported the framework stage and attributed Colombia's prospective tariff-relief estimates.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "7ecdd3cb8e60384d0117a8c35356eec4fb8945e6cc81f398188dba0117c5ff01",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "8c11ad42d76321ae271d6003541c2dea426b28aa2a5bced1a1e39d1c299dc48d",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "1bd886549efe227e90ab1f4c31cf4641e61789c4a2d8ba448aaf45b695857244",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "8da4d7ad1299a3cd1783f97dbd6a5c29922efb8fc8424857e4aac3768c849078",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.289.0:NAT-2026-12-16-006:244b214b80f0",
+      "entry_id": "NAT-2026-12-16-006",
+      "content_sha256": "244b214b80f033aacaa2e89e452c5cf7c842e61efb3caa339306131fd1cfc88c",
+      "reviewed_at": "2026-12-17T05:11:13.940708Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "624f0b8481b999d95e40ca7df87bef00b009abdfa6e4d3d78cb006add883d186",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_s1353_floor_dec16_2026",
+              "locator": "The House Clerk floor record establishes consideration and passage of amended S. 1353 on December 16.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "b15d73256a3b9902c3baea8741644bb68d5b76dbd8634c43656d597d94716d2b",
+              "origin_group": "Office of the Clerk, U.S. House of Representatives",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "reuters_fisa_house_dec17_2026",
+              "locator": "Reuters independently reported the 333–88 House vote, proposed June 17 extension and pending Senate stage.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "9961f62a1c3325b4f5af13511997f6246910801a35a5a3dfcac89a745a2e3a16",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "7077250d3e6a3c30b2005cdb32eafa79faedff5951fd18410a892ef2c2c2fcd7",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_fisa_house_dec17_2026",
+              "locator": "Reuters independently reported the 333–88 House vote, proposed June 17 extension and pending Senate stage.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "9961f62a1c3325b4f5af13511997f6246910801a35a5a3dfcac89a745a2e3a16",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "ap_fisa_house_dec16_2026",
+              "locator": "AP independently reported the short extension, transparency provisions, existing certification posture and unresolved warrant dispute.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "be66d1941483e6fc14c6223f7d76e4311c668ea1e85aeaa4f3e1b231430d52fb",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "8e8e18dd45c779eeacc84ec5bcb9ecbeb5504060ab12e578bb96fc79c7e5c10d",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_fisa_house_dec16_2026",
+              "locator": "AP independently reported the short extension, transparency provisions, existing certification posture and unresolved warrant dispute.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "be66d1941483e6fc14c6223f7d76e4311c668ea1e85aeaa4f3e1b231430d52fb",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "b3c746717ae8bceb96f6a688fc5ad2cc06d17ba04f6c3aa1ba8863e1ba1a4489",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_fisa_reauth_dec15_2026",
+              "locator": "The White House stated the administration's national-security rationale for prompt Section 702 reauthorization.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "8bdab520987a4fb65aec048a1ba3f4670f7cef306439a4f1c6828b1ff3f34449",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "ap_fisa_house_dec16_2026",
+              "locator": "AP independently reported the short extension, transparency provisions, existing certification posture and unresolved warrant dispute.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "be66d1941483e6fc14c6223f7d76e4311c668ea1e85aeaa4f3e1b231430d52fb",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "0d4b528d2eeea9b17f0809c424e8a037fe9342f390413b39fac3564da137792b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_fisa_house_dec16_2026",
+              "locator": "AP independently reported the short extension, transparency provisions, existing certification posture and unresolved warrant dispute.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "be66d1941483e6fc14c6223f7d76e4311c668ea1e85aeaa4f3e1b231430d52fb",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "reuters_fisa_house_dec17_2026",
+              "locator": "Reuters independently reported the 333–88 House vote, proposed June 17 extension and pending Senate stage.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "9961f62a1c3325b4f5af13511997f6246910801a35a5a3dfcac89a745a2e3a16",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "7d8101f105aa6a7251b7250a08be77127f9149a9e464a1fce5460a0c0c7b4937",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "17abe082f7c6c246fd7220798f3bd5db42252467128178cde4c3d81fa7b3b2f4",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "ee54c3bb9f075e081c5507165c3c0802b40830a1f750770c8699f88f68609bae",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.289.0:NAT-2026-12-02-002:98c4bd6ecfee",
+      "entry_id": "NAT-2026-12-02-002",
+      "content_sha256": "98c4bd6ecfee25ce02cec752324cc88dc9d8290aad3017f5b5cdb6c07578c986",
+      "reviewed_at": "2026-12-17T05:11:13.940708Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "2991d16327a2ae04a9c7f46ed95f7d90ab73b42d77078afc81463b028b45fd73",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr185_veto_dec16_2026",
+              "locator": "The White House announced that Trump returned H.R. 185 without approval and supplied his victim-privacy, operational-burden and constitutional rationale.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "6a233a3cc4c60fa8e888e63849d05a59a289b9ba25d4d1d643d79f65322ed9b7",
+              "origin_group": "The White House",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "reuters_hr185_veto_dec17_2026",
+              "locator": "Reuters independently confirmed the veto, prior congressional votes and unresolved override stage.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "f7bb807dffe80008e50fc9bc979d6a4239eb066b982a107f4fd03128488a0cbc",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "9a1258d6d959ffb10befb5039149d7ce0723998f6b0eef78b3dd7e5d847d520e",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr185_veto_dec16_2026",
+              "locator": "The White House announced that Trump returned H.R. 185 without approval and supplied his victim-privacy, operational-burden and constitutional rationale.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "6a233a3cc4c60fa8e888e63849d05a59a289b9ba25d4d1d643d79f65322ed9b7",
+              "origin_group": "The White House",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "dbe6fa5ff8b006ce573adde1bfb8e247f959525ab4efc1e15492af7d109e1b51",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_hr185_veto_dec17_2026",
+              "locator": "Reuters independently confirmed the veto, prior congressional votes and unresolved override stage.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "f7bb807dffe80008e50fc9bc979d6a4239eb066b982a107f4fd03128488a0cbc",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "wh_hr185_veto_dec16_2026",
+              "locator": "The White House announced that Trump returned H.R. 185 without approval and supplied his victim-privacy, operational-burden and constitutional rationale.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "6a233a3cc4c60fa8e888e63849d05a59a289b9ba25d4d1d643d79f65322ed9b7",
+              "origin_group": "The White House",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "9d94cd228923630eb30e7f6e73939819749fbf0fcd36c06395e9162bdc4e8b93",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr185_veto_dec16_2026",
+              "locator": "The White House announced that Trump returned H.R. 185 without approval and supplied his victim-privacy, operational-burden and constitutional rationale.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "6a233a3cc4c60fa8e888e63849d05a59a289b9ba25d4d1d643d79f65322ed9b7",
+              "origin_group": "The White House",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "c5f32382753c84bb84974172b3070cc65be15338e85ddf57a2a1cb04dcc05c18",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr185_veto_dec16_2026",
+              "locator": "The White House announced that Trump returned H.R. 185 without approval and supplied his victim-privacy, operational-burden and constitutional rationale.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "6a233a3cc4c60fa8e888e63849d05a59a289b9ba25d4d1d643d79f65322ed9b7",
+              "origin_group": "The White House",
+              "evidence_status": "implemented"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "b4c3dc6185333087bed8c9ce90ee719f762aed62fac037dafb6db58a31a96bdf",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "80c45b4fdb2fd5aeb253645355d66b4c03dc0d2c808e86327b781382a4770a55",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "4eeafde4ac600714bb543b607ba25e36aedbc83a4de036b2a05324cce6b6874d",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.289.0:NAT-2026-10-14-002:a3109a1733fa",
+      "entry_id": "NAT-2026-10-14-002",
+      "content_sha256": "a3109a1733fabc5f16a29fd38ff9421c3c6e2cd3e453fd2c030c793aba90d679",
+      "reviewed_at": "2026-12-17T05:11:13.940708Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "4ab4396fe2b0057ca1b8298cbb282772e283e76f95bff01e9787c455fca09b93",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_debanking_report_pdf_dec16_2026",
+              "locator": "The official report describes reviewed bank records, alleged viewpoint-related decisions and the investigation's no-violation limit.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "251b7898c94bffc9a7364f57c8e0f48c9b156678c89142298d0d575cc2f6a0df",
+              "origin_group": "U.S. Attorney's Office for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "a3cb4447107d017ed2dbedd1081dda2207cb04f43ce1cc234d13af24382ad5b1",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_debanking_report_pdf_dec16_2026",
+              "locator": "The official report describes reviewed bank records, alleged viewpoint-related decisions and the investigation's no-violation limit.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "251b7898c94bffc9a7364f57c8e0f48c9b156678c89142298d0d575cc2f6a0df",
+              "origin_group": "U.S. Attorney's Office for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "14763514894d327bf0174f743517c45eb4cf554cb352c6c4db9b942411fbf916",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_debanking_report_pdf_dec16_2026",
+              "locator": "The official report describes reviewed bank records, alleged viewpoint-related decisions and the investigation's no-violation limit.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "251b7898c94bffc9a7364f57c8e0f48c9b156678c89142298d0d575cc2f6a0df",
+              "origin_group": "U.S. Attorney's Office for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "3c0470135eebe12a79343fef167f8b381b33c9ddecf7affc823325291491d010",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_debanking_report_pdf_dec16_2026",
+              "locator": "The official report describes reviewed bank records, alleged viewpoint-related decisions and the investigation's no-violation limit.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "251b7898c94bffc9a7364f57c8e0f48c9b156678c89142298d0d575cc2f6a0df",
+              "origin_group": "U.S. Attorney's Office for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "8e7146fc4c34bbe4f0e1263d46a1c57c1ec5f71c1eb5335f0e0423d93935744e",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "cbs_debanking_report_dec16_2026",
+              "locator": "CBS independently reported the findings, absence of charges and JPMorgan's nondiscrimination and WePay response.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "145c40db78de1f3645db3558a2548dbf194eac84838decf357ea21759f8974b7",
+              "origin_group": "CBS News",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "ef706976833afbaf2a97cca3e0cf395ec5d8fb078acd141d459dc0ce76daf982",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_debanking_report_dec16_2026",
+              "locator": "The U.S. Attorney's Office announced its subpoena-based debanking findings and stated that no federal-law violation was identified.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "c5689f5582478fc3d45f1e687893a563a31a137d202647bb727995bdcbc701d2",
+              "origin_group": "U.S. Attorney's Office for the District of Columbia",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "doj_debanking_report_pdf_dec16_2026",
+              "locator": "The official report describes reviewed bank records, alleged viewpoint-related decisions and the investigation's no-violation limit.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "251b7898c94bffc9a7364f57c8e0f48c9b156678c89142298d0d575cc2f6a0df",
+              "origin_group": "U.S. Attorney's Office for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 6,
+          "fact_sha256": "f922ee286e3eba9cfc053f09e9fb509980dc861f8f184dbd40d31f7501e49f59",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_debanking_report_dec16_2026",
+              "locator": "The U.S. Attorney's Office announced its subpoena-based debanking findings and stated that no federal-law violation was identified.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "c5689f5582478fc3d45f1e687893a563a31a137d202647bb727995bdcbc701d2",
+              "origin_group": "U.S. Attorney's Office for the District of Columbia",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "cbs_debanking_report_dec16_2026",
+              "locator": "CBS independently reported the findings, absence of charges and JPMorgan's nondiscrimination and WePay response.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "145c40db78de1f3645db3558a2548dbf194eac84838decf357ea21759f8974b7",
+              "origin_group": "CBS News",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 7,
+          "fact_sha256": "7807be009d3f0bec9db67fed45a964c5411e2766c0c300ca9b157a911595949e",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "cbs_debanking_report_dec16_2026",
+              "locator": "CBS independently reported the findings, absence of charges and JPMorgan's nondiscrimination and WePay response.",
+              "inspected_at": "2026-12-17T05:10:30Z",
+              "document_sha256": "145c40db78de1f3645db3558a2548dbf194eac84838decf357ea21759f8974b7",
+              "origin_group": "CBS News",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "fac0ee70c537fde555f5ab73f6e6d785de2dfb05d4a375ece07599309b465d20",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "096d8365795bbff747105f08aea8d6aa43b09b4f6f27b9f8962ece637dc91738",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "127b863e206c4f2cfbc4bd0d8393d1aaaf2dc748c700bf2dfc6c53584ed465d8",
           "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
         }
       ],
