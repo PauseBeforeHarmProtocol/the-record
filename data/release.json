@@ -1,47 +1,47 @@
 {
-  "version": "10.289.0",
+  "version": "10.290.0",
   "run_changes": {
     "added_entry_ids": [
-      "NAT-2026-12-16-005",
-      "NAT-2026-12-16-006"
+      "NAT-2026-12-17-001",
+      "NAT-2026-12-17-002"
     ],
     "refreshed_entry_ids": [
       "NAT-2026-12-02-002",
-      "NAT-2026-10-14-002"
+      "NAT-2026-10-19-004"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-16T17:00:28.387423Z",
-    "through_utc": "2026-12-17T05:11:13.940708Z",
+    "from_utc": "2026-12-17T05:11:13.940708Z",
+    "through_utc": "2026-12-17T17:27:30.000000Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through final bounded midnight source review. Two evidence-complete records added and two same-event records materially refreshed; proposed, alleged and pending stages remain bounded."
+    "note": "Exact prior accepted boundary through final bounded noon source review. Two evidence-complete records added and two same-event records materially refreshed; the Senate farm-bill cloture vote was recorded as a withheld procedural stage, and proposed, preliminary and pending stages remain bounded."
   },
   "release_iso": "2026-12-17",
   "release_human": "December 17, 2026",
-  "checked_at": "2026-12-17 12:11 AM EST",
-  "previous_version": "10.288.0",
-  "previous_checked_at": "2026-12-16 12:00 PM EST",
-  "window_started_at": "2026-12-16T17:00:28.387423Z",
-  "window_ended_at": "2026-12-17T05:11:13.940708Z",
+  "checked_at": "2026-12-17 12:27 PM EST",
+  "previous_version": "10.289.0",
+  "previous_checked_at": "2026-12-17 12:11 AM EST",
+  "window_started_at": "2026-12-17T05:11:13.940708Z",
+  "window_ended_at": "2026-12-17T17:27:30.000000Z",
   "week_start": "2026-12-11",
   "week_end": "2026-12-17",
   "week_label": "December 11–17, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-12-16-005",
-    "NAT-2026-12-16-006",
+    "NAT-2026-12-17-001",
+    "NAT-2026-12-17-002",
     "NAT-2026-12-02-002",
-    "NAT-2026-10-14-002"
+    "NAT-2026-10-19-004"
   ],
   "added_entry_ids": [
-    "NAT-2026-12-16-005",
-    "NAT-2026-12-16-006"
+    "NAT-2026-12-17-001",
+    "NAT-2026-12-17-002"
   ],
   "refreshed_entry_ids": [
     "NAT-2026-12-02-002",
-    "NAT-2026-10-14-002"
+    "NAT-2026-10-19-004"
   ],
   "dedupe_resolutions": [
     {
@@ -1150,9 +1150,9 @@
     },
     {
       "entry_id": "NAT-2026-10-19-004",
-      "target_id": "NAT-2026-09-09-004",
-      "decision": "false_positive",
-      "notes": "The existing El Salvador TPS record covers a different designation and affected population; Ukraine and Sudan require separate program findings."
+      "target_id": "NAT-2026-10-19-004",
+      "decision": "same_event_update",
+      "notes": "The formal Sudan TPS notice resolves the pending stage in the October DHS record; the stable ID was refreshed rather than duplicated, and Ukraine remains a separate unresolved designation."
     },
     {
       "entry_id": "NAT-2026-10-20-002",
@@ -1698,7 +1698,7 @@
       "entry_id": "NAT-2026-12-02-002",
       "target_id": "NAT-2026-12-02-002",
       "decision": "same_event_update",
-      "notes": "Enrolled-text publication and December 4 presentment advance the existing H.R. 185 event. The stable record was refreshed rather than duplicated, and no signature, file release or compliance was inferred."
+      "notes": "Presentment, veto and the House override are lifecycle stages of the same H.R. 185 event; the stable record was refreshed and Senate action, enactment, release and compliance remain separately unproved."
     },
     {
       "entry_id": "NAT-2026-12-03-002",
@@ -1897,6 +1897,18 @@
       "target_id": "NAT-2026-11-19-002",
       "decision": "distinct_lifecycle_stage",
       "notes": "Both actions use Executive Order 14059, but the December 16 record designates a Bahamas-based network, construction businesses and C6-JET. The November 19 record concerns the separate Comancheros and 'Ndrangheta organizations, different people and companies, and a time-limited wind-down license. Shared authority does not merge distinct targets or transactions."
+    },
+    {
+      "entry_id": "NAT-2026-12-17-001",
+      "target_id": "NAT-2026-12-17-001",
+      "decision": "false_positive",
+      "notes": "The Section 705 order concerns the BIA final rule and does not duplicate existing immigration-court personnel, detention or removal records."
+    },
+    {
+      "entry_id": "NAT-2026-12-17-002",
+      "target_id": "NAT-2026-12-17-002",
+      "decision": "false_positive",
+      "notes": "The inspector-general finding concerns missing FBI contractor/grantee whistleblower regulations, distinct from prior case-specific retaliation or general whistleblower-rule records."
     }
   ],
   "rejected_candidates": [
@@ -1909,10 +1921,9 @@
     },
     {
       "title": "H.R. 7432 Fostering the Future Act disposition",
-      "reason": "White House headline language and body text conflicted, and no authoritative signature, veto, slip law or enactment record was located.",
+      "reason": "White House headline language and body text remained inconsistent, and no authoritative signature, veto, slip law or enactment record was located.",
       "source_urls": [
-        "https://www.whitehouse.gov/briefings-statements/",
-        "https://www.congress.gov/bill/119th-congress/house-bill/7432",
+        "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
         "https://www.govinfo.gov/app/details/BILLS-119hr7432enr"
       ]
     },
@@ -1924,22 +1935,23 @@
       ]
     },
     {
-      "title": "Strategic Initiatives workforce hub and AI-jobs claims",
-      "reason": "No direct report, methodology, implementing instrument or independent verification sufficient for publication was located.",
+      "title": "H.R. 11270 Farm Bill Senate procedure",
+      "reason": "The Senate invoked cloture 92–7, clearing a final procedural hurdle, but had not voted on passage by the cutoff; the existing House-passage record remains accurate and no provision was enacted or implemented.",
       "source_urls": [
-        "https://www.whitehouse.gov/briefings-statements/"
+        "https://www.reuters.com/world/us/us-senate-clears-final-hurdle-before-moving-farm-bill-passage-vote-2026-12-17/",
+        "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
       ]
     },
     {
-      "title": "Mexico Section 301 publication",
-      "reason": "No new final publication or implementation stage beyond the existing record was located.",
+      "title": "S. 1353 Section 702 extension Senate procedure",
+      "reason": "The Senate had not passed the House amendment by the cutoff; cloture filing alone does not extend the authority.",
       "source_urls": [
-        "https://ustr.gov/"
+        "https://www.senate.gov/legislative/cloture/119.htm"
       ]
     },
     {
       "title": "Trump TV material reviewed",
-      "reason": "New visible items were ceremonial metadata or had unresolved listing/detail date conflicts; playback, captions and complete transcripts were unavailable, and no qualifying new item was located in the material reviewed.",
+      "reason": "Only metadata was accessible; no qualifying new item was located in the material reviewed, and fallback error text was not treated as proof that the stream was offline.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -1950,7 +1962,7 @@
     },
     {
       "title": "External archive discovery leads",
-      "reason": "All four registered project pages were checked. Measurements were updated or retained by exact scope; unlike units were not summed and zero external items entered the canonical archive.",
+      "reason": "All four project pages were checked. The Trump Archive edge displayed a lower count than the prior accepted measurement, so the durable metric was retained pending reconciliation; unlike units were not summed and zero items entered the canonical archive.",
       "source_urls": [
         "https://trump-archive.com/archive",
         "https://www.undotrump.com/",
@@ -1962,13 +1974,13 @@
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-17T05:11:13.940708Z",
-    "checked_at_eastern": "2026-12-17 12:11 AM EST",
+    "checked_at_utc": "2026-12-17T17:02:30.000000Z",
+    "checked_at_eastern": "2026-12-17 12:02 PM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected live; metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Trump TV retained stream A4gNgHfZ-v4. The dated library's newest visible items included a Dec. 16 Andrea Bocelli ceremonial performance and a short China greeting whose detail-page date conflicted with the listing. Only metadata was inspected; no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
+    "summary": "Trump TV retained stream A4gNgHfZ-v4. The dated library's newest visible items remained the Dec. 16 Andrea Bocelli ceremonial performance and China greeting. Only metadata was inspected; no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -1978,7 +1990,7 @@
     ],
     "gaps": [
       "Playback, audio, captions and complete transcripts were not retrieved; no claim is made that footage was watched or every minute reviewed.",
-      "A listing/detail date conflict was preserved rather than resolved by inference, and fallback error text was not treated as proof a stream was offline."
+      "Fallback error text was not treated as proof that a stream was offline."
     ],
     "items": [
       {
@@ -1987,8 +1999,8 @@
         "posted_date": "2026-12-16",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-17T05:11:13.940708Z",
-        "observed_at_eastern": "2026-12-17 12:11 AM EST",
+        "observed_at": "2026-12-17T17:02:30.000000Z",
+        "observed_at_eastern": "2026-12-17 12:02 PM EST",
         "format": "ceremonial performance metadata",
         "inspection": "Metadata only; ceremonial performance, no distinct qualifying action."
       },
@@ -1998,8 +2010,8 @@
         "posted_date": "2026-12-16",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-17T05:11:13.940708Z",
-        "observed_at_eastern": "2026-12-17 12:11 AM EST",
+        "observed_at": "2026-12-17T17:02:30.000000Z",
+        "observed_at_eastern": "2026-12-17 12:02 PM EST",
         "format": "ceremonial clip metadata",
         "inspection": "Metadata only; library listing and detail-page date conflicted, so original event date remains unknown."
       }
@@ -2031,8 +2043,8 @@
     "new_media_reviewed": 0,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-17T05:07:43.534917Z",
-    "checked_at_eastern": "2026-12-17 12:07:43 AM EST",
+    "checked_at_utc": "2026-12-17T16:57:00.783131Z",
+    "checked_at_eastern": "2026-12-17 11:57:00 AM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
     "counts": {},
@@ -2048,31 +2060,28 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-17 12:11 AM EST",
-    "checked_at_utc": "2026-12-17T05:11:13.940708Z",
-    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive advanced to 16,585 total items and 13,750 Truth Social posts while speeches/transcripts remained 2,151; UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868. Record47 visible feature counts conflicted with higher durable API-backed measurements, so scope reconciliation was retained. Unlike units were not summed and zero external items entered the canonical archive.",
-    "updated_archives": [
-      "trump_archive"
-    ],
+    "checked_at": "2026-12-17 12:02 PM EST",
+    "checked_at_utc": "2026-12-17T17:02:30.000000Z",
+    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive displayed 16,580 total items and 13,745 Truth Social posts—five below the prior accepted edge—while speeches/transcripts remained 2,151, so durable measurements were retained pending reconciliation. UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868. Record47 visible feature counts still conflicted with durable measurements. Unlike units were not summed and zero external items entered the canonical archive.",
+    "updated_archives": [],
     "unchanged_archives": [
       "undotrump",
       "immigration_policy_tracking_project"
     ],
-    "observed_changed_archives": [
-      "trump_archive"
-    ],
+    "observed_changed_archives": [],
     "access_gap_archives": [],
     "scope_reconciliation_archives": [
+      "trump_archive",
       "record47"
     ]
   },
-  "editorial_notes": "Published the substantially concluded U.S.-Colombia trade framework and House-passed short Section 702 extension, and materially refreshed the stable H.R. 185 and debanking records. Evidence states remain vetoed, proposed or House-passed, and reported investigative findings without charges—not enactment, implementation, adjudicated discrimination or measured outcomes.",
+  "editorial_notes": "Published the partial court stay of core BIA appeal changes and DOJ inspector-general finding on missing FBI-contractor whistleblower regulations, and materially refreshed the stable H.R. 185 and Sudan TPS records. The Senate's 92–7 farm-bill cloture vote was preserved as a withheld procedural stage because passage and presidential action remained pending. Evidence states remain House-overridden with Senate action pending, partly postponed, formally scheduled for future termination, or reported as an oversight gap—not enactment, a final merits judgment, an already effective TPS end, or completed corrective action.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-17T05:11:13.940708Z",
+    "checked_at_utc": "2026-12-17T17:02:30.000000Z",
     "result": "no_material_change",
     "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed."
   },

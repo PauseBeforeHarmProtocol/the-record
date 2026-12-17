@@ -13057,6 +13057,54 @@
       "provenance_path": "data/editorial_change_notes/10.289.0.json",
       "provenance_sha256": "298c74a9b2f54ad8336f7740c203646dc32cdf640178ba96db545132dfc660be",
       "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
+    },
+    {
+      "change_id": "10.290.0:NAT-2026-12-17-001:added",
+      "entry_id": "NAT-2026-12-17-001",
+      "as_of_utc": "2026-12-17T17:02:30.000000Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.290.0",
+      "summary": "A D.C. federal judge preserved the 30-day BIA appeal window and postponed new summary-dismissal provisions while allowing the rest of the rule to take effect; final merits review remains pending.",
+      "provenance_path": "data/editorial_change_notes/10.290.0.json",
+      "provenance_sha256": "0a6cc9f097e0a233e6c152328f17f41e6a1fbf3c265b0588b8bff80180bf5978",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.290.0:NAT-2026-12-17-002:added",
+      "entry_id": "NAT-2026-12-17-002",
+      "as_of_utc": "2026-12-17T17:02:30.000000Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.290.0",
+      "summary": "The inspector general found DOJ had not issued regulations required to define reprisal protections and remedies for specified FBI contractor, grantee and subrecipient employees, and issued one recommendation with a 90-day response request.",
+      "provenance_path": "data/editorial_change_notes/10.290.0.json",
+      "provenance_sha256": "0a6cc9f097e0a233e6c152328f17f41e6a1fbf3c265b0588b8bff80180bf5978",
+      "note": "Added after claim-level source mapping and separate reasoning-layer review."
+    },
+    {
+      "change_id": "10.290.0:NAT-2026-12-02-002:material_refresh",
+      "entry_id": "NAT-2026-12-02-002",
+      "as_of_utc": "2026-12-17T17:02:30.000000Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.290.0",
+      "summary": "The House voted 415–5 to override Trump's veto of the Epstein Files Transparency Act II; the bill is not law unless the Senate also supplies the constitutionally required two-thirds vote.",
+      "provenance_path": "data/editorial_change_notes/10.290.0.json",
+      "provenance_sha256": "0a6cc9f097e0a233e6c152328f17f41e6a1fbf3c265b0588b8bff80180bf5978",
+      "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
+    },
+    {
+      "change_id": "10.290.0:NAT-2026-10-19-004:material_refresh",
+      "entry_id": "NAT-2026-10-19-004",
+      "as_of_utc": "2026-12-17T17:02:30.000000Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.290.0",
+      "summary": "The formal notice ends Sudan's designation after a 60-day transition while keeping employment authorization in place through the February 16 effective time; litigation and individual immigration outcomes remain unresolved.",
+      "provenance_path": "data/editorial_change_notes/10.290.0.json",
+      "provenance_sha256": "0a6cc9f097e0a233e6c152328f17f41e6a1fbf3c265b0588b8bff80180bf5978",
+      "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
     }
   ],
   "reviews": [
@@ -198010,6 +198058,490 @@
         {
           "field": "maybe_therefore",
           "text_sha256": "127b863e206c4f2cfbc4bd0d8393d1aaaf2dc748c700bf2dfc6c53584ed465d8",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.290.0:NAT-2026-12-17-001:014caed1f420",
+      "entry_id": "NAT-2026-12-17-001",
+      "content_sha256": "014caed1f42007f806bbb533e94526c3bf3574002e7e3e5559681ffae96868f9",
+      "reviewed_at": "2026-12-17T17:02:30.000000Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "a7b49aeee4f9119936df19f8967da97dce104341045e46fde88cb4286c44a457",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ddc_amica_bia_order_dec16_2026",
+              "locator": "The court postponed three specified BIA-rule provisions under APA Section 705, allowed the remainder to take effect and preserved final merits review.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "531f544c66807a2119234e080c47a6077bfb44c9cdf56ee9c0c56b653a8f32b4",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "enjoined"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "b59fe5f88faa91f50fee1f6207416a3b453ffa77d55a1fe63f6d1740ac37f3e0",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ddc_amica_bia_order_dec16_2026",
+              "locator": "The court postponed three specified BIA-rule provisions under APA Section 705, allowed the remainder to take effect and preserved final merits review.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "531f544c66807a2119234e080c47a6077bfb44c9cdf56ee9c0c56b653a8f32b4",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "enjoined"
+            },
+            {
+              "source_id": "govinfo_bia_appeals_rule_nov17_2026",
+              "locator": "The published final rule supplies the regulatory text, December 17 effective date and DOJ's backlog and efficiency rationale.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "a9643d811a3a376ae48068b764b1610aca6f66e56c44c27418b74f8f686ec986",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "7e415af83fbf160a6a8862859c0af03fca73ffa9694e77759a550e5bc4b48e20",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ddc_amica_bia_order_dec16_2026",
+              "locator": "The court postponed three specified BIA-rule provisions under APA Section 705, allowed the remainder to take effect and preserved final merits review.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "531f544c66807a2119234e080c47a6077bfb44c9cdf56ee9c0c56b653a8f32b4",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "1bbff569d6e93d6104ac3a2c501bb12b9a390eeccd9aed51e914135d8f8f1005",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "govinfo_bia_appeals_rule_nov17_2026",
+              "locator": "The published final rule supplies the regulatory text, December 17 effective date and DOJ's backlog and efficiency rationale.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "a9643d811a3a376ae48068b764b1610aca6f66e56c44c27418b74f8f686ec986",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "ddc_amica_bia_order_dec16_2026",
+              "locator": "The court postponed three specified BIA-rule provisions under APA Section 705, allowed the remainder to take effect and preserved final merits review.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "531f544c66807a2119234e080c47a6077bfb44c9cdf56ee9c0c56b653a8f32b4",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "b6a5f4419261f2aaaefd0d83085dcc92a907fb87744cfb3fc0ae5aa64c732652",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ddc_amica_bia_order_dec16_2026",
+              "locator": "The court postponed three specified BIA-rule provisions under APA Section 705, allowed the remainder to take effect and preserved final merits review.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "531f544c66807a2119234e080c47a6077bfb44c9cdf56ee9c0c56b653a8f32b4",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "2f9d5ebea09aaa523c6e6a28c1bc4c7daf38fa7ea32cc737c5a910c8a250665e",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "9cdfb3d41dbcf951853fc83790402ee9d2c6f9b7cb8c91af8d68ede2153a4fd1",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "69a129f16bd97658d438bf13489f4a9c1e7948a3e05d4f76b9433a160a740c57",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.290.0:NAT-2026-12-17-002:6a2675240a09",
+      "entry_id": "NAT-2026-12-17-002",
+      "content_sha256": "6a2675240a092d50582a2e77e2becd9488e36431dfaf3072b0892672629b5157",
+      "reviewed_at": "2026-12-17T17:02:30.000000Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "d2ac3115059824947bc3223b46f974edf93336e83a330917091bb7b92e20cc5e",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_oig_fbi_whistleblower_mam_dec16_2026",
+              "locator": "OIG documented the missing regulations, resulting uncertainty and one recommendation for DOJ leadership.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "c79aa74267f38cd4e8b445afcd9e6c14056a18e1f5d5c3c122799888a73026be",
+              "origin_group": "U.S. Department of Justice Office of the Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "6c564b45b877392344a974fa27fdbdde8027ccf3f0073e0eefe132fab296849c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_oig_fbi_whistleblower_mam_dec16_2026",
+              "locator": "OIG documented the missing regulations, resulting uncertainty and one recommendation for DOJ leadership.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "c79aa74267f38cd4e8b445afcd9e6c14056a18e1f5d5c3c122799888a73026be",
+              "origin_group": "U.S. Department of Justice Office of the Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "2ec06c1665b5f4060eb209e3507f01c00f00daf6568dbadd9a9aa2464c80f788",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_oig_fbi_whistleblower_mam_dec16_2026",
+              "locator": "OIG documented the missing regulations, resulting uncertainty and one recommendation for DOJ leadership.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "c79aa74267f38cd4e8b445afcd9e6c14056a18e1f5d5c3c122799888a73026be",
+              "origin_group": "U.S. Department of Justice Office of the Inspector General",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "a0acb5eb7b5fcfa57c073b546da05abb050389a333c35ca6839c234ec43f401b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_oig_fbi_whistleblower_mam_dec16_2026",
+              "locator": "OIG documented the missing regulations, resulting uncertainty and one recommendation for DOJ leadership.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "c79aa74267f38cd4e8b445afcd9e6c14056a18e1f5d5c3c122799888a73026be",
+              "origin_group": "U.S. Department of Justice Office of the Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "54ff83128acb8de5caba9f48747915ed7561145cb3adf135c606c7e031e33fac",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "doj_oig_fbi_whistleblower_mam_dec16_2026",
+              "locator": "OIG documented the missing regulations, resulting uncertainty and one recommendation for DOJ leadership.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "c79aa74267f38cd4e8b445afcd9e6c14056a18e1f5d5c3c122799888a73026be",
+              "origin_group": "U.S. Department of Justice Office of the Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "b4e0539167ceae1907de60431bf2914379fbaf1db98ad9ee3372ca61e78ee492",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "ddbc16ce777461df459fa64cc604e1b8fef19dbb1659126eb3ff5015708da67a",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "3bc5db648e4fd095b4ae6509692d52bbc4c2828c6fa7883061ac7c35e03b7fb3",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.290.0:NAT-2026-12-02-002:79b4ae46f068",
+      "entry_id": "NAT-2026-12-02-002",
+      "content_sha256": "79b4ae46f068991d24d6c72cb55887f049a17e49397561b2e3c9a96b982bfa93",
+      "reviewed_at": "2026-12-17T17:02:30.000000Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "19c62a6ac1595aa9e02a92a16dd61cda0da7c2da84c4a093a99ee4ab3a552519",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_hr185_override_dec17_2026",
+              "locator": "The House floor record establishes reconsideration of H.R. 185 after the veto and completion of the chamber's override vote.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "c8daf5eb8bec8309171045108dc6725e6ea726305b9fdbdfc79b2279113df102",
+              "origin_group": "Office of the Clerk, U.S. House of Representatives",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "reuters_hr185_override_dec17_2026",
+              "locator": "Reuters independently reported the 415–5 House override and the pending Senate stage.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "86b955aa75e78bf4300ac9b748a36af6a8a631cb04868c9b83919e066ae28362",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "be68150504fc159b5862c845fc5f24c383980b9a1ad62fff56c58277d3acf1eb",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently confirmed the House override tally and explained that Senate approval remains necessary for enactment.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6a3867210f0fc2733a9e63d4e1c47426dd3a7437008eba6d3c99f5f6f24ef053",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "dade018ac52948a5d7125c78e72fb862eaa34017a9db00fa49be13ab635fd877",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_hr185_veto_dec16_2026",
+              "locator": "Congressional Bill H.R. 185 Vetoed",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "d36abc5a03210aff853359b7b84ef645273f064f3e9f0ca9f5e754d6bb7a8820",
+              "origin_group": "The White House",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently confirmed the House override tally and explained that Senate approval remains necessary for enactment.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6a3867210f0fc2733a9e63d4e1c47426dd3a7437008eba6d3c99f5f6f24ef053",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "19735790a379c946ffcfcaaf4e91994206cd3417c1cb17ce76614c7b69df3bec",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_hr185_override_dec17_2026",
+              "locator": "The House floor record establishes reconsideration of H.R. 185 after the veto and completion of the chamber's override vote.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "c8daf5eb8bec8309171045108dc6725e6ea726305b9fdbdfc79b2279113df102",
+              "origin_group": "Office of the Clerk, U.S. House of Representatives",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "reuters_hr185_override_dec17_2026",
+              "locator": "Reuters independently reported the 415–5 House override and the pending Senate stage.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "86b955aa75e78bf4300ac9b748a36af6a8a631cb04868c9b83919e066ae28362",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "f0932177835b103d1372e6da8e468e41ea382266bb17f5a198e053c87f3fdcf6",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently confirmed the House override tally and explained that Senate approval remains necessary for enactment.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6a3867210f0fc2733a9e63d4e1c47426dd3a7437008eba6d3c99f5f6f24ef053",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "e8434d69f6f2fab2cfa76bac38b0d01cc2c60f5f0ed5cd27b2b92e94ad1f3dfb",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "f526234474917d975d28d1645c8d5fa6555b12768f6367a0fa825219f2b67805",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "993f6773abe66b6577a65a1f6d556801e34bfc0a3e1088eb885f3db11ac64309",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.290.0:NAT-2026-10-19-004:aa876cd696a4",
+      "entry_id": "NAT-2026-10-19-004",
+      "content_sha256": "aa876cd696a465b5bf9c9afb38b69d6ee55784cbdc03b31efb1c7ef1e1229abf",
+      "reviewed_at": "2026-12-17T17:02:30.000000Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "c363a40e01afecf99fef3683bd80d3ab23defa9e34e4e4f916f5fe2c2064bac9",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "fr_sudan_tps_termination_dec17_2026",
+              "locator": "The official notice terminates Sudan TPS effective February 16, 2027, preserves work authorization during the transition and estimates 2,018 approved beneficiaries.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6fc1ceb73a734aacac25864e35725cb816df2c49f75f1a476b35e49d525dc484",
+              "origin_group": "Federal Register",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "4a877c4df97eeb9e4462eb2a8aeb9573eeb4cdbcd7c6f88320686b278cadb65f",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "fr_sudan_tps_termination_dec17_2026",
+              "locator": "The official notice terminates Sudan TPS effective February 16, 2027, preserves work authorization during the transition and estimates 2,018 approved beneficiaries.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6fc1ceb73a734aacac25864e35725cb816df2c49f75f1a476b35e49d525dc484",
+              "origin_group": "Federal Register",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "1437415c438d82c5b1f880e6c572737866e189fdfb2fc152a29516546fd7ca93",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "fr_sudan_tps_termination_dec17_2026",
+              "locator": "The official notice terminates Sudan TPS effective February 16, 2027, preserves work authorization during the transition and estimates 2,018 approved beneficiaries.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6fc1ceb73a734aacac25864e35725cb816df2c49f75f1a476b35e49d525dc484",
+              "origin_group": "Federal Register",
+              "evidence_status": "measured"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "cfffe0414a177283e354fc961371396be4d246f54c0a01331f615633036f4e7a",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "fr_sudan_tps_termination_dec17_2026",
+              "locator": "The official notice terminates Sudan TPS effective February 16, 2027, preserves work authorization during the transition and estimates 2,018 approved beneficiaries.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6fc1ceb73a734aacac25864e35725cb816df2c49f75f1a476b35e49d525dc484",
+              "origin_group": "Federal Register",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "reuters_sudan_tps_dec16_2026",
+              "locator": "Reuters independently reported the termination notice, official estimate and continuing Sudan war and displacement.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "5f775a21a7157516c9568fd7a5583d73f8cc591e0ddbcb21f857ee7c120489bb",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "2d77394971ea7250108cc5dcab48f15d87c709f4fe56221f3c44f9226bd32381",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "federal_register_ukraine_tps_jan17",
+              "locator": "Federal Register — Extension of Ukraine Temporary Protected Status",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "b83478216c6386e3a26ac73b90cea9ddfc9ad7973de85045f38ee1600e0bbdeb",
+              "origin_group": "Department of Homeland Security / Federal Register",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "fr_sudan_tps_termination_dec17_2026",
+              "locator": "The official notice terminates Sudan TPS effective February 16, 2027, preserves work authorization during the transition and estimates 2,018 approved beneficiaries.",
+              "inspected_at": "2026-12-17T17:02:30.000000Z",
+              "document_sha256": "6fc1ceb73a734aacac25864e35725cb816df2c49f75f1a476b35e49d525dc484",
+              "origin_group": "Federal Register",
+              "evidence_status": "announced"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "74d33a893b3c20c64e3bd6746ab705d6aedad937bc231a9578e9997fe6ac173c",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "63dd510791e196858e882cb468e65d25cfa5e388846e708ad824e6c82e1b58ce",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "6941a776ba83fea9acc95e7dacce938a0746772db3a55aee2749ab11601d611f",
           "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
         }
       ],
