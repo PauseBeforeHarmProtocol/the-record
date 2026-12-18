@@ -1,47 +1,39 @@
 {
-  "version": "10.290.0",
+  "version": "10.291.0",
   "run_changes": {
-    "added_entry_ids": [
-      "NAT-2026-12-17-001",
-      "NAT-2026-12-17-002"
-    ],
+    "added_entry_ids": [],
     "refreshed_entry_ids": [
       "NAT-2026-12-02-002",
-      "NAT-2026-10-19-004"
+      "NAT-2026-12-02-003"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-17T05:11:13.940708Z",
-    "through_utc": "2026-12-17T17:27:30.000000Z",
+    "from_utc": "2026-12-17T17:27:30.000000Z",
+    "through_utc": "2026-12-18T05:20:26.893549Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through final bounded noon source review. Two evidence-complete records added and two same-event records materially refreshed; the Senate farm-bill cloture vote was recorded as a withheld procedural stage, and proposed, preliminary and pending stages remain bounded."
+    "note": "Exact prior accepted boundary through final bounded midnight source review. Two same-event records materially refreshed; planned, preliminary, unconfirmed and pending stages remain withheld without padding."
   },
-  "release_iso": "2026-12-17",
-  "release_human": "December 17, 2026",
-  "checked_at": "2026-12-17 12:27 PM EST",
-  "previous_version": "10.289.0",
-  "previous_checked_at": "2026-12-17 12:11 AM EST",
-  "window_started_at": "2026-12-17T05:11:13.940708Z",
-  "window_ended_at": "2026-12-17T17:27:30.000000Z",
-  "week_start": "2026-12-11",
-  "week_end": "2026-12-17",
-  "week_label": "December 11–17, 2026",
+  "release_iso": "2026-12-18",
+  "release_human": "December 18, 2026",
+  "checked_at": "2026-12-18 12:20 AM EST",
+  "previous_version": "10.290.0",
+  "previous_checked_at": "2026-12-17 12:27 PM EST",
+  "window_started_at": "2026-12-17T17:27:30.000000Z",
+  "window_ended_at": "2026-12-18T05:20:26.893549Z",
+  "week_start": "2026-12-12",
+  "week_end": "2026-12-18",
+  "week_label": "December 12–18, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-12-17-001",
-    "NAT-2026-12-17-002",
     "NAT-2026-12-02-002",
-    "NAT-2026-10-19-004"
+    "NAT-2026-12-02-003"
   ],
-  "added_entry_ids": [
-    "NAT-2026-12-17-001",
-    "NAT-2026-12-17-002"
-  ],
+  "added_entry_ids": [],
   "refreshed_entry_ids": [
     "NAT-2026-12-02-002",
-    "NAT-2026-10-19-004"
+    "NAT-2026-12-02-003"
   ],
   "dedupe_resolutions": [
     {
@@ -1698,7 +1690,7 @@
       "entry_id": "NAT-2026-12-02-002",
       "target_id": "NAT-2026-12-02-002",
       "decision": "same_event_update",
-      "notes": "Presentment, veto and the House override are lifecycle stages of the same H.R. 185 event; the stable record was refreshed and Senate action, enactment, release and compliance remain separately unproved."
+      "notes": "Congressional passage, presentment, veto and both override votes are lifecycle stages of the same H.R. 185 event. The stable record was refreshed to enacted-by-override status without inferring release, compliance or a court ruling."
     },
     {
       "entry_id": "NAT-2026-12-03-002",
@@ -1909,6 +1901,12 @@
       "target_id": "NAT-2026-12-17-002",
       "decision": "false_positive",
       "notes": "The inspector-general finding concerns missing FBI contractor/grantee whistleblower regulations, distinct from prior case-specific retaliation or general whistleblower-rule records."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-003",
+      "target_id": "NAT-2026-12-02-003",
+      "decision": "same_event_update",
+      "notes": "The December 17 clarification and reconsideration denial advances the same First Circuit appeal and declaratory-judgment event recorded on December 2; the stable ID was refreshed rather than duplicated."
     }
   ],
   "rejected_candidates": [
@@ -1928,15 +1926,8 @@
       ]
     },
     {
-      "title": "First Circuit No. 26-2210",
-      "reason": "No later authoritative procedural development beyond the existing December 2 order was located.",
-      "source_urls": [
-        "https://www.ca1.uscourts.gov/opn/aci?OPINNUM=26-2210"
-      ]
-    },
-    {
       "title": "H.R. 11270 Farm Bill Senate procedure",
-      "reason": "The Senate invoked cloture 92–7, clearing a final procedural hurdle, but had not voted on passage by the cutoff; the existing House-passage record remains accurate and no provision was enacted or implemented.",
+      "reason": "The Senate invoked cloture 92–7, but no authoritative passage or presidential disposition was located by cutoff; no provision was enacted or implemented.",
       "source_urls": [
         "https://www.reuters.com/world/us/us-senate-clears-final-hurdle-before-moving-farm-bill-passage-vote-2026-12-17/",
         "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
@@ -1944,9 +1935,23 @@
     },
     {
       "title": "S. 1353 Section 702 extension Senate procedure",
-      "reason": "The Senate had not passed the House amendment by the cutoff; cloture filing alone does not extend the authority.",
+      "reason": "Cloture was filed, but the Senate had not passed the House amendment and Section 702 was not extended by the cutoff.",
       "source_urls": [
         "https://www.senate.gov/legislative/cloture/119.htm"
+      ]
+    },
+    {
+      "title": "State Department systems reported offline",
+      "reason": "An internal-memo report did not establish severity, cause, duration or public consequence and lacked a second independent confirmation.",
+      "source_urls": [
+        "https://www.reuters.com/world/us/state-department-systems-go-offline-us-embassies-globally-memo-says-2026-12-17/"
+      ]
+    },
+    {
+      "title": "Reported ICE Christmas enforcement plan in Texas",
+      "reason": "The plan rested on unnamed sources, DHS did not confirm it, implementation was not established and no second independent outlet was located.",
+      "source_urls": [
+        "https://www.reuters.com/world/us/ice-plans-christmas-immigration-enforcement-surge-texas-sources-say-2026-12-17/"
       ]
     },
     {
@@ -1962,11 +1967,11 @@
     },
     {
       "title": "External archive discovery leads",
-      "reason": "All four project pages were checked. The Trump Archive edge displayed a lower count than the prior accepted measurement, so the durable metric was retained pending reconciliation; unlike units were not summed and zero items entered the canonical archive.",
+      "reason": "All four registered project pages were checked. Scope, hydration or edge mismatches prevented durable metric changes; unlike units were not summed and zero items entered the canonical archive.",
       "source_urls": [
-        "https://trump-archive.com/archive",
+        "https://trump-archive.com/",
         "https://www.undotrump.com/",
-        "https://immpolicytracking.org/policies/",
+        "https://immpolicytracking.org/",
         "https://record47.org/"
       ]
     }
@@ -1974,13 +1979,13 @@
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-17T17:02:30.000000Z",
-    "checked_at_eastern": "2026-12-17 12:02 PM EST",
+    "checked_at_utc": "2026-12-18T05:20:26.893549Z",
+    "checked_at_eastern": "2026-12-18 12:20 AM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected live; metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Trump TV retained stream A4gNgHfZ-v4. The dated library's newest visible items remained the Dec. 16 Andrea Bocelli ceremonial performance and China greeting. Only metadata was inspected; no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
+    "summary": "Trump TV retained stream A4gNgHfZ-v4. The dated library's newest accessible items remained the December 16 Andrea Bocelli performance and China greeting, and the newest president-remarks listing remained December 14. Only metadata was inspected; no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -1999,8 +2004,8 @@
         "posted_date": "2026-12-16",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-17T17:02:30.000000Z",
-        "observed_at_eastern": "2026-12-17 12:02 PM EST",
+        "observed_at": "2026-12-18T05:20:26.893549Z",
+        "observed_at_eastern": "2026-12-18 12:20 AM EST",
         "format": "ceremonial performance metadata",
         "inspection": "Metadata only; ceremonial performance, no distinct qualifying action."
       },
@@ -2010,10 +2015,10 @@
         "posted_date": "2026-12-16",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-17T17:02:30.000000Z",
-        "observed_at_eastern": "2026-12-17 12:02 PM EST",
+        "observed_at": "2026-12-18T05:20:26.893549Z",
+        "observed_at_eastern": "2026-12-18 12:20 AM EST",
         "format": "ceremonial clip metadata",
-        "inspection": "Metadata only; library listing and detail-page date conflicted, so original event date remains unknown."
+        "inspection": "Metadata only; repeated library item, no distinct qualifying action."
       }
     ],
     "inspected_items": [
@@ -2030,7 +2035,7 @@
         "duration": "00:51",
         "event_date": null,
         "format": "ceremonial clip metadata",
-        "review_result": "Metadata only; listing and detail-page date conflicted, no distinct qualifying action.",
+        "review_result": "Metadata only; repeated library item, no distinct qualifying action.",
         "title": "President Trump Greets the President of the People's Republic of China",
         "url": "https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-peoples-republic-of-china/",
         "video_id": null
@@ -2043,8 +2048,8 @@
     "new_media_reviewed": 0,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-17T16:57:00.783131Z",
-    "checked_at_eastern": "2026-12-17 11:57:00 AM EST",
+    "checked_at_utc": "2026-12-18T05:08:18.365602Z",
+    "checked_at_eastern": "2026-12-18 12:08:18 AM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
     "counts": {},
@@ -2060,9 +2065,9 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-17 12:02 PM EST",
-    "checked_at_utc": "2026-12-17T17:02:30.000000Z",
-    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive displayed 16,580 total items and 13,745 Truth Social posts—five below the prior accepted edge—while speeches/transcripts remained 2,151, so durable measurements were retained pending reconciliation. UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868. Record47 visible feature counts still conflicted with durable measurements. Unlike units were not summed and zero external items entered the canonical archive.",
+    "checked_at": "2026-12-18 12:20 AM EST",
+    "checked_at_utc": "2026-12-18T05:20:26.893549Z",
+    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive exposed current items but scope and hydration counters conflicted with durable measurements; UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868; Record47 visible feature counts remained scope-inconsistent with durable measurements. Unlike units were not summed and zero external items entered the canonical archive.",
     "updated_archives": [],
     "unchanged_archives": [
       "undotrump",
@@ -2075,13 +2080,13 @@
       "record47"
     ]
   },
-  "editorial_notes": "Published the partial court stay of core BIA appeal changes and DOJ inspector-general finding on missing FBI-contractor whistleblower regulations, and materially refreshed the stable H.R. 185 and Sudan TPS records. The Senate's 92–7 farm-bill cloture vote was preserved as a withheld procedural stage because passage and presidential action remained pending. Evidence states remain House-overridden with Senate action pending, partly postponed, formally scheduled for future termination, or reported as an oversight gap—not enactment, a final merits judgment, an already effective TPS end, or completed corrective action.",
+  "editorial_notes": "Materially refreshed the stable H.R. 185 record after the Senate completed the veto override and the stable First Circuit No. 26-2210 record after denial of clarification and reconsideration. No separate event count was created. Evidence states remain enacted by override or subject to an unresolved merits appeal; file release, compliance, a filed constitutional challenge, grant-specific payment and final appellate merits were not inferred.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-17T17:02:30.000000Z",
+    "checked_at_utc": "2026-12-18T05:20:26.893549Z",
     "result": "no_material_change",
     "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed."
   },

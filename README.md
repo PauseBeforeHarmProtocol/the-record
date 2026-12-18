@@ -26,7 +26,7 @@ The Record pairs a concise, source-bound editorial front page with a full search
 <!-- GENERATED_ARCHIVE_METRICS_START -->
 ## Generated Scope and Quality Snapshot
 
-Generated deterministically from canonical JSON for maintenance release **10.290.0**. Editorial news currentness was checked **2026-12-17 12:27 PM EST**; QA inputs were updated **2026-12-17T17:02:30.000000Z**.
+Generated deterministically from canonical JSON for maintenance release **10.291.0**. Editorial news currentness was checked **2026-12-18 12:20 AM EST**; QA inputs were updated **2026-12-18T05:20:26.893549Z**.
 
 | Measure | Exact count |
 |---|---:|
@@ -35,8 +35,8 @@ Generated deterministically from canonical JSON for maintenance release **10.290
 | Superseded duplicate tombstones (excluded from totals/search) | 11 |
 | Current national entries bridged into the archive | 641 |
 | Full archive entries rendered at runtime | 5,372 |
-| Attached source references at runtime | 8,992 |
-| Distinct stored source URLs at runtime | 7,581 |
+| Attached source references at runtime | 8,995 |
+| Distinct stored source URLs at runtime | 7,584 |
 | Current entries with Maybe / Therefore | 645 |
 | Current entries awaiting Maybe / Therefore | 0 |
 | Current entries explicitly reviewed or corrected | 645 |

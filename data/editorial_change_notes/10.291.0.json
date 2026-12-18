@@ -1,0 +1,60 @@
+{
+  "version": "10.291.0",
+  "checked_at_utc": "2026-12-18T05:20:26.893549Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-02-002",
+      "kind": "material_refresh",
+      "summary": "The Senate voted 98–1 after the House's 415–5 vote, completing the constitutional override; the law is enacted, but no new file release, compliance result or court ruling on the administration's objections is established."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-003",
+      "kind": "material_refresh",
+      "summary": "The court denied the government's clarification and reconsideration motion, said the declaratory judgment must be followed and kept the merits appeal pending on an expedited track."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "senate_hr185_override_dec17_2026",
+      "normalized_summary": "The official Senate roll call records a 98–1 vote to override the President's veto of H.R. 185, completing the two-chamber constitutional override.",
+      "sha256": "ec401feef6de112c1d2cf04f2c1998d40d6254809034d05ee037ca2bc8423765"
+    },
+    {
+      "source_id": "reuters_hr185_override_dec17_2026",
+      "normalized_summary": "Reuters independently reported the completed House and Senate override votes and the Justice Department's stated possibility of a constitutional challenge.",
+      "sha256": "b74787e6d76391a1a1711203adcda64b2da26dd8637bff13b581784f316d5e1c"
+    },
+    {
+      "source_id": "ap_hr185_override_dec17_2026",
+      "normalized_summary": "AP independently reported that H.R. 185 became law after the 415–5 House and 98–1 Senate override votes and bounded the law's mechanisms and pending implementation.",
+      "sha256": "38aaa8b6562be3a32519ec330792100aa3255dce3da4d1e8dc8287488f8a9d92"
+    },
+    {
+      "source_id": "wh_epstein_victims_bill_dec17_2026",
+      "normalized_summary": "The White House announced the administration's Epstein Victims Bill of Rights counterproposal and restated its privacy, constitutional and operational objections to H.R. 185.",
+      "sha256": "c2003ecfa539dd9e0ab9d7e45fda5950e2943b5a8f094f61b6b6fcb293bf7277"
+    },
+    {
+      "source_id": "ca1_omb_reconsideration_dec17_2026",
+      "normalized_summary": "The First Circuit denied clarification and reconsideration, required adherence to the declaratory judgment and kept the merits appeal pending.",
+      "sha256": "409ab84ef9c07d37f96b5153c85a063b550dc7dce6a9d1f42f5f611f82b807a6"
+    },
+    {
+      "source_id": "dec3_backfill_court02",
+      "normalized_summary": "The First Circuit's December 2 order denied a stay of the declaratory judgment while reserving the merits and rejecting the government's irreparable-harm showing.",
+      "sha256": "82b5c40a52ff2baf33c546b1f0d0bf05bdc571861ceb01f41ba357fbb43a65ec"
+    }
+  ],
+  "engineering_changes": [
+    {
+      "summary": "Advanced the SHA-pinned Pages external-artifact cutoff through December 16 aggregates, preserving the exact files at accepted source commit f0a303de47d68b54578e620ba43e6943e477ab4d while keeping staged source below the locked deployment limit.",
+      "paths": [
+        "scripts/build_pages_external_artifacts.py",
+        "data/pages_external_artifacts.json",
+        "downloads/history/index.html",
+        "_config.yml"
+      ]
+    }
+  ],
+  "scope": "Bounded midnight national maintenance from the exact prior accepted boundary; two same-event records materially refreshed without padding."
+}
