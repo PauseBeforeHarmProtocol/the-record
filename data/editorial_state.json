@@ -13105,6 +13105,30 @@
       "provenance_path": "data/editorial_change_notes/10.290.0.json",
       "provenance_sha256": "0a6cc9f097e0a233e6c152328f17f41e6a1fbf3c265b0588b8bff80180bf5978",
       "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
+    },
+    {
+      "change_id": "10.291.0:NAT-2026-12-02-002:material_refresh",
+      "entry_id": "NAT-2026-12-02-002",
+      "as_of_utc": "2026-12-18T05:20:26.893549Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.291.0",
+      "summary": "The Senate voted 98–1 after the House's 415–5 vote, completing the constitutional override; the law is enacted, but no new file release, compliance result or court ruling on the administration's objections is established.",
+      "provenance_path": "data/editorial_change_notes/10.291.0.json",
+      "provenance_sha256": "f0c3da6bf1b8a9c3b4285548b007be45f6bd3f0d3caf6103d2a1b2ff2ecbffb7",
+      "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
+    },
+    {
+      "change_id": "10.291.0:NAT-2026-12-02-003:material_refresh",
+      "entry_id": "NAT-2026-12-02-003",
+      "as_of_utc": "2026-12-18T05:20:26.893549Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.291.0",
+      "summary": "The court denied the government's clarification and reconsideration motion, said the declaratory judgment must be followed and kept the merits appeal pending on an expedited track.",
+      "provenance_path": "data/editorial_change_notes/10.291.0.json",
+      "provenance_sha256": "f0c3da6bf1b8a9c3b4285548b007be45f6bd3f0d3caf6103d2a1b2ff2ecbffb7",
+      "note": "Materially refreshed in the stable canonical record after same-event deduplication and claim-level review."
     }
   ],
   "reviews": [
@@ -198542,6 +198566,283 @@
         {
           "field": "maybe_therefore",
           "text_sha256": "6941a776ba83fea9acc95e7dacce938a0746772db3a55aee2749ab11601d611f",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.291.0:NAT-2026-12-02-002:4b55217e17be",
+      "entry_id": "NAT-2026-12-02-002",
+      "content_sha256": "4b55217e17be78494f908fc78ad6c8a60b6b0af2b93a77d339bdda1b535bc28e",
+      "reviewed_at": "2026-12-18T05:20:26.893549Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "e5af9fb0937c6affdfb5abab63e2be36b2781739d18a174e14acb0b6e619fcb5",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_hr185_override_dec17_2026",
+              "locator": "The official Senate roll call records a 98–1 vote to override the President's veto of H.R. 185, completing the two-chamber constitutional override.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "ec401feef6de112c1d2cf04f2c1998d40d6254809034d05ee037ca2bc8423765",
+              "origin_group": "U.S. Senate",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently reported that H.R. 185 became law after the 415–5 House and 98–1 Senate override votes and bounded the law's mechanisms and pending implementation.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "38aaa8b6562be3a32519ec330792100aa3255dce3da4d1e8dc8287488f8a9d92",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "ee857fa22dea32fced94e326e92a1864bae96c12c3a67f0617fd511b45027a30",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_hr185_override_dec17_2026",
+              "locator": "The official Senate roll call records a 98–1 vote to override the President's veto of H.R. 185, completing the two-chamber constitutional override.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "ec401feef6de112c1d2cf04f2c1998d40d6254809034d05ee037ca2bc8423765",
+              "origin_group": "U.S. Senate",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently reported that H.R. 185 became law after the 415–5 House and 98–1 Senate override votes and bounded the law's mechanisms and pending implementation.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "38aaa8b6562be3a32519ec330792100aa3255dce3da4d1e8dc8287488f8a9d92",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "31369e9fb9b1046d132bdd59ff602f1659e22b08f8d7d75cf206f8c9f3d392c0",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently reported that H.R. 185 became law after the 415–5 House and 98–1 Senate override votes and bounded the law's mechanisms and pending implementation.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "38aaa8b6562be3a32519ec330792100aa3255dce3da4d1e8dc8287488f8a9d92",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "d3e4617bfdebdb929b2a9227ae469a0084ce54b76144bb40943084ba85b53714",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_hr185_override_dec17_2026",
+              "locator": "Reuters independently reported the completed House and Senate override votes and the Justice Department's stated possibility of a constitutional challenge.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "b74787e6d76391a1a1711203adcda64b2da26dd8637bff13b581784f316d5e1c",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently reported that H.R. 185 became law after the 415–5 House and 98–1 Senate override votes and bounded the law's mechanisms and pending implementation.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "38aaa8b6562be3a32519ec330792100aa3255dce3da4d1e8dc8287488f8a9d92",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "1b2b99551b593d04ed33b718d697263e8225cdbae52505df10fa33f9975c6a3b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_epstein_victims_bill_dec17_2026",
+              "locator": "The White House announced the administration's Epstein Victims Bill of Rights counterproposal and restated its privacy, constitutional and operational objections to H.R. 185.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "c2003ecfa539dd9e0ab9d7e45fda5950e2943b5a8f094f61b6b6fcb293bf7277",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "03b016fc3596ab623258b53ceb54cfd459b8a0646c59e1f346ab349cd4cb5c6c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_hr185_override_dec17_2026",
+              "locator": "The official Senate roll call records a 98–1 vote to override the President's veto of H.R. 185, completing the two-chamber constitutional override.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "ec401feef6de112c1d2cf04f2c1998d40d6254809034d05ee037ca2bc8423765",
+              "origin_group": "U.S. Senate",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "ap_hr185_override_dec17_2026",
+              "locator": "AP independently reported that H.R. 185 became law after the 415–5 House and 98–1 Senate override votes and bounded the law's mechanisms and pending implementation.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "38aaa8b6562be3a32519ec330792100aa3255dce3da4d1e8dc8287488f8a9d92",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "9114cfc923a93c84db81e1cea58b3f251d9b02a72ff1a6db3d6736d96a622f7c",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "4611a24a8ac981737d2e8d2efc066c6afb1a8b1f9a0fa9cb9f0f49f64adefbbd",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "41e0306a5f57cde17d81d1e10dc9c529c1769f7a6883610c6783c08be35eb4b9",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Later implementation, adjudication or measured outcomes may require a same-event material refresh."
+      ]
+    },
+    {
+      "review_id": "10.291.0:NAT-2026-12-02-003:d647ccda5675",
+      "entry_id": "NAT-2026-12-02-003",
+      "content_sha256": "d647ccda5675c2a968c7186107dfae7822d1bbd6632a1fcf10606391fb5a89f0",
+      "reviewed_at": "2026-12-18T05:20:26.893549Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "a27316390db3c54a2ba3236020e3bad215708673d27cf9823d7d8d615a3ec103",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ca1_omb_reconsideration_dec17_2026",
+              "locator": "The First Circuit denied clarification and reconsideration, required adherence to the declaratory judgment and kept the merits appeal pending.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "409ab84ef9c07d37f96b5153c85a063b550dc7dce6a9d1f42f5f611f82b807a6",
+              "origin_group": "U.S. Court of Appeals for the First Circuit",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "353e8eb88f9954d69387076613af5e0d52f7cfe5beaca7cd814df3d70a9ab667",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ca1_omb_reconsideration_dec17_2026",
+              "locator": "The First Circuit denied clarification and reconsideration, required adherence to the declaratory judgment and kept the merits appeal pending.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "409ab84ef9c07d37f96b5153c85a063b550dc7dce6a9d1f42f5f611f82b807a6",
+              "origin_group": "U.S. Court of Appeals for the First Circuit",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "dec3_backfill_court02",
+              "locator": "The First Circuit's December 2 order denied a stay of the declaratory judgment while reserving the merits and rejecting the government's irreparable-harm showing.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "82b5c40a52ff2baf33c546b1f0d0bf05bdc571861ceb01f41ba357fbb43a65ec",
+              "origin_group": "U.S. Court of Appeals for the First Circuit",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "13961511baa4b7e09346e406efade26ff9ce44ba0d8c9f315197fc9980c989c8",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ca1_omb_reconsideration_dec17_2026",
+              "locator": "The First Circuit denied clarification and reconsideration, required adherence to the declaratory judgment and kept the merits appeal pending.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "409ab84ef9c07d37f96b5153c85a063b550dc7dce6a9d1f42f5f611f82b807a6",
+              "origin_group": "U.S. Court of Appeals for the First Circuit",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "7ca16353228019f087476fd1ca8501be05066216af3da9d1e461975b43d85634",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ca1_omb_reconsideration_dec17_2026",
+              "locator": "The First Circuit denied clarification and reconsideration, required adherence to the declaratory judgment and kept the merits appeal pending.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "409ab84ef9c07d37f96b5153c85a063b550dc7dce6a9d1f42f5f611f82b807a6",
+              "origin_group": "U.S. Court of Appeals for the First Circuit",
+              "evidence_status": "ordered"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "af7e402143ac0a5c5261dcc3e6527a8a557c60043145280d41858e645cb41489",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ca1_omb_reconsideration_dec17_2026",
+              "locator": "The First Circuit denied clarification and reconsideration, required adherence to the declaratory judgment and kept the merits appeal pending.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "409ab84ef9c07d37f96b5153c85a063b550dc7dce6a9d1f42f5f611f82b807a6",
+              "origin_group": "U.S. Court of Appeals for the First Circuit",
+              "evidence_status": "ordered"
+            },
+            {
+              "source_id": "dec3_backfill_court02",
+              "locator": "The First Circuit's December 2 order denied a stay of the declaratory judgment while reserving the merits and rejecting the government's irreparable-harm showing.",
+              "inspected_at": "2026-12-18T05:20:26.893549Z",
+              "document_sha256": "82b5c40a52ff2baf33c546b1f0d0bf05bdc571861ceb01f41ba357fbb43a65ec",
+              "origin_group": "U.S. Court of Appeals for the First Circuit",
+              "evidence_status": "ordered"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "a6c808f7d2a349ecc5f31d944e58a8f3d602954d14f0462ea69baf898fb5f550",
+          "review_note": "Separately reviewed to distinguish direct legal effect from possible downstream consequence."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "57dd6ebac0dfa761f8e66a443f7d8bc68f68be4702f0eee262850cffda84972b",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration explanation and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "86a8f0b1293b3769dda9a7be8d1ccd7369bc4771dca8740d4cd6a542a2813add",
           "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
         }
       ],
