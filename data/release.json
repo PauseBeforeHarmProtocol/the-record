@@ -1,39 +1,47 @@
 {
-  "version": "10.291.0",
+  "version": "10.292.0",
   "run_changes": {
-    "added_entry_ids": [],
+    "added_entry_ids": [
+      "NAT-2026-12-18-001",
+      "NAT-2026-12-18-002",
+      "NAT-2026-12-18-003"
+    ],
     "refreshed_entry_ids": [
-      "NAT-2026-12-02-002",
-      "NAT-2026-12-02-003"
+      "NAT-2026-12-11-003"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-17T17:27:30.000000Z",
-    "through_utc": "2026-12-18T05:20:26.893549Z",
+    "from_utc": "2026-12-18T05:20:26.893549Z",
+    "through_utc": "2026-12-18T17:10:47.189455Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through final bounded midnight source review. Two same-event records materially refreshed; planned, preliminary, unconfirmed and pending stages remain withheld without padding."
+    "note": "Exact prior accepted boundary through final bounded noon source review. Three new formal regulatory actions and one same-event congressional-stage refresh passed the threshold; procedural notices, unconfirmed reports and pending stages remain withheld without padding."
   },
   "release_iso": "2026-12-18",
   "release_human": "December 18, 2026",
-  "checked_at": "2026-12-18 12:20 AM EST",
-  "previous_version": "10.290.0",
-  "previous_checked_at": "2026-12-17 12:27 PM EST",
-  "window_started_at": "2026-12-17T17:27:30.000000Z",
-  "window_ended_at": "2026-12-18T05:20:26.893549Z",
+  "checked_at": "2026-12-18 12:10 PM EST",
+  "previous_version": "10.291.0",
+  "previous_checked_at": "2026-12-18 12:20 AM EST",
+  "window_started_at": "2026-12-18T05:20:26.893549Z",
+  "window_ended_at": "2026-12-18T17:10:47.189455Z",
   "week_start": "2026-12-12",
   "week_end": "2026-12-18",
   "week_label": "December 12–18, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-12-02-002",
-    "NAT-2026-12-02-003"
+    "NAT-2026-12-11-003",
+    "NAT-2026-12-18-001",
+    "NAT-2026-12-18-002",
+    "NAT-2026-12-18-003"
   ],
-  "added_entry_ids": [],
+  "added_entry_ids": [
+    "NAT-2026-12-18-001",
+    "NAT-2026-12-18-002",
+    "NAT-2026-12-18-003"
+  ],
   "refreshed_entry_ids": [
-    "NAT-2026-12-02-002",
-    "NAT-2026-12-02-003"
+    "NAT-2026-12-11-003"
   ],
   "dedupe_resolutions": [
     {
@@ -1907,14 +1915,47 @@
       "target_id": "NAT-2026-12-02-003",
       "decision": "same_event_update",
       "notes": "The December 17 clarification and reconsideration denial advances the same First Circuit appeal and declaratory-judgment event recorded on December 2; the stable ID was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-003",
+      "target_id": "NAT-2026-12-11-003",
+      "decision": "same_event_update",
+      "notes": "The 88–9 Senate passage advances the existing H.R. 11270 farm-bill event from House passage to cleared Congress. The stable ID was refreshed; presidential disposition, enactment and implementation remain pending."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-001",
+      "target_id": "NAT-2026-09-18-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both records revise ITAR, but the September rule concerns Category XX uncrewed underwater vehicles while the December coordinated rules concern Categories IV and XV space items, companion Commerce controls and civil-space license exceptions."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-002",
+      "target_id": "NAT-2026-09-08-002",
+      "decision": "false_positive",
+      "notes": "The September proposal concerns unlicensed Wi-Fi, Bluetooth and other Part 15 devices. FCC 26-71 separately concerns licensed terrestrial spectrum, Supplemental Coverage from Space bands and coexistence and licensing rules."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-003",
+      "target_id": "NAT-2026-10-09-005",
+      "decision": "false_positive",
+      "notes": "The GSA rule governs disposition of government-owned operable excess or surplus firearms. The October ATF record concerns NFA enforcement treatment for privately held silencers and short-barreled firearms under a different authority and event."
     }
   ],
   "rejected_candidates": [
     {
-      "title": "Truth Social validated fallback",
-      "reason": "No validated fallback post was newer than the prior snapshot; the newest remained December 10 at 2:12:15 PM EST.",
+      "title": "Truth Social fallback lag and link-share leads",
+      "reason": "The validated CNN fallback remained at December 10. Registered-archive discovery exposed newer official status URLs, including a December 18 post at 7:10:20 AM EST; the five newest link shares reviewed did not independently establish a qualifying government action.",
       "source_urls": [
-        "https://truthsocial.com/@realDonaldTrump/117763600257404139"
+        "https://truthsocial.com/@realDonaldTrump/117807239709781012",
+        "https://trump-archive.com/date/2026-12-18"
+      ]
+    },
+    {
+      "title": "S. 1353 Section 702 extension Senate procedure",
+      "reason": "The Senate had not passed the House amendment by cutoff; cloture and floor scheduling do not extend Section 702 or complete presidential disposition.",
+      "source_urls": [
+        "https://www.senate.gov/legislative/cloture/119.htm",
+        "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
       ]
     },
     {
@@ -1926,23 +1967,8 @@
       ]
     },
     {
-      "title": "H.R. 11270 Farm Bill Senate procedure",
-      "reason": "The Senate invoked cloture 92–7, but no authoritative passage or presidential disposition was located by cutoff; no provision was enacted or implemented.",
-      "source_urls": [
-        "https://www.reuters.com/world/us/us-senate-clears-final-hurdle-before-moving-farm-bill-passage-vote-2026-12-17/",
-        "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
-      ]
-    },
-    {
-      "title": "S. 1353 Section 702 extension Senate procedure",
-      "reason": "Cloture was filed, but the Senate had not passed the House amendment and Section 702 was not extended by the cutoff.",
-      "source_urls": [
-        "https://www.senate.gov/legislative/cloture/119.htm"
-      ]
-    },
-    {
       "title": "State Department systems reported offline",
-      "reason": "An internal-memo report did not establish severity, cause, duration or public consequence and lacked a second independent confirmation.",
+      "reason": "The report rested on an internal memo; severity, cause, duration and public consequence remained unestablished and no second independent confirmation was located.",
       "source_urls": [
         "https://www.reuters.com/world/us/state-department-systems-go-offline-us-embassies-globally-memo-says-2026-12-17/"
       ]
@@ -1952,6 +1978,14 @@
       "reason": "The plan rested on unnamed sources, DHS did not confirm it, implementation was not established and no second independent outlet was located.",
       "source_urls": [
         "https://www.reuters.com/world/us/ice-plans-christmas-immigration-enforcement-surge-texas-sources-say-2026-12-17/"
+      ]
+    },
+    {
+      "title": "Federal Register procedural extensions",
+      "reason": "The child-nutrition and pipeline-safety filings only extended comment periods or advisory-meeting comment windows and did not materially change the underlying proposals.",
+      "source_urls": [
+        "https://public-inspection.federalregister.gov/2026-25892.pdf",
+        "https://public-inspection.federalregister.gov/2026-25869.pdf"
       ]
     },
     {
@@ -1979,8 +2013,8 @@
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-18T05:20:26.893549Z",
-    "checked_at_eastern": "2026-12-18 12:20 AM EST",
+    "checked_at_utc": "2026-12-18T17:10:47.189455Z",
+    "checked_at_eastern": "2026-12-18 12:10 PM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected live; metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
@@ -2004,8 +2038,8 @@
         "posted_date": "2026-12-16",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-18T05:20:26.893549Z",
-        "observed_at_eastern": "2026-12-18 12:20 AM EST",
+        "observed_at": "2026-12-18T17:10:47.189455Z",
+        "observed_at_eastern": "2026-12-18 12:10 PM EST",
         "format": "ceremonial performance metadata",
         "inspection": "Metadata only; ceremonial performance, no distinct qualifying action."
       },
@@ -2015,8 +2049,8 @@
         "posted_date": "2026-12-16",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-18T05:20:26.893549Z",
-        "observed_at_eastern": "2026-12-18 12:20 AM EST",
+        "observed_at": "2026-12-18T17:10:47.189455Z",
+        "observed_at_eastern": "2026-12-18 12:10 PM EST",
         "format": "ceremonial clip metadata",
         "inspection": "Metadata only; repeated library item, no distinct qualifying action."
       }
@@ -2048,12 +2082,16 @@
     "new_media_reviewed": 0,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-18T05:08:18.365602Z",
-    "checked_at_eastern": "2026-12-18 12:08:18 AM EST",
+    "checked_at_utc": "2026-12-18T17:04:27.831265Z",
+    "checked_at_eastern": "2026-12-18 12:04:27 PM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
+    "latest_observed_official_post_id": "117807239709781012",
+    "latest_observed_official_post_at_utc": "2026-12-18T12:10:20.766Z",
+    "latest_observed_official_post_at_eastern": "2026-12-18 7:10:20 AM EST",
+    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117807239709781012",
     "counts": {},
-    "note": "The validated fallback refreshed at the start of the run and contained no post newer than the prior accepted snapshot. The newest remained the December 10 post at 2:12:15 PM EST. Posts were treated only as publication evidence and research leads."
+    "note": "The validated CNN fallback refreshed at the start of the run and contained no post newer than the prior accepted snapshot; its newest retained item remained December 10 at 2:12:15 PM EST. Registered-archive discovery exposed newer official Truth Social status URLs. The newest observed official post ID decodes to December 18 at 7:10:20 AM EST; the five newest posts reviewed were link shares and no qualifying new canonical item was located. Posts were treated only as publication evidence and research leads."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -2065,9 +2103,9 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-18 12:20 AM EST",
-    "checked_at_utc": "2026-12-18T05:20:26.893549Z",
-    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive exposed current items but scope and hydration counters conflicted with durable measurements; UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868; Record47 visible feature counts remained scope-inconsistent with durable measurements. Unlike units were not summed and zero external items entered the canonical archive.",
+    "checked_at": "2026-12-18 12:10 PM EST",
+    "checked_at_utc": "2026-12-18T17:10:47.189455Z",
+    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive exposed current official Truth Social status links but its hydration counters remained inconsistent with durable measurements; UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868; Record47 visible feature counts remained scope-inconsistent with durable measurements. Unlike units were not summed and zero external items entered the canonical archive.",
     "updated_archives": [],
     "unchanged_archives": [
       "undotrump",
@@ -2080,15 +2118,15 @@
       "record47"
     ]
   },
-  "editorial_notes": "Materially refreshed the stable H.R. 185 record after the Senate completed the veto override and the stable First Circuit No. 26-2210 record after denial of clarification and reconsideration. No separate event count was created. Evidence states remain enacted by override or subject to an unresolved merits appeal; file release, compliance, a filed constitutional challenge, grant-specific payment and final appellate merits were not inferred.",
+  "editorial_notes": "Added three evidence-bounded regulatory records for coordinated space export controls, the FCC's licensed-spectrum direct-to-device proposal and GSA's final federal-firearms disposition rule. Materially refreshed the stable H.R. 11270 record after 88–9 Senate passage rather than creating a duplicate. Future effective dates, presidential disposition, licensing, sales, implementation and measured outcomes remain pending and were not inferred.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-18T05:20:26.893549Z",
+    "checked_at_utc": "2026-12-18T17:10:47.189455Z",
     "result": "no_material_change",
-    "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed."
+    "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded noon run, so no legacy prose or stable ID was changed."
   },
   "artifact_mode": "full",
   "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3 and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",
