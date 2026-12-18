@@ -1,0 +1,77 @@
+{
+  "version": "10.292.0",
+  "checked_at_utc": "2026-12-18T17:10:47.189455Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-11-003",
+      "kind": "material_refresh",
+      "summary": "The Senate passed H.R. 11270 by 88–9, advancing the stable farm-bill event from House passage to cleared Congress while presidential disposition and implementation remain pending."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-001",
+      "kind": "added",
+      "summary": "State and Commerce issued coordinated interim final rules that redraw space-export controls and add license exceptions, principally effective June 1, 2027."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-002",
+      "kind": "added",
+      "summary": "The FCC published a licensed-spectrum direct-to-device proposal without treating proposed bands, service or benefits as final or implemented."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-003",
+      "kind": "added",
+      "summary": "GSA finalized a governmentwide rule to retain operable surplus federal firearms pending further disposition procedures, without authorizing public sales."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "senate_hr11270_passage_dec18_2026",
+      "normalized_summary": "The official Senate roll call records passage of H.R. 11270 by 88–9 on December 18, clearing the same negotiated bill passed by the House.",
+      "sha256": "7a6671bcb3704283b603cfdca9037ebea987c0ad050bcbd44101594b070eda8f"
+    },
+    {
+      "source_id": "ap_hr11270_passage_dec18_2026",
+      "normalized_summary": "AP independently reported the 88–9 Senate passage, principal farm and nutrition provisions and that the bill goes to the President.",
+      "sha256": "cf0530ee11b24f5c4c52eff14196c6fab8f5eabb18c6c1bfc92a9fe2b21fbe2f"
+    },
+    {
+      "source_id": "reuters_hr11270_passage_dec18_2026",
+      "normalized_summary": "Reuters independently reported Senate passage, Trump's support for the compromise and that presidential disposition remained pending.",
+      "sha256": "9ecfd2a8ffd4a24640fdf61a885d28b035ce9ad55a39170bec0cfb7bf29f0012"
+    },
+    {
+      "source_id": "fr_state_space_export_ifr_dec18_2026",
+      "normalized_summary": "The State interim final rule revises USML Categories IV and XV, removes less-sensitive space items, retains or adds sensitive controls and creates civil-space license exemptions principally effective June 1, 2027.",
+      "sha256": "19933f593bc3db9115d5cec619e547d27a199692a387dd4a94bb86ce0689533d"
+    },
+    {
+      "source_id": "fr_bis_space_export_ifr_dec18_2026",
+      "normalized_summary": "The Commerce companion rule moves covered items into EAR controls, creates License Exception Commercial Space Activities and expands spacecraft-retrieval authority principally effective June 1, 2027.",
+      "sha256": "0dd6ac43b265aff72e889ccaddaee6e42343aa4e87029793ce7096b87a56f735"
+    },
+    {
+      "source_id": "fr_fcc_d2d_scs_nprm_dec18_2026",
+      "normalized_summary": "FCC 26-71 proposes six additional licensed-spectrum SCS bands, seeks comment on two more and proposes more flexible coexistence, licensing and performance rules without final authorization.",
+      "sha256": "6a578541afa4d901d531e2c6c711f6344447a3417cd41d5061d33baf4900ea31"
+    },
+    {
+      "source_id": "reuters_fcc_d2d_nprm_oct7_2026",
+      "normalized_summary": "Reuters reported the FCC's planned vote and its stated aim to reduce mobile dead zones through direct-to-device satellite service.",
+      "sha256": "44e4c9ba9854b094ec60b45f3e65fee7b267e5905a96798a77014769e83cc835"
+    },
+    {
+      "source_id": "fr_gsa_firearms_final_dec18_2026",
+      "normalized_summary": "The GSA final rule directs agencies to retain operable FSC 1005 excess and surplus firearms pending further disposition rules, while expressly withholding any new public-sale authorization.",
+      "sha256": "32a0c7e345730350e63658e49cce70ecd7a110d611d59964adf4aa2fa12c144f"
+    }
+  ],
+  "engineering_changes": [
+    {
+      "summary": "Distinguished the validated Truth Social fallback timestamp from the newest observed official status timestamp in generated run receipts so fallback lag is disclosed rather than misreported as the newest post.",
+      "paths": [
+        "scripts/package_current_release.py"
+      ]
+    }
+  ],
+  "scope": "Bounded noon national maintenance from the exact prior accepted boundary; three new formal regulatory records and one same-event congressional-stage refresh without padding."
+}

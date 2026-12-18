@@ -18687,17 +18687,21 @@
   },
   {
     "candidate_id": "QUEUE-20261217-FARM-BILL-CLOTURE",
+    "canonical_id": "NAT-2026-12-11-003",
     "first_seen_at": "2026-12-17T17:10:22Z",
-    "next_check_at": "2026-12-18T17:00:00Z",
+    "next_check_at": null,
     "provenance": [
       "https://www.reuters.com/world/us/us-senate-clears-final-hurdle-before-moving-farm-bill-passage-vote-2026-12-17/",
-      "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+      "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+      "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+      "https://apnews.com/article/b66ccf5bf06ad3c5d432c1cedb57c8aa",
+      "https://www.reuters.com/legal/government/us-senate-passes-farm-bill-sending-bipartisan-legislation-trumps-desk-2026-12-18/"
     ],
-    "reason": "The Senate's 92–7 cloture vote remained a procedural stage; no authoritative passage, House concurrence on changed text or presidential disposition was located by cutoff.",
-    "recheck_trigger": "Senate passage, House action on changed text if any, or presidential disposition.",
-    "status": "withheld",
+    "reason": "Published as a same-event material refresh after the Senate passed the negotiated bill 88–9; presidential disposition and implementation remain pending.",
+    "recheck_trigger": "Presidential signature or veto, authoritative enactment record, appropriations, implementing rules or measured outcomes.",
+    "status": "published",
     "timestamp_precision": "second",
-    "title": "H.R. 11270 Senate cloture vote",
+    "title": "H.R. 11270 clears Congress after Senate passage",
     "revisions": [
       {
         "candidate_id": "QUEUE-20261217-FARM-BILL-CLOTURE",
@@ -18712,26 +18716,73 @@
         "status": "withheld",
         "timestamp_precision": "second",
         "title": "H.R. 11270 Senate cloture vote"
+      },
+      {
+        "candidate_id": "QUEUE-20261217-FARM-BILL-CLOTURE",
+        "first_seen_at": "2026-12-17T17:10:22Z",
+        "next_check_at": "2026-12-18T17:00:00Z",
+        "provenance": [
+          "https://www.reuters.com/world/us/us-senate-clears-final-hurdle-before-moving-farm-bill-passage-vote-2026-12-17/",
+          "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+        ],
+        "reason": "The Senate's 92–7 cloture vote remained a procedural stage; no authoritative passage, House concurrence on changed text or presidential disposition was located by cutoff.",
+        "recheck_trigger": "Senate passage, House action on changed text if any, or presidential disposition.",
+        "status": "withheld",
+        "timestamp_precision": "second",
+        "title": "H.R. 11270 Senate cloture vote",
+        "revisions": [
+          {
+            "candidate_id": "QUEUE-20261217-FARM-BILL-CLOTURE",
+            "first_seen_at": "2026-12-17T17:10:22Z",
+            "next_check_at": "2026-12-18T05:00:00Z",
+            "provenance": [
+              "https://www.reuters.com/world/us/us-senate-clears-final-hurdle-before-moving-farm-bill-passage-vote-2026-12-17/",
+              "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+            ],
+            "reason": "The Senate invoked cloture 92–7 but had not completed passage; this procedural stage does not enact or implement the five-year farm and nutrition proposal.",
+            "recheck_trigger": "Senate passage, House action on changed text if any, or presidential disposition.",
+            "status": "withheld",
+            "timestamp_precision": "second",
+            "title": "H.R. 11270 Senate cloture vote"
+          }
+        ]
       }
     ]
   },
   {
     "candidate_id": "QUEUE-20261218-TRUTH-NO-NEW-MIDNIGHT",
     "first_seen_at": "2026-12-18T05:08:18.365602Z",
-    "next_check_at": "2026-12-18T17:00:00Z",
+    "next_check_at": "2026-12-19T05:00:00Z",
     "provenance": [
-      "https://truthsocial.com/@realDonaldTrump/117763600257404139"
+      "https://truthsocial.com/@realDonaldTrump/117763600257404139",
+      "https://truthsocial.com/@realDonaldTrump/117807239709781012",
+      "https://trump-archive.com/date/2026-12-18"
     ],
-    "reason": "The validated fallback contained no post newer than the prior snapshot; the newest remained December 10 at 2:12:15 PM EST.",
-    "recheck_trigger": "A newly validated post or materially changed fallback snapshot.",
+    "reason": "The validated CNN fallback remained at December 10, but the registered Trump Archive exposed newer official Truth Social status URLs. The newest observed official post was published December 18 at 7:10:20 AM EST; its linked story and the other new link-share posts reviewed did not independently satisfy the canonical publication threshold.",
+    "recheck_trigger": "Fallback recovery, a newly validated local post, or independently verified material action underlying an observed post.",
     "status": "withheld",
     "timestamp_precision": "microsecond",
-    "title": "Truth Social fallback midnight check"
+    "title": "Truth Social fallback lag and noon lead review",
+    "revisions": [
+      {
+        "candidate_id": "QUEUE-20261218-TRUTH-NO-NEW-MIDNIGHT",
+        "first_seen_at": "2026-12-18T05:08:18.365602Z",
+        "next_check_at": "2026-12-18T17:00:00Z",
+        "provenance": [
+          "https://truthsocial.com/@realDonaldTrump/117763600257404139"
+        ],
+        "reason": "The validated fallback contained no post newer than the prior snapshot; the newest remained December 10 at 2:12:15 PM EST.",
+        "recheck_trigger": "A newly validated post or materially changed fallback snapshot.",
+        "status": "withheld",
+        "timestamp_precision": "microsecond",
+        "title": "Truth Social fallback midnight check"
+      }
+    ]
   },
   {
     "candidate_id": "QUEUE-20261218-TRUMP-TV-MIDNIGHT",
     "first_seen_at": "2026-12-18T05:20:26.893549Z",
-    "next_check_at": "2026-12-18T17:00:00Z",
+    "next_check_at": "2026-12-19T05:00:00Z",
     "provenance": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -18743,7 +18794,26 @@
     "recheck_trigger": "Accessible new recording, captions, transcript or corroborated material policy announcement.",
     "status": "blocked",
     "timestamp_precision": "microsecond",
-    "title": "Trump TV and official White House video metadata midnight check"
+    "title": "Trump TV and official White House video metadata noon check",
+    "revisions": [
+      {
+        "candidate_id": "QUEUE-20261218-TRUMP-TV-MIDNIGHT",
+        "first_seen_at": "2026-12-18T05:20:26.893549Z",
+        "next_check_at": "2026-12-18T17:00:00Z",
+        "provenance": [
+          "https://www.whitehouse.gov/trumptv/",
+          "https://www.whitehouse.gov/live/",
+          "https://www.whitehouse.gov/videos/",
+          "https://www.whitehouse.gov/remarks/",
+          "https://www.whitehouse.gov/releases/"
+        ],
+        "reason": "Only page and library metadata were accessible; no qualifying new item was located in the material reviewed and no broadcast-minute boundary advanced.",
+        "recheck_trigger": "Accessible new recording, captions, transcript or corroborated material policy announcement.",
+        "status": "blocked",
+        "timestamp_precision": "microsecond",
+        "title": "Trump TV and official White House video metadata midnight check"
+      }
+    ]
   },
   {
     "candidate_id": "QUEUE-20261218-S1353-SENATE-PROCEDURE",
@@ -18783,5 +18853,49 @@
     "status": "withheld",
     "timestamp_precision": "microsecond",
     "title": "Reported ICE Christmas enforcement plan in Texas"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-SPACE-EXPORT-CONTROLS",
+    "canonical_id": "NAT-2026-12-18-001",
+    "first_seen_at": "2026-12-18T13:45:00Z",
+    "next_check_at": "2027-06-01T04:00:00Z",
+    "provenance": [
+      "https://public-inspection.federalregister.gov/2026-25902.pdf",
+      "https://public-inspection.federalregister.gov/2026-25903.pdf"
+    ],
+    "reason": "Published after direct inspection of the coordinated State and Commerce interim final rules, with future effectiveness, licensing limits and outcomes bounded.",
+    "recheck_trigger": "Federal Register publication, material correction, June 1 effectiveness, licensing guidance, enforcement or measured export and security outcomes.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "Coordinated State and Commerce space-export-control rules"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-FCC-LICENSED-D2D",
+    "canonical_id": "NAT-2026-12-18-002",
+    "first_seen_at": "2026-12-18T13:45:00Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://public-inspection.federalregister.gov/2026-25973.pdf",
+      "https://www.reuters.com/business/media-telecom/us-fcc-vote-advancing-new-spectrum-auction-boost-direct-device-services-2026-10-07/"
+    ],
+    "reason": "Published as a formal licensed-spectrum proposal after primary notice review and same-event deduplication; no band authorization or outcome was inferred.",
+    "recheck_trigger": "Comment deadlines, final rule, license decisions, service deployment, 911 testing or measured interference and coverage outcomes.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "FCC licensed-spectrum direct-to-device proposal"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-GSA-FIREARMS-DISPOSITION",
+    "canonical_id": "NAT-2026-12-18-003",
+    "first_seen_at": "2026-12-18T13:45:00Z",
+    "next_check_at": "2027-01-20T05:00:00Z",
+    "provenance": [
+      "https://public-inspection.federalregister.gov/2026-25971.pdf"
+    ],
+    "reason": "Published after direct inspection of the final governmentwide property rule, while future effectiveness and any sale process remain explicitly unresolved.",
+    "recheck_trigger": "Effective date, GSA disposition guidance, follow-up sales rule, inventory or cost data, transfers, sales or documented safety outcomes.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "GSA final rule on operable surplus federal firearms"
   }
 ]

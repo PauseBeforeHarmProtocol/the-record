@@ -238,7 +238,12 @@ def run_receipt(entries: list[dict], ledger: dict) -> bytes:
         f"- Full archive runtime: {ARCHIVE_METRICS['totals']['full_archive_runtime_entries']:,} records; {ARCHIVE_METRICS['totals']['full_archive_runtime_source_references']:,} source references; {ARCHIVE_METRICS['totals']['full_archive_runtime_unique_urls']:,} distinct stored URLs",
         f"- Legacy custody: {ARCHIVE_METRICS['totals']['canonical_legacy_rows']:,} stored rows; {ARCHIVE_METRICS['totals']['active_legacy_entries']:,} active; {ARCHIVE_METRICS['totals']['superseded_legacy_tombstones']:,} duplicate tombstones excluded from totals",
         f"- Truth Social source: {TRUTH_META['source_post_count']:,} posts; {TRUTH_META['fallback_post_count']:,} retained in the validated local fallback",
-        f"- Newest Truth Social post: {TRUTH_META['latest_post_at_eastern']}",
+        f"- Newest validated fallback post: {TRUTH_META['latest_post_at_eastern']}",
+        *(
+            [f"- Newest observed official Truth Social post: {RELEASE['truth_social_inspection']['latest_observed_official_post_at_eastern']}"]
+            if RELEASE.get("truth_social_inspection", {}).get("latest_observed_official_post_at_eastern")
+            else []
+        ),
         f"- Truth Social fallback checked: {TRUTH_META['checked_at_eastern']}",
     ]
     run_changes = RELEASE.get("run_changes")
