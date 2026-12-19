@@ -1,47 +1,47 @@
 {
-  "version": "10.292.0",
+  "version": "10.293.0",
   "run_changes": {
     "added_entry_ids": [
-      "NAT-2026-12-18-001",
-      "NAT-2026-12-18-002",
-      "NAT-2026-12-18-003"
+      "NAT-2026-12-18-004",
+      "NAT-2026-12-18-005",
+      "NAT-2026-12-18-006"
     ],
     "refreshed_entry_ids": [
-      "NAT-2026-12-11-003"
+      "NAT-2026-12-02-002"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-18T05:20:26.893549Z",
-    "through_utc": "2026-12-18T17:10:47.189455Z",
+    "from_utc": "2026-12-18T17:10:47.189455Z",
+    "through_utc": "2026-12-19T05:11:33.499457Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through final bounded noon source review. Three new formal regulatory actions and one same-event congressional-stage refresh passed the threshold; procedural notices, unconfirmed reports and pending stages remain withheld without padding."
+    "note": "Exact prior accepted boundary through the final bounded midnight source review. Two final rules, one consequential presidential security threat and one same-event enforcement-stage refresh passed the threshold; pending procedure and unissued rulings remain withheld without padding."
   },
-  "release_iso": "2026-12-18",
-  "release_human": "December 18, 2026",
-  "checked_at": "2026-12-18 12:10 PM EST",
-  "previous_version": "10.291.0",
-  "previous_checked_at": "2026-12-18 12:20 AM EST",
-  "window_started_at": "2026-12-18T05:20:26.893549Z",
-  "window_ended_at": "2026-12-18T17:10:47.189455Z",
-  "week_start": "2026-12-12",
-  "week_end": "2026-12-18",
-  "week_label": "December 12–18, 2026",
+  "release_iso": "2026-12-19",
+  "release_human": "December 19, 2026",
+  "checked_at": "2026-12-19 12:11 AM EST",
+  "previous_version": "10.292.0",
+  "previous_checked_at": "2026-12-18 12:10 PM EST",
+  "window_started_at": "2026-12-18T17:10:47.189455Z",
+  "window_ended_at": "2026-12-19T05:11:33.499457Z",
+  "week_start": "2026-12-13",
+  "week_end": "2026-12-19",
+  "week_label": "December 13–19, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-12-11-003",
-    "NAT-2026-12-18-001",
-    "NAT-2026-12-18-002",
-    "NAT-2026-12-18-003"
+    "NAT-2026-12-02-002",
+    "NAT-2026-12-18-004",
+    "NAT-2026-12-18-005",
+    "NAT-2026-12-18-006"
   ],
   "added_entry_ids": [
-    "NAT-2026-12-18-001",
-    "NAT-2026-12-18-002",
-    "NAT-2026-12-18-003"
+    "NAT-2026-12-18-004",
+    "NAT-2026-12-18-005",
+    "NAT-2026-12-18-006"
   ],
   "refreshed_entry_ids": [
-    "NAT-2026-12-11-003"
+    "NAT-2026-12-02-002"
   ],
   "dedupe_resolutions": [
     {
@@ -1698,7 +1698,7 @@
       "entry_id": "NAT-2026-12-02-002",
       "target_id": "NAT-2026-12-02-002",
       "decision": "same_event_update",
-      "notes": "Congressional passage, presentment, veto and both override votes are lifecycle stages of the same H.R. 185 event. The stable record was refreshed to enacted-by-override status without inferring release, compliance or a court ruling."
+      "notes": "Congressional passage, presentment, veto, both override votes, and the later McGee and Oklahoma enforcement complaints are lifecycle stages of the same H.R. 185 event. The stable record was refreshed without inferring release, compliance, the truth of complaint allegations, or a court ruling."
     },
     {
       "entry_id": "NAT-2026-12-03-002",
@@ -1939,58 +1939,70 @@
       "target_id": "NAT-2026-10-09-005",
       "decision": "false_positive",
       "notes": "The GSA rule governs disposition of government-owned operable excess or surplus firearms. The October ATF record concerns NFA enforcement treatment for privately held silencers and short-barreled firearms under a different authority and event."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-004",
+      "target_id": "NAT-2026-12-18-004",
+      "decision": "false_positive",
+      "notes": "No current or legacy entry, normalized title, formal rule identifier, stored source URL or recent maintenance pull request covered EPA's December 18 final heavy-duty warranty, useful-life, nonconformance-penalty and DEF-derate revisions."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-005",
+      "target_id": "NAT-2026-12-18-005",
+      "decision": "false_positive",
+      "notes": "No existing canonical record covered SEC Release 34-107265's rescission of Regulation NMS Rules 611 and 610(e); prior securities records involve different instruments and effects."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-006",
+      "target_id": "NAT-2026-12-18-006",
+      "decision": "false_positive",
+      "notes": "Existing Korea investment and trade records do not contain Trump's explicit December 18 threat to withdraw U.S. forces. The statement is retained as a separate security-risk event without treating it as an order."
     }
   ],
   "rejected_candidates": [
     {
-      "title": "Truth Social fallback lag and link-share leads",
-      "reason": "The validated CNN fallback remained at December 10. Registered-archive discovery exposed newer official status URLs, including a December 18 post at 7:10:20 AM EST; the five newest link shares reviewed did not independently establish a qualifying government action.",
+      "title": "Truth Social fallback lag and new official-status leads",
+      "reason": "The validated fallback contained no new post after December 10. Eight newer official statuses were reviewed as publication evidence and leads; none independently established a distinct qualifying action beyond separately sourced records.",
       "source_urls": [
-        "https://truthsocial.com/@realDonaldTrump/117807239709781012",
+        "https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796",
         "https://trump-archive.com/date/2026-12-18"
       ]
     },
     {
       "title": "S. 1353 Section 702 extension Senate procedure",
-      "reason": "The Senate had not passed the House amendment by cutoff; cloture and floor scheduling do not extend Section 702 or complete presidential disposition.",
+      "reason": "The Senate had not concurred in the House amendment by cutoff; cloture and scheduling do not extend Section 702 or complete presidential disposition.",
       "source_urls": [
         "https://www.senate.gov/legislative/cloture/119.htm",
-        "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+        "https://www.dailypress.senate.gov/friday-december-18-2026/"
+      ]
+    },
+    {
+      "title": "H.R. 11270 farm-bill signature",
+      "reason": "Trump said he expected to sign the bill, but no signature, veto or authoritative enactment record was located; the existing entry remains at cleared Congress.",
+      "source_urls": [
+        "https://trump-archive.com/item/cf33f3af-b240-4c2a-b0f2-a00862efd945",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm"
       ]
     },
     {
       "title": "H.R. 7432 Fostering the Future Act disposition",
-      "reason": "White House headline language and body text remained inconsistent, and no authoritative signature, veto, slip law or enactment record was located.",
+      "reason": "White House headline and body language remained insufficient, and no authoritative signature, veto, slip law or enactment record was located.",
       "source_urls": [
         "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
         "https://www.govinfo.gov/app/details/BILLS-119hr7432enr"
       ]
     },
     {
-      "title": "State Department systems reported offline",
-      "reason": "The report rested on an internal memo; severity, cause, duration and public consequence remained unestablished and no second independent confirmation was located.",
+      "title": "D.C. emergency hearing on December 31 NCPC meeting",
+      "reason": "The judge questioned the schedule but had not issued the requested order by cutoff; skepticism at a hearing is not a ruling.",
       "source_urls": [
-        "https://www.reuters.com/world/us/state-department-systems-go-offline-us-embassies-globally-memo-says-2026-12-17/"
-      ]
-    },
-    {
-      "title": "Reported ICE Christmas enforcement plan in Texas",
-      "reason": "The plan rested on unnamed sources, DHS did not confirm it, implementation was not established and no second independent outlet was located.",
-      "source_urls": [
-        "https://www.reuters.com/world/us/ice-plans-christmas-immigration-enforcement-surge-texas-sources-say-2026-12-17/"
-      ]
-    },
-    {
-      "title": "Federal Register procedural extensions",
-      "reason": "The child-nutrition and pipeline-safety filings only extended comment periods or advisory-meeting comment windows and did not materially change the underlying proposals.",
-      "source_urls": [
-        "https://public-inspection.federalregister.gov/2026-25892.pdf",
-        "https://public-inspection.federalregister.gov/2026-25869.pdf"
+        "https://apnews.com/article/009c804df81b7bf6e686968e2cb132ee",
+        "https://oag.dc.gov/sites/default/files/2026-12/Memorandum%20in%20Support_NCPC.pdf"
       ]
     },
     {
       "title": "Trump TV material reviewed",
-      "reason": "Only metadata was accessible; no qualifying new item was located in the material reviewed, and fallback error text was not treated as proof that the stream was offline.",
+      "reason": "New Korea and Dalilah's Law items were inspected as metadata only. The Korea threat qualified after independent corroboration; no other qualifying new item was located in the material reviewed and no broadcast-minute boundary advanced.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -1998,28 +2010,18 @@
         "https://www.whitehouse.gov/remarks/",
         "https://www.whitehouse.gov/releases/"
       ]
-    },
-    {
-      "title": "External archive discovery leads",
-      "reason": "All four registered project pages were checked. Scope, hydration or edge mismatches prevented durable metric changes; unlike units were not summed and zero items entered the canonical archive.",
-      "source_urls": [
-        "https://trump-archive.com/",
-        "https://www.undotrump.com/",
-        "https://immpolicytracking.org/",
-        "https://record47.org/"
-      ]
     }
   ],
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-18T17:10:47.189455Z",
-    "checked_at_eastern": "2026-12-18 12:10 PM EST",
-    "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected live; metadata only, audiovisual content and complete transcripts unavailable",
+    "checked_at_utc": "2026-12-19T05:11:33.499457Z",
+    "checked_at_eastern": "2026-12-19 12:11 AM EST",
+    "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Trump TV retained stream A4gNgHfZ-v4. The dated library's newest accessible items remained the December 16 Andrea Bocelli performance and China greeting, and the newest president-remarks listing remained December 14. Only metadata was inspected; no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
+    "summary": "Trump TV retained the previously observed stream identifier. The dated library added December 18 Korea working-visit and greeting items and a Dalilah's Law clip. Only metadata was inspected; the Korea troop-withdrawal threat qualified after separate Reuters and AP corroboration, no broadcast-minute boundary advanced, and no other qualifying new item was located in the material reviewed.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -2033,65 +2035,85 @@
     ],
     "items": [
       {
-        "url": "https://www.whitehouse.gov/videos/andrea-bocelli-performs-ode-to-joy/",
+        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-president-of-the-republic-of-korea/",
         "video_ids": [],
-        "posted_date": "2026-12-16",
-        "original_event_date": null,
+        "posted_date": "2026-12-18",
+        "original_event_date": "2026-12-18",
         "broadcast_time": null,
-        "observed_at": "2026-12-18T17:10:47.189455Z",
-        "observed_at_eastern": "2026-12-18 12:10 PM EST",
-        "format": "ceremonial performance metadata",
-        "inspection": "Metadata only; ceremonial performance, no distinct qualifying action."
+        "observed_at": "2026-12-19T05:11:33.499457Z",
+        "observed_at_eastern": "2026-12-19 12:11 AM EST",
+        "format": "official event-video metadata",
+        "inspection": "Metadata only; title, date and 27:01 duration inspected. Policy lead corroborated through Reuters and AP."
       },
       {
-        "url": "https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-peoples-republic-of-china/",
+        "url": "https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-republic-of-korea/",
         "video_ids": [],
-        "posted_date": "2026-12-16",
+        "posted_date": "2026-12-18",
+        "original_event_date": "2026-12-18",
+        "broadcast_time": null,
+        "observed_at": "2026-12-19T05:11:33.499457Z",
+        "observed_at_eastern": "2026-12-19 12:11 AM EST",
+        "format": "official greeting-clip metadata",
+        "inspection": "Metadata only; 08:32 greeting item, no separate qualifying action."
+      },
+      {
+        "url": "https://www.whitehouse.gov/videos/senate-democrats-blocked-dalilahs-law/",
+        "video_ids": [],
+        "posted_date": "2026-12-18",
         "original_event_date": null,
         "broadcast_time": null,
-        "observed_at": "2026-12-18T17:10:47.189455Z",
-        "observed_at_eastern": "2026-12-18 12:10 PM EST",
-        "format": "ceremonial clip metadata",
-        "inspection": "Metadata only; repeated library item, no distinct qualifying action."
+        "observed_at": "2026-12-19T05:11:33.499457Z",
+        "observed_at_eastern": "2026-12-19 12:11 AM EST",
+        "format": "edited policy clip metadata",
+        "inspection": "Metadata only; 01:43 edited clip, no independently qualifying government action located."
       }
     ],
     "inspected_items": [
       {
-        "duration": "03:06",
-        "event_date": null,
-        "format": "ceremonial performance metadata",
-        "review_result": "Metadata only; ceremonial performance, no distinct qualifying action.",
-        "title": "Andrea Bocelli Performs Ode to Joy",
-        "url": "https://www.whitehouse.gov/videos/andrea-bocelli-performs-ode-to-joy/",
+        "duration": "27:01",
+        "event_date": "2026-12-18",
+        "format": "official event-video metadata",
+        "review_result": "Metadata only; policy lead corroborated through Reuters and AP.",
+        "title": "President Trump Participates in a Working Visit with the President of the Republic of Korea",
+        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-president-of-the-republic-of-korea/",
         "video_id": null
       },
       {
-        "duration": "00:51",
+        "duration": "08:32",
+        "event_date": "2026-12-18",
+        "format": "official greeting-clip metadata",
+        "review_result": "Metadata only; no separate qualifying action.",
+        "title": "President Trump Greets the President of the Republic of Korea",
+        "url": "https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-republic-of-korea/",
+        "video_id": null
+      },
+      {
+        "duration": "01:43",
         "event_date": null,
-        "format": "ceremonial clip metadata",
-        "review_result": "Metadata only; repeated library item, no distinct qualifying action.",
-        "title": "President Trump Greets the President of the People's Republic of China",
-        "url": "https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-peoples-republic-of-china/",
+        "format": "edited policy clip metadata",
+        "review_result": "Metadata only; no independently qualifying action located.",
+        "title": "Senate Democrats Blocked Dalilah's Law",
+        "url": "https://www.whitehouse.gov/videos/senate-democrats-blocked-dalilahs-law/",
         "video_id": null
       }
     ]
   },
   "truth_social_inspection": {
     "new_posts": 0,
-    "new_text_reviewed": 0,
+    "new_text_reviewed": 8,
     "new_media_reviewed": 0,
     "new_media_pending": 0,
-    "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-18T17:04:27.831265Z",
-    "checked_at_eastern": "2026-12-18 12:04:27 PM EST",
+    "new_media_unavailable": 1,
+    "checked_at_utc": "2026-12-19T05:08:06.665117Z",
+    "checked_at_eastern": "2026-12-19 12:08:06 AM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
-    "latest_observed_official_post_id": "117807239709781012",
-    "latest_observed_official_post_at_utc": "2026-12-18T12:10:20.766Z",
-    "latest_observed_official_post_at_eastern": "2026-12-18 7:10:20 AM EST",
-    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117807239709781012",
+    "latest_observed_official_post_id": "117808651866525796",
+    "latest_observed_official_post_at_utc": "2026-12-18T18:09:28.568Z",
+    "latest_observed_official_post_at_eastern": "2026-12-18 1:09:28 PM EST",
+    "latest_observed_official_post_url": "https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796",
     "counts": {},
-    "note": "The validated CNN fallback refreshed at the start of the run and contained no post newer than the prior accepted snapshot; its newest retained item remained December 10 at 2:12:15 PM EST. Registered-archive discovery exposed newer official Truth Social status URLs. The newest observed official post ID decodes to December 18 at 7:10:20 AM EST; the five newest posts reviewed were link shares and no qualifying new canonical item was located. Posts were treated only as publication evidence and research leads."
+    "note": "The validated CNN fallback refreshed at the start of the run and contained no post newer than the prior snapshot; its newest retained item remained December 10 at 2:12:15 PM EST. Trump Archive exposed eight December 18 official-status leads newer than the prior observed boundary. The newest status ID decodes to December 18 at 1:09:28 PM EST; the archive's unzoned display was not treated as Indianapolis time. The posts were link shares, a Farm Bill statement or reposts and supplied no independently verified canonical action beyond separately sourced records."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -2103,30 +2125,30 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-18 12:10 PM EST",
-    "checked_at_utc": "2026-12-18T17:10:47.189455Z",
-    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive exposed current official Truth Social status links but its hydration counters remained inconsistent with durable measurements; UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868; Record47 visible feature counts remained scope-inconsistent with durable measurements. Unlike units were not summed and zero external items entered the canonical archive.",
-    "updated_archives": [],
+    "checked_at": "2026-12-19 12:11 AM EST",
+    "checked_at_utc": "2026-12-19T05:11:33.499457Z",
+    "summary": "All four registered project pages were checked as discovery inputs. Trump Archive directly displayed 16,608 total items, 13,767 Truth Social posts and 2,157 speeches/transcripts; Record47 directly displayed 8,398 entries, 333 reversals/conflicts, 7,141 social posts and 6,077 primary sources. UndoTrump remained 1,264 and the Immigration Policy Tracking Project remained 1,868. Units were updated separately, never summed, and zero external items entered the canonical archive.",
+    "updated_archives": [
+      "trump_archive",
+      "record47"
+    ],
     "unchanged_archives": [
       "undotrump",
       "immigration_policy_tracking_project"
     ],
     "observed_changed_archives": [],
     "access_gap_archives": [],
-    "scope_reconciliation_archives": [
-      "trump_archive",
-      "record47"
-    ]
+    "scope_reconciliation_archives": []
   },
-  "editorial_notes": "Added three evidence-bounded regulatory records for coordinated space export controls, the FCC's licensed-spectrum direct-to-device proposal and GSA's final federal-firearms disposition rule. Materially refreshed the stable H.R. 11270 record after 88–9 Senate passage rather than creating a duplicate. Future effective dates, presidential disposition, licensing, sales, implementation and measured outcomes remain pending and were not inferred.",
+  "editorial_notes": "Added evidence-bounded records for EPA's heavy-duty emissions-compliance changes, the SEC's Regulation NMS rescission and Trump's South Korea troop-withdrawal threat. Materially refreshed the stable H.R. 185 event after the first EFTA II enforcement complaints rather than creating a duplicate. Future effectiveness, orders, agreements, rulings, disclosures and measured outcomes remain pending and were not inferred.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-18T17:10:47.189455Z",
+    "checked_at_utc": "2026-12-19T05:11:33.499457Z",
     "result": "no_material_change",
-    "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded noon run, so no legacy prose or stable ID was changed."
+    "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded midnight run, so no legacy prose or stable ID was changed."
   },
   "artifact_mode": "full",
   "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3 and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",

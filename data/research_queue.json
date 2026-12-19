@@ -18752,18 +18752,48 @@
   {
     "candidate_id": "QUEUE-20261218-TRUTH-NO-NEW-MIDNIGHT",
     "first_seen_at": "2026-12-18T05:08:18.365602Z",
-    "next_check_at": "2026-12-19T05:00:00Z",
+    "next_check_at": "2026-12-19T17:00:00Z",
     "provenance": [
       "https://truthsocial.com/@realDonaldTrump/117763600257404139",
-      "https://truthsocial.com/@realDonaldTrump/117807239709781012",
+      "https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796",
       "https://trump-archive.com/date/2026-12-18"
     ],
-    "reason": "The validated CNN fallback remained at December 10, but the registered Trump Archive exposed newer official Truth Social status URLs. The newest observed official post was published December 18 at 7:10:20 AM EST; its linked story and the other new link-share posts reviewed did not independently satisfy the canonical publication threshold.",
+    "reason": "The validated fallback again contained no post newer than December 10. Trump Archive exposed eight December 18 official-status leads newer than the prior observed boundary; the newest status ID decodes to December 18 at 1:09:28 PM EST. The new items were link shares, a Farm Bill statement or reposts and did not independently add a qualifying action beyond separately sourced records.",
     "recheck_trigger": "Fallback recovery, a newly validated local post, or independently verified material action underlying an observed post.",
     "status": "withheld",
     "timestamp_precision": "microsecond",
-    "title": "Truth Social fallback lag and noon lead review",
+    "title": "Truth Social fallback lag and midnight lead review",
     "revisions": [
+      {
+        "candidate_id": "QUEUE-20261218-TRUTH-NO-NEW-MIDNIGHT",
+        "first_seen_at": "2026-12-18T05:08:18.365602Z",
+        "next_check_at": "2026-12-19T05:00:00Z",
+        "provenance": [
+          "https://truthsocial.com/@realDonaldTrump/117763600257404139",
+          "https://truthsocial.com/@realDonaldTrump/117807239709781012",
+          "https://trump-archive.com/date/2026-12-18"
+        ],
+        "reason": "The validated CNN fallback remained at December 10, but the registered Trump Archive exposed newer official Truth Social status URLs. The newest observed official post was published December 18 at 7:10:20 AM EST; its linked story and the other new link-share posts reviewed did not independently satisfy the canonical publication threshold.",
+        "recheck_trigger": "Fallback recovery, a newly validated local post, or independently verified material action underlying an observed post.",
+        "status": "withheld",
+        "timestamp_precision": "microsecond",
+        "title": "Truth Social fallback lag and noon lead review",
+        "revisions": [
+          {
+            "candidate_id": "QUEUE-20261218-TRUTH-NO-NEW-MIDNIGHT",
+            "first_seen_at": "2026-12-18T05:08:18.365602Z",
+            "next_check_at": "2026-12-18T17:00:00Z",
+            "provenance": [
+              "https://truthsocial.com/@realDonaldTrump/117763600257404139"
+            ],
+            "reason": "The validated fallback contained no post newer than the prior snapshot; the newest remained December 10 at 2:12:15 PM EST.",
+            "recheck_trigger": "A newly validated post or materially changed fallback snapshot.",
+            "status": "withheld",
+            "timestamp_precision": "microsecond",
+            "title": "Truth Social fallback midnight check"
+          }
+        ]
+      },
       {
         "candidate_id": "QUEUE-20261218-TRUTH-NO-NEW-MIDNIGHT",
         "first_seen_at": "2026-12-18T05:08:18.365602Z",
@@ -18782,7 +18812,7 @@
   {
     "candidate_id": "QUEUE-20261218-TRUMP-TV-MIDNIGHT",
     "first_seen_at": "2026-12-18T05:20:26.893549Z",
-    "next_check_at": "2026-12-19T05:00:00Z",
+    "next_check_at": "2026-12-19T17:00:00Z",
     "provenance": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -18790,12 +18820,48 @@
       "https://www.whitehouse.gov/remarks/",
       "https://www.whitehouse.gov/releases/"
     ],
-    "reason": "Only page and library metadata were accessible; no qualifying new item was located in the material reviewed and no broadcast-minute boundary advanced.",
-    "recheck_trigger": "Accessible new recording, captions, transcript or corroborated material policy announcement.",
+    "reason": "Official Trump TV, live, videos, remarks and releases pages were checked. New December 18 Korea working-visit and greeting clips and a Dalilah's Law clip were accessible as metadata only. The Korea troop-withdrawal threat qualified only after Reuters and AP corroboration; footage, audio and complete captions were not reviewed and no broadcast-minute boundary advanced.",
+    "recheck_trigger": "Accessible new recording, captions, transcript, funding or contract record, or corroborated material policy announcement.",
     "status": "blocked",
     "timestamp_precision": "microsecond",
-    "title": "Trump TV and official White House video metadata noon check",
+    "title": "Trump TV and official White House video metadata midnight check",
     "revisions": [
+      {
+        "candidate_id": "QUEUE-20261218-TRUMP-TV-MIDNIGHT",
+        "first_seen_at": "2026-12-18T05:20:26.893549Z",
+        "next_check_at": "2026-12-19T05:00:00Z",
+        "provenance": [
+          "https://www.whitehouse.gov/trumptv/",
+          "https://www.whitehouse.gov/live/",
+          "https://www.whitehouse.gov/videos/",
+          "https://www.whitehouse.gov/remarks/",
+          "https://www.whitehouse.gov/releases/"
+        ],
+        "reason": "Only page and library metadata were accessible; no qualifying new item was located in the material reviewed and no broadcast-minute boundary advanced.",
+        "recheck_trigger": "Accessible new recording, captions, transcript or corroborated material policy announcement.",
+        "status": "blocked",
+        "timestamp_precision": "microsecond",
+        "title": "Trump TV and official White House video metadata noon check",
+        "revisions": [
+          {
+            "candidate_id": "QUEUE-20261218-TRUMP-TV-MIDNIGHT",
+            "first_seen_at": "2026-12-18T05:20:26.893549Z",
+            "next_check_at": "2026-12-18T17:00:00Z",
+            "provenance": [
+              "https://www.whitehouse.gov/trumptv/",
+              "https://www.whitehouse.gov/live/",
+              "https://www.whitehouse.gov/videos/",
+              "https://www.whitehouse.gov/remarks/",
+              "https://www.whitehouse.gov/releases/"
+            ],
+            "reason": "Only page and library metadata were accessible; no qualifying new item was located in the material reviewed and no broadcast-minute boundary advanced.",
+            "recheck_trigger": "Accessible new recording, captions, transcript or corroborated material policy announcement.",
+            "status": "blocked",
+            "timestamp_precision": "microsecond",
+            "title": "Trump TV and official White House video metadata midnight check"
+          }
+        ]
+      },
       {
         "candidate_id": "QUEUE-20261218-TRUMP-TV-MIDNIGHT",
         "first_seen_at": "2026-12-18T05:20:26.893549Z",
@@ -18818,15 +18884,30 @@
   {
     "candidate_id": "QUEUE-20261218-S1353-SENATE-PROCEDURE",
     "first_seen_at": "2026-12-18T05:20:26.893549Z",
-    "next_check_at": "2026-12-18T17:00:00Z",
+    "next_check_at": "2026-12-21T17:00:00Z",
     "provenance": [
       "https://www.senate.gov/legislative/cloture/119.htm"
     ],
-    "reason": "Cloture was filed on the House amendment, but the Senate had not passed it and Section 702 was not extended by the cutoff.",
+    "reason": "The Senate had not concurred in the House amendment by cutoff; filing cloture and scheduling floor business do not extend Section 702 or complete presidential disposition.",
     "recheck_trigger": "Senate passage, further House action or presidential disposition.",
     "status": "withheld",
     "timestamp_precision": "microsecond",
-    "title": "S. 1353 Section 702 extension Senate procedure"
+    "title": "S. 1353 Section 702 extension Senate procedure",
+    "revisions": [
+      {
+        "candidate_id": "QUEUE-20261218-S1353-SENATE-PROCEDURE",
+        "first_seen_at": "2026-12-18T05:20:26.893549Z",
+        "next_check_at": "2026-12-18T17:00:00Z",
+        "provenance": [
+          "https://www.senate.gov/legislative/cloture/119.htm"
+        ],
+        "reason": "Cloture was filed on the House amendment, but the Senate had not passed it and Section 702 was not extended by the cutoff.",
+        "recheck_trigger": "Senate passage, further House action or presidential disposition.",
+        "status": "withheld",
+        "timestamp_precision": "microsecond",
+        "title": "S. 1353 Section 702 extension Senate procedure"
+      }
+    ]
   },
   {
     "candidate_id": "QUEUE-20261218-STATE-SYSTEMS-OFFLINE",
@@ -18897,5 +18978,99 @@
     "status": "published",
     "timestamp_precision": "second",
     "title": "GSA final rule on operable surplus federal firearms"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-EPA-HD-TRUCK-FINAL",
+    "canonical_id": "NAT-2026-12-18-004",
+    "first_seen_at": "2026-12-18T19:53:29Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model",
+      "https://www.epa.gov/newsreleases/epas-analysis-diesel-exhaust-fluid-related-data-heavy-duty-trucks-confirms-what",
+      "https://www.reuters.com/legal/litigation/us-epa-finalizes-rules-easing-biden-era-heavy-truck-requirements-2026-12-18/"
+    ],
+    "reason": "Published after direct final-rule, agency-data and independent-source review with effective date and modeled outcomes bounded.",
+    "recheck_trigger": "Federal Register publication, effective date, manufacturer implementation, litigation or measured cost, reliability, pollution and health outcomes.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "EPA finalizes heavy-duty emissions-compliance rollback and DEF derate changes"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-SEC-NMS-FINAL",
+    "canonical_id": "NAT-2026-12-18-005",
+    "first_seen_at": "2026-12-18T23:14:46Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://www.sec.gov/rules-regulations/2026/12/s7-2026-20",
+      "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "https://ca.finance.yahoo.com/news/wall-street-regulator-scraps-equities-231446325.html/"
+    ],
+    "reason": "Published after direct SEC final-release review and independent market-structure reporting, with future effectiveness and outcomes bounded.",
+    "recheck_trigger": "Federal Register publication, effective date, venue and broker implementation, litigation or measured execution outcomes.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "SEC final rule rescinds stock-market trade-through and locked-market restrictions"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-KOREA-TROOP-THREAT",
+    "canonical_id": "NAT-2026-12-18-006",
+    "first_seen_at": "2026-12-18T21:34:09Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-president-of-the-republic-of-korea/",
+      "https://www.reuters.com/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/",
+      "https://apnews.com/article/55b3f6798eb92913e829684806f891f6"
+    ],
+    "reason": "Published because the President's explicit withdrawal threat materially changes alliance and deterrence risk; no order or agreement was inferred.",
+    "recheck_trigger": "Written burden-sharing or trade terms, Pentagon order, force movement, alliance statement or confirmed North Korea summit.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "Trump threatens South Korea troop withdrawal unless Seoul reaches cost and trade deal"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-EFTA2-FIRST-SUITS",
+    "canonical_id": "NAT-2026-12-02-002",
+    "first_seen_at": "2026-12-18T20:48:00Z",
+    "next_check_at": null,
+    "provenance": [
+      "https://www.democracydefendersfund.org/wp-content/uploads/2026/12/McGee-v-DOJ_121726_EFTA.pdf",
+      "https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html",
+      "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/december/Drummond%20v%20Blanche%20-%20Complaint_filed.pdf",
+      "https://www.reuters.com/legal/government/republican-led-state-becomes-first-sue-doj-over-epstein-after-trump-veto-2026-12-18/",
+      "https://apnews.com/article/a0be60f3deac7462210d17fae47f2cb0"
+    ],
+    "reason": "Published as a same-event enforcement-stage refresh after complaints were filed by a survivor and Oklahoma; no merits or disclosure result was inferred.",
+    "recheck_trigger": "Government responses, constitutional challenge, preliminary relief, disclosure order, appeal or measured compliance.",
+    "status": "published",
+    "timestamp_precision": "second",
+    "title": "First EFTA II enforcement complaints"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-DC-NCPC-HEARING",
+    "first_seen_at": "2026-12-18T23:54:12Z",
+    "next_check_at": "2026-12-21T17:00:00Z",
+    "provenance": [
+      "https://apnews.com/article/009c804df81b7bf6e686968e2cb132ee",
+      "https://oag.dc.gov/sites/default/files/2026-12/Memorandum%20in%20Support_NCPC.pdf"
+    ],
+    "reason": "The judge questioned the timing of the December 31 NCPC meeting but had not issued the requested order by cutoff; skepticism at a hearing is not a ruling.",
+    "recheck_trigger": "Written order, injunction, NCPC schedule change or completed commission action.",
+    "status": "withheld",
+    "timestamp_precision": "second",
+    "title": "D.C. emergency hearing on December 31 NCPC meeting"
+  },
+  {
+    "candidate_id": "QUEUE-20261218-HR7432-DISPOSITION",
+    "first_seen_at": "2026-12-19T05:11:33.499457Z",
+    "next_check_at": "2026-12-21T17:00:00Z",
+    "provenance": [
+      "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+      "https://www.govinfo.gov/app/details/BILLS-119hr7432enr"
+    ],
+    "reason": "White House headline and body language remained insufficient to establish presidential disposition, and no authoritative signature, veto, slip law or enactment record was located.",
+    "recheck_trigger": "White House disposition announcement, Congress action history or GovInfo public-law record.",
+    "status": "withheld",
+    "timestamp_precision": "second",
+    "title": "H.R. 7432 Fostering the Future Act disposition"
   }
 ]
