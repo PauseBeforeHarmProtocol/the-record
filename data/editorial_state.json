@@ -13297,6 +13297,54 @@
       "provenance_path": "data/editorial_change_notes/10.295.0.json",
       "provenance_sha256": "8d99f1e790879f484bb36f7eed06067fd895a5d78f410b97f6c0fc95f57cc318",
       "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.296.0:NAT-2026-07-18-004:material_refresh",
+      "entry_id": "NAT-2026-07-18-004",
+      "as_of_utc": "2026-12-20T17:04:02.983159Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.296.0",
+      "summary": "Senate cloture on the FY2027 NDAA failed 56–42, leaving the Iran-related veto and funding dispute unresolved.",
+      "provenance_path": "data/editorial_change_notes/10.296.0.json",
+      "provenance_sha256": "31153d9f323639158c33ddd1e7f7d409fcca9bf8732c2671fa1c7453f69f627e",
+      "note": "Materially refreshed after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.296.0:NAT-2026-09-17-005:material_refresh",
+      "entry_id": "NAT-2026-09-17-005",
+      "as_of_utc": "2026-12-20T17:04:02.983159Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.296.0",
+      "summary": "The Senate concurred in House amendments to S. 4668 by 71–27, clearing the college-sports bill for presidential disposition.",
+      "provenance_path": "data/editorial_change_notes/10.296.0.json",
+      "provenance_sha256": "31153d9f323639158c33ddd1e7f7d409fcca9bf8732c2671fa1c7453f69f627e",
+      "note": "Materially refreshed after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.296.0:NAT-2026-12-16-006:material_refresh",
+      "entry_id": "NAT-2026-12-16-006",
+      "as_of_utc": "2026-12-20T17:04:02.983159Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.296.0",
+      "summary": "The Senate concurred 73–25 in the House-amended conditional Section 702 extension, clearing it for presidential disposition.",
+      "provenance_path": "data/editorial_change_notes/10.296.0.json",
+      "provenance_sha256": "31153d9f323639158c33ddd1e7f7d409fcca9bf8732c2671fa1c7453f69f627e",
+      "note": "Materially refreshed after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.296.0:NAT-2026-12-20-001:added",
+      "entry_id": "NAT-2026-12-20-001",
+      "as_of_utc": "2026-12-20T17:04:02.983159Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.296.0",
+      "summary": "The Senate confirmed Brian Johnson for a five-year term as CFPB director; swearing-in and workforce-litigation decisions remain pending.",
+      "provenance_path": "data/editorial_change_notes/10.296.0.json",
+      "provenance_sha256": "31153d9f323639158c33ddd1e7f7d409fcca9bf8732c2671fa1c7453f69f627e",
+      "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
     }
   ],
   "reviews": [
@@ -201096,6 +201144,481 @@
       ],
       "unresolved_questions": [
         "Implementation, existing-rights development, any renewed revocation effort, litigation and possible permanent legislation remain unresolved."
+      ]
+    },
+    {
+      "review_id": "10.296.0:NAT-2026-07-18-004:2248c4621413",
+      "entry_id": "NAT-2026-07-18-004",
+      "content_sha256": "2248c4621413f75cd1466a2e3ccbfb3d4823c6c23c856a956f8412c7c0283015",
+      "reviewed_at": "2026-12-20T17:04:02.983159Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "eecaa6efac649ed192635117de82ab0dd26cf1cffd9ed28c05cc708e0111d466",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_iran",
+              "locator": "Reuters reported the presidential notice and disputed War Powers reset theory.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "b84893435009da9d86a2a95b8898c3afa8a568cb46de358b3c94baf9adadd873",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "c71e07399dba17806e036f72b4db609a959c8146252790e653a9c3b4f266a564",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_periodical_iran_war_powers_nov19",
+              "locator": "The official vote record establishes the November Senate rejection.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "dbedf301db3690bcef44f08eafdd46884f599a838973a14d9c1f6611eee5e5f7",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "house_clerk_hconres126_dec10_2026",
+              "locator": "The official House vote establishes passage of the later withdrawal resolution.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "ba8ed5aec0ba4d7d82b6b53430e6ecbf0e52890a4abd65e310c2156ef23f7ba4",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "660825ea891aad0b1f9662c6ed60cddb434166d10ca38715af7b113d0e103abf",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_sap_hconres126_dec10_2026",
+              "locator": "The administration's formal statement supplies its legal and policy objections.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "ca9271d24b9ac5e509e0df40bd67284b08d3920c65c98781e1a3dd3f94d358cb",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "8c8a41ba0a92f572297bf4fef5998358b497ebd061cd97a45d2e1aec2eb2078e",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_trump_iran_veto_dec14_2026",
+              "locator": "Reuters reports Trump's conditional veto and escalation statement.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "fe140102a43a30f5a28d584f029eaf8122dc8e27e5c9a3a32578abc36df384f5",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "abc_trump_iran_veto_dec13_2026",
+              "locator": "ABC independently reports the conditional statement.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "72160272a294d176fc0af59de2675fb01f0eddce6c5f1b46a7269f281fb69452",
+              "origin_group": "ABC News",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "6ff8b7314f1701285fd7908709b92da55add887afd451bba6e8c98b54fd33e2b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_daily_dec20_2026",
+              "locator": "The official chronology records failed cloture, the vote count and pro forma adjournment schedule.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "28b1cae6eb896e5e41b5afbb239fca9b3b343232ba9cb85cf60252975837ab96",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "37657e016899632b7749a0f1ddc61cc10701d04a5627f09460eedaf15664db8d",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_senate_ndaa_fisa_dec20_2026",
+              "locator": "Reuters reports the bill's scale, House difficulties, annual history and Iran-war context.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "31fffaf441ad8a61e5460caba35665fb2f106e6763609af607d5399055ed6fa1",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "90cc50cd6573a5b61b9b5e4f2218d3b2ec5fca709e7ec8d24f21aa6bcaec1095",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "3742473ee605d3b10db2873a0f23f951e0116d662246d58b2f8accab38de5396",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "3e7e383c25317707664f53c43810f468adf295e6d9938f846ea3b42728089f02",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "any revived defense bill, final Iran language, enacted authorization or funding limit, veto or override, implemented offensive operation, withdrawal or ceasefire, and judicial treatment of the competing claims."
+      ]
+    },
+    {
+      "review_id": "10.296.0:NAT-2026-09-17-005:603d971df0ab",
+      "entry_id": "NAT-2026-09-17-005",
+      "content_sha256": "603d971df0abefb989b7cb4a5d19a774bfe4c8aa18c0101e04b0e4338d93810f",
+      "reviewed_at": "2026-12-20T17:04:02.983159Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "6f58b69fe574cabaed70644609da62017f3951d999987950e015340265755679",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_daily_dec20_2026",
+              "locator": "The official chronology records initial cloture and final concurrence in the House amendments by 71–27.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "28b1cae6eb896e5e41b5afbb239fca9b3b343232ba9cb85cf60252975837ab96",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "a0d6a5ff35048b56ff2e8692325f68fb890407d394e24134eb50b4ecd442658e",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_college_sports_final_dec20_2026",
+              "locator": "AP describes the final bill's compensation, transfer, eligibility and antitrust terms.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "752e904491d76cd911e515b18899b16c238b2ddccd43ffbb9963b98ef3623de5",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "5f389743cabc74d42c766c8a4959e1e7efb7310910e1dd3482c03b49dfca0e80",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_college_sports_final_dec20_2026",
+              "locator": "AP identifies the House-added international-roster, coach-buyout and conference-consolidation provisions.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "752e904491d76cd911e515b18899b16c238b2ddccd43ffbb9963b98ef3623de5",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "5f27977aae2f10ef375f52a3df47242989274f40d2f5320b120ecb5f0f43467c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_college_sports_final_dec20_2026",
+              "locator": "AP reports Trump's prior support and the post-vote account while no disposition was located.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "752e904491d76cd911e515b18899b16c238b2ddccd43ffbb9963b98ef3623de5",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "2c3ab7e69857169896b026a7dbcbfe268188d9e4d9ddd87150349afe5ce98096",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_college_sports_final_dec20_2026",
+              "locator": "AP reports the competing supporter and critic positions without treating them as measured outcomes.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "752e904491d76cd911e515b18899b16c238b2ddccd43ffbb9963b98ef3623de5",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "90631cd5a56897f3fd47ffcb8b6b2a932a69f5abf1f8d23f8b071b84fccbd0fb",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "fd7d06f8e5413080257cdfd6d12d0fa6a716af9d148b6bebdb1dfb0636740fac",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "5600ebd61438563ba8d426674b0a48175ba66faa5136cebdef4e2a3a467a102e",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "presidential disposition, effective text, regulations and enforcement, athlete compensation and mobility, roster effects, litigation and measured school and sport outcomes."
+      ]
+    },
+    {
+      "review_id": "10.296.0:NAT-2026-12-16-006:5f04d601120b",
+      "entry_id": "NAT-2026-12-16-006",
+      "content_sha256": "5f04d601120b9bd3f20002f047890a912dd020114fd62bbb6d87b5b99eed5965",
+      "reviewed_at": "2026-12-20T17:04:02.983159Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "cf07deb3ead42d500fa968a1525c2a248ce96cc472b0e7514944beef73ee9ec1",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_daily_dec20_2026",
+              "locator": "The official chronology records Senate concurrence in the House amendment by 73–25.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "28b1cae6eb896e5e41b5afbb239fca9b3b343232ba9cb85cf60252975837ab96",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "fb2eb784aa73c738d27f832fa631a1fe8f6a7cb839249fa49f426fc24317edc2",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "govinfo_s1353_text_dec16_2026",
+              "locator": "The official text sets the June 17, 2027 repeal date and cessation rules.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "5f99e06c6e4805edba75e0422e1429746b966cf74c0efb4b528446f5697a8f0f",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "75ed1da5262c9af88d9ba0f844d7032d1e72ed4a60601748f97205832a18da83",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "govinfo_s1353_text_dec16_2026",
+              "locator": "The official text states the declassification, accounting, certification and notice conditions for effectiveness.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "5f99e06c6e4805edba75e0422e1429746b966cf74c0efb4b528446f5697a8f0f",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "4770ffe1a0953962008501208c1892073c1befe0ad2de9ea3821011267c2d625",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_fisa_reauth_dec15_2026",
+              "locator": "The White House states its national-security rationale for Section 702 reauthorization.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "7dbcfcccdb5959cf74b2461d7b923102734aa879132e2e08b2d0e0be63eb3a66",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "reuters_senate_ndaa_fisa_dec20_2026",
+              "locator": "Reuters reports the surveillance and civil-liberties dispute.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "31fffaf441ad8a61e5460caba35665fb2f106e6763609af607d5399055ed6fa1",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "342f39a920ec355bd4f8c26c3bf27353b5471f3ffc934967bf7b13c8633c6e39",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_daily_dec20_2026",
+              "locator": "The floor vote establishes congressional clearance but not later disclosure or implementation steps.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "28b1cae6eb896e5e41b5afbb239fca9b3b343232ba9cb85cf60252975837ab96",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "938f5563ca662b5bc16569014ae5335f39a264a740734e7b65ca88ab5a77ec77",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "1cb3da5ae55af716909b0cb914082a475f09bb02dfa56e908ca72b957004d157",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "b2396439b8fbdbf33d31a739e9226c7e62f2cfb60806b7bfc499f52708665337",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "presidential disposition, publication of the March 17 opinion, the Treasury accounting, DNI certification, effective statutory text, compliance audits, court findings and measured intelligence and privacy outcomes."
+      ]
+    },
+    {
+      "review_id": "10.296.0:NAT-2026-12-20-001:6f4533ad6cee",
+      "entry_id": "NAT-2026-12-20-001",
+      "content_sha256": "6f4533ad6ceeea4e65fd58ac56929d8de4d3ab68033950bb4b064a6fc3cb4ffa",
+      "reviewed_at": "2026-12-20T17:04:02.983159Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "4fd2146e2887c88c1dd7aa23aaedece441aa279f40f12213149c2d65b0f0b9ea",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_daily_dec20_2026",
+              "locator": "The official chronology records the 50–47 en bloc confirmation vote.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "28b1cae6eb896e5e41b5afbb239fca9b3b343232ba9cb85cf60252975837ab96",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "senate_floor_brian_johnson_dec18_2026",
+              "locator": "The official nomination list identifies Johnson and the five-year CFPB term.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "ad4270bb29e693411e4cfb83109f0e285ac6e6fa91731bccf30f05439941d0b6",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "21eba60556ac811eed358cc1a4989559f9e0b3ab8ab9f78643458bb0996c7503",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_cfpb_johnson_dec20_2026",
+              "locator": "Reuters reports Johnson's background and that his swearing-in time was unclear.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "33b8c60450993b34782898946bd88232ad1625efc96d179911ef4d070312511a",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "ed9b75735ed6976c8148b29f4d91da4945b756e850c8268bd23a193a81086f0c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_cfpb_johnson_dec20_2026",
+              "locator": "Reuters reports the court-approved 60-day review period and proposed workforce reductions.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "33b8c60450993b34782898946bd88232ad1625efc96d179911ef4d070312511a",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "e1af8271c8e9e5f2edac90daa9f5c8255e2b7f6839c1d064115f8ad9f7f5d8c7",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_cfpb_johnson_dec20_2026",
+              "locator": "Reuters reports Johnson's testimony, administration position, critics' response and judicial skepticism.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "33b8c60450993b34782898946bd88232ad1625efc96d179911ef4d070312511a",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "f71db8bcc517e33bcdfa8204a62bf93f08f3247f067f0851448149c60650a331",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_daily_dec20_2026",
+              "locator": "The official vote establishes confirmation only, not later agency action or outcomes.",
+              "inspected_at": "2026-12-20T17:04:02.983159Z",
+              "document_sha256": "28b1cae6eb896e5e41b5afbb239fca9b3b343232ba9cb85cf60252975837ab96",
+              "origin_group": "United States Senate",
+              "evidence_status": "implemented"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "0f39b05195f32f0469a538d9ca33388295b40495668e46d4b604510ca384c65b",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "9f4c2eb5948d71240b3669b0d8086cd7cb58ce5537fc240fb395455ad87f41b1",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "37ad47d952554fa66d444cf869a863331fcf0520dd3f3dd8c5a5be2fe52448dd",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "swearing-in, the 60-day litigation decision, court orders, staffing actions, enforcement and supervision activity, rules, recoveries and measured consumer outcomes."
       ]
     }
   ],

@@ -1,0 +1,62 @@
+{
+  "version": "10.296.0",
+  "checked_at_utc": "2026-12-20T17:04:02.983159Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-07-18-004",
+      "kind": "material_refresh",
+      "summary": "Senate cloture on the FY2027 NDAA failed 56–42, leaving the Iran-related veto and funding dispute unresolved."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "kind": "material_refresh",
+      "summary": "The Senate concurred in House amendments to S. 4668 by 71–27, clearing the college-sports bill for presidential disposition."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-006",
+      "kind": "material_refresh",
+      "summary": "The Senate concurred 73–25 in the House-amended conditional Section 702 extension, clearing it for presidential disposition."
+    },
+    {
+      "entry_id": "NAT-2026-12-20-001",
+      "kind": "added",
+      "summary": "The Senate confirmed Brian Johnson for a five-year term as CFPB director; swearing-in and workforce-litigation decisions remain pending."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "senate_daily_dec20_2026",
+      "normalized_summary": "The official Senate floor chronology records final passage of S. 4668 by 71–27, concurrence in S. 1353 by 73–25, failed NDAA cloture by 56–42, the 50–47 en bloc nominations vote and the pro forma adjournment schedule.",
+      "sha256": "28b1cae6eb896e5e41b5afbb239fca9b3b343232ba9cb85cf60252975837ab96"
+    },
+    {
+      "source_id": "ap_college_sports_final_dec20_2026",
+      "normalized_summary": "Associated Press independently reports final congressional passage and describes the compensation, transfer, antitrust, international-roster, coach-buyout and conference-consolidation provisions and competing views.",
+      "sha256": "752e904491d76cd911e515b18899b16c238b2ddccd43ffbb9963b98ef3623de5"
+    },
+    {
+      "source_id": "govinfo_s1353_text_dec16_2026",
+      "normalized_summary": "The official House-amended text sets the June 17, 2027 repeal date, ends certifications and acquisitions on that date, and conditions effectiveness on specified FISA Court and Judgment Fund disclosures and certifications.",
+      "sha256": "5f99e06c6e4805edba75e0422e1429746b966cf74c0efb4b528446f5697a8f0f"
+    },
+    {
+      "source_id": "reuters_senate_ndaa_fisa_dec20_2026",
+      "normalized_summary": "Reuters independently reports the 56–42 failed NDAA cloture vote, the $1.15 trillion bill and Iran-war context, and the 73–25 Senate passage of the Section 702 vehicle.",
+      "sha256": "31fffaf441ad8a61e5460caba35665fb2f106e6763609af607d5399055ed6fa1"
+    },
+    {
+      "source_id": "senate_floor_brian_johnson_dec18_2026",
+      "normalized_summary": "The official Senate floor activity identifies PN1079 as Brian Johnson's nomination for a five-year term as CFPB director and records its inclusion in the en bloc process.",
+      "sha256": "ad4270bb29e693411e4cfb83109f0e285ac6e6fa91731bccf30f05439941d0b6"
+    },
+    {
+      "source_id": "reuters_cfpb_johnson_dec20_2026",
+      "normalized_summary": "Reuters independently reports Johnson's 50–47 en bloc confirmation, background, pending swearing-in, the court-approved 60-day review period, proposed workforce cuts and his open-mind testimony.",
+      "sha256": "33b8c60450993b34782898946bd88232ad1625efc96d179911ef4d070312511a"
+    }
+  ],
+  "engineering_changes": [
+    "Advanced the existing deterministic Pages external-artifact cutoff by one day, preserving four December 19 aggregate ZIP files byte-for-byte at the accepted 10.295.0 SHA while restoring the staged-source budget. Canonical data, individual evidence packs and download history remain intact."
+  ],
+  "scope": "Exact-boundary review from 2026-12-20T05:04:22.691332Z through the December 20 noon cutoff; three same-event material refreshes and one new agency-leadership record without padding."
+}

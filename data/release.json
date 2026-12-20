@@ -1,41 +1,47 @@
 {
-  "version": "10.295.0",
+  "version": "10.296.0",
   "run_changes": {
     "added_entry_ids": [
-      "NAT-2026-12-18-010"
+      "NAT-2026-12-20-001"
     ],
     "refreshed_entry_ids": [
-      "NAT-2026-07-19-001"
+      "NAT-2026-07-18-004",
+      "NAT-2026-09-17-005",
+      "NAT-2026-12-16-006"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-19T06:15:42.562305Z",
-    "through_utc": "2026-12-20T05:04:22.691332Z",
+    "from_utc": "2026-12-20T05:04:22.691332Z",
+    "through_utc": "2026-12-20T17:04:02.983159Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through the December 20 midnight review, plus one explicitly disclosed evidence-bounded December 18 catch-up after the signed Chaco decision record became accessible. The Chaco event date remains December 18 and is not recast as post-boundary coverage."
+    "note": "Exact prior accepted boundary through the December 20 noon review. The separately disclosed November 20–December 3 selected catch-up gap remains unchanged."
   },
   "release_iso": "2026-12-20",
   "release_human": "December 20, 2026",
-  "checked_at": "2026-12-20 12:04 AM EST",
-  "previous_version": "10.294.0",
-  "previous_checked_at": "2026-12-19 1:15 AM EST",
-  "window_started_at": "2026-12-19T06:15:42.562305Z",
-  "window_ended_at": "2026-12-20T05:04:22.691332Z",
+  "checked_at": "2026-12-20 12:04 PM EST",
+  "previous_version": "10.295.0",
+  "previous_checked_at": "2026-12-20 12:04 AM EST",
+  "window_started_at": "2026-12-20T05:04:22.691332Z",
+  "window_ended_at": "2026-12-20T17:04:02.983159Z",
   "week_start": "2026-12-20",
   "week_end": "2026-12-26",
   "week_label": "December 20–26, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-07-19-001",
-    "NAT-2026-12-18-010"
+    "NAT-2026-07-18-004",
+    "NAT-2026-09-17-005",
+    "NAT-2026-12-16-006",
+    "NAT-2026-12-20-001"
   ],
   "added_entry_ids": [
-    "NAT-2026-12-18-010"
+    "NAT-2026-12-20-001"
   ],
   "refreshed_entry_ids": [
-    "NAT-2026-07-19-001"
+    "NAT-2026-07-18-004",
+    "NAT-2026-09-17-005",
+    "NAT-2026-12-16-006"
   ],
   "dedupe_resolutions": [
     {
@@ -1987,52 +1993,74 @@
       "target_id": "NAT-2026-12-18-010",
       "decision": "false_positive",
       "notes": "Duplicate review found no existing current-layer Chaco withdrawal decision. General energy and public-lands records concern different instruments, lands and legal effects."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "target_id": "NAT-2026-07-18-004",
+      "decision": "false_positive",
+      "notes": "The shared Senate Daily Press page is a floor chronology, not one event. S. 4668 concerns college-sports regulation; S. 4784 concerns defense authorization and the Iran-war dispute."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "target_id": "NAT-2026-12-16-006",
+      "decision": "false_positive",
+      "notes": "The shared overnight floor chronology records separate bills, votes and legal effects: college-sports regulation under S. 4668 and surveillance authority under S. 1353."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "target_id": "NAT-2026-12-20-001",
+      "decision": "false_positive",
+      "notes": "S. 4668 final passage and the en bloc CFPB nomination confirmation are distinct legislative and executive-personnel actions; the shared floor chronology is only a publication source."
+    },
+    {
+      "entry_id": "NAT-2026-07-18-004",
+      "target_id": "NAT-2026-12-16-006",
+      "decision": "false_positive",
+      "notes": "The NDAA cloture failure and Section 702 concurrence have different formal identifiers, subjects and outcomes despite appearing on the same Senate chronology."
+    },
+    {
+      "entry_id": "NAT-2026-07-18-004",
+      "target_id": "NAT-2026-12-20-001",
+      "decision": "false_positive",
+      "notes": "The defense-bill and Iran-war lifecycle is distinct from Brian Johnson's CFPB confirmation; a shared overnight Senate source does not merge the events."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-006",
+      "target_id": "NAT-2026-12-20-001",
+      "decision": "false_positive",
+      "notes": "S. 1353 surveillance legislation and PN1079 CFPB leadership confirmation are separate actions with different institutions, authorities and consequences."
     }
   ],
   "rejected_candidates": [
     {
-      "title": "Other December 19 Truth Social posts",
-      "reason": "Ten additional posts were image-only holiday, event or scenic material, including the newest 11:26 PM EST repost. They supplied no independently qualifying government action. The task-force text post was handled as a same-event refresh.",
+      "title": "Classified election-fraud and foreign-interference report announcement",
+      "reason": "Trump announced that a report was submitted and classified, but no report, official transmission record or independently verified findings were available. The post proves publication of the statement, not the report's accuracy.",
       "source_urls": [
-        "https://trump-archive.com/day/2026-12-19",
-        "https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996"
+        "https://truthsocial.com/@realDonaldTrump/117818580397816732",
+        "https://www.reuters.com/world/us/trump-says-report-election-fraud-foreign-interference-submitted-time-2026-12-20/"
       ]
     },
     {
-      "title": "Classified 2026 midterm intelligence assessment",
-      "reason": "ODNI announced completed classified transmission but disclosed no findings; no public assessment or stronger independent corroboration was located, so the procedural milestone was withheld rather than used to pad the release.",
+      "title": "Other new December 20 Truth Social posts",
+      "reason": "A media-show compliment and two reposts of commentary about diplomatic conversation supplied no independently qualifying government action. Media was inspected only through archive descriptions where playback was unavailable.",
       "source_urls": [
-        "https://x.com/ODNIgov/status/2134129623717814726",
-        "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump"
+        "https://www.trumpstruth.org/statuses/44001",
+        "https://www.trumpstruth.org/statuses/44005",
+        "https://www.trumpstruth.org/statuses/44006"
       ]
     },
     {
-      "title": "H.R. 11270 farm-bill signature",
-      "reason": "No authoritative presidential signature, veto or enactment record was located; the existing entry remains at cleared Congress.",
+      "title": "Rejected FTC and ambassador nominations",
+      "reason": "The formal Senate outcomes were reviewed but concerned routine personnel dispositions without a separately evidenced material national-policy consequence in this bounded run.",
       "source_urls": [
-        "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        "https://www.dailypress.senate.gov/saturday-december-19-2026/"
       ]
     },
     {
-      "title": "H.R. 7432 Fostering the Future Act disposition",
-      "reason": "White House headline and body language remained insufficient, and no authoritative signature, veto, slip law or enactment record was located.",
+      "title": "Health and clean-water legislative vehicles",
+      "reason": "The Senate floor chronology recorded late action on H.R. 2290 and H.R. 11424, but final text, presidential disposition and same-event canonical reconciliation were not completed by cutoff.",
       "source_urls": [
-        "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
-        "https://www.govinfo.gov/app/details/BILLS-119hr7432enr"
-      ]
-    },
-    {
-      "title": "Airline passenger-data constitutional complaint",
-      "reason": "The filed complaint remains an allegation-stage litigation lead; no judicial finding or evidence-complete lifecycle review was located by cutoff.",
-      "source_urls": [
-        "https://www.reuters.com/legal/government/trump-administration-sued-over-use-airline-passenger-data-immigration-arrests-2026-12-19/"
-      ]
-    },
-    {
-      "title": "Reported DOJ questioning attempt involving a Commerce export-control official",
-      "reason": "The consequential account continued to rely mainly on unnamed sources and lacked a second independent confirmation.",
-      "source_urls": [
-        "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/"
+        "https://www.dailypress.senate.gov/saturday-december-19-2026/"
       ]
     },
     {
@@ -2050,13 +2078,13 @@
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-20T05:04:22.691332Z",
-    "checked_at_eastern": "2026-12-20 12:04 AM EST",
+    "checked_at_utc": "2026-12-20T17:04:02.983159Z",
+    "checked_at_eastern": "2026-12-20 12:04 PM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Trump TV retained the previously observed stream identifier. Two December 19 library uploads were inspected at the metadata level. No footage or complete transcript was retrieved, no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
+    "summary": "Trump TV retained the previously observed stream identifier. The newest dated library items remained the two December 19 uploads reviewed in the prior release. No footage or complete transcript was retrieved, no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -2114,25 +2142,25 @@
     ]
   },
   "truth_social_inspection": {
-    "new_posts": 11,
-    "new_text_reviewed": 1,
-    "new_media_reviewed": 10,
+    "new_posts": 4,
+    "new_text_reviewed": 2,
+    "new_media_reviewed": 2,
     "new_media_pending": 0,
     "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-20T05:08:59.155352Z",
-    "checked_at_eastern": "2026-12-20 12:08:59 AM EST",
+    "checked_at_utc": "2026-12-20T17:04:02.983159Z",
+    "checked_at_eastern": "2026-12-20 12:04 PM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
-    "latest_observed_official_post_id": "117815559713358996",
-    "latest_observed_official_post_at_utc": "2026-12-20T04:26:00Z",
-    "latest_observed_official_post_at_eastern": "2026-12-19 11:26 PM EST",
-    "latest_observed_official_post_url": "https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996",
+    "latest_observed_official_post_id": "117818584345696534",
+    "latest_observed_official_post_at_utc": "2026-12-20T12:15:00Z",
+    "latest_observed_official_post_at_eastern": "2026-12-20 7:15 AM EST",
+    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117818584345696534",
     "counts": {
-      "official_archive_items_reviewed": 11,
-      "text_posts": 1,
-      "media_or_repost_items": 10
+      "official_archive_items_reviewed": 4,
+      "text_posts": 2,
+      "media_or_repost_items": 2
     },
-    "note": "The validated CNN fallback refreshed at the start of the run but remained stale, with its newest retained item at December 10 at 2:12:15 PM EST. Independent inspection of the official-linked archive located 11 newer December 19 items. The newest was a holiday-image repost at 11:26 PM EST. One 8:54 PM task-force statement produced a same-event canonical refresh; the other ten posts were nonqualifying image, event or holiday material. Claims inside the text post were not treated as independently verified."
+    "note": "The validated CNN fallback refreshed at the start of the run but remained stale, with its newest retained item at December 10 at 2:12:15 PM EST. Independent official-linked archive inspection located four newer posts after the prior snapshot boundary; the newest was posted December 20 at 7:15 AM EST. The classified-report statement was withheld because no report or independently verified findings were available; the other three posts were nonqualifying media commentary. Claims inside posts were not treated as independently verified."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -2144,33 +2172,34 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-20 12:04 AM EST",
-    "checked_at_utc": "2026-12-20T05:04:22.691332Z",
-    "summary": "All four registered project pages were rechecked as discovery inputs. Trump Archive directly displayed 16,611 total items, 13,768 Truth Social posts and 2,159 speeches/transcripts, so those three distinct measurements were updated. UndoTrump and the Immigration Policy Tracking Project retained their accepted measurements. Record47 exposed inconsistent dynamic surfaces, so accepted measurements were retained. Units remain separate, never summed, and zero external items entered the canonical archive by default.",
+    "checked_at": "2026-12-20 12:04 PM EST",
+    "checked_at_utc": "2026-12-20T17:04:02.983159Z",
+    "summary": "All four registered project pages were rechecked as discovery inputs. Trump Archive displayed 16,622 total items, 13,779 Truth Social posts and 2,159 speeches/transcripts; IPTP displayed 1,869 actions; Record47 displayed 8,421 entries, 333 reversals/conflicts, 7,142 social posts and 6,087 primary sources; UndoTrump remained at 1,264 actions. Units remain separate, never summed, and zero external items entered the canonical archive by default.",
     "updated_archives": [
-      "trump_archive"
-    ],
-    "unchanged_archives": [
-      "undotrump",
-      "immigration_policy_tracking_project"
-    ],
-    "observed_changed_archives": [
-      "trump_archive"
-    ],
-    "access_gap_archives": [
+      "trump_archive",
+      "immigration_policy_tracking_project",
       "record47"
     ],
+    "unchanged_archives": [
+      "undotrump"
+    ],
+    "observed_changed_archives": [
+      "trump_archive",
+      "immigration_policy_tracking_project",
+      "record47"
+    ],
+    "access_gap_archives": [],
     "scope_reconciliation_archives": [
       "record47"
     ]
   },
-  "editorial_notes": "Added the signed Chaco no-action decision after the primary record became accessible, preserving its valid-existing-rights and time-limit constraints. Materially refreshed the stable election-files record after Trump announced that the Government Transparency Task Force would continue through January 28, 2027; claims inside the post and promised future releases were not treated as verified. The classified ODNI procedural milestone was withheld because no findings or stronger independent corroboration were public.",
+  "editorial_notes": "Published one new CFPB leadership record and materially refreshed three existing congressional lifecycle records after exact-boundary research and same-event deduplication. The December 20 classified-report post remains a lead, not proof of findings. No correction was required. The November 20–December 3 selected catch-up disclosure and entry-package timestamp baseline are preserved.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-20T05:04:22.691332Z",
+    "checked_at_utc": "2026-12-20T17:04:02.983159Z",
     "result": "no_material_change",
     "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed."
   },

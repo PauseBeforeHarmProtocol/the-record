@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-CUTOFF = "2026-12-19"
+CUTOFF = "2026-12-20"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
 ADDITIONAL_SOURCE_COMMIT = "846ef64803ce7adb60f486179cd7608b810771c9"
 DECEMBER_9_SOURCE_COMMIT = "062578cc02f995e9fcda17ae9fc65ce46fd61ce9"
@@ -23,8 +23,9 @@ DECEMBER_15_NOON_SOURCE_COMMIT = "17ac717172edd00a0843d52277bd0cc4b42847ff"
 DECEMBER_15_AFTERNOON_SOURCE_COMMIT = "c0aee46cd30ca0316c903e996ead89b435c75301"
 DECEMBER_17_NOON_SOURCE_COMMIT = "f0a303de47d68b54578e620ba43e6943e477ab4d"
 DECEMBER_18_SOURCE_COMMIT = "bb651751efd05dc8879c03469582c4ff662b8a2f"
+DECEMBER_20_SOURCE_COMMIT = "b997a04862075cb1f8dc8cf08ac9ff2b11e564a6"
 MAX_STAGED_SOURCE_BYTES = 650_000_000
-EXPECTED_EXTERNAL_COUNT = 630
+EXPECTED_EXTERNAL_COUNT = 634
 CURRENT_VERSION = json.loads((ROOT / "data/release.json").read_text())["version"]
 RETAINED_LEGACY_PACKS = {
     "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
@@ -84,6 +85,7 @@ def records(paths: list[Path]) -> list[dict[str, object]]:
         DECEMBER_15_AFTERNOON_SOURCE_COMMIT: source_tree(DECEMBER_15_AFTERNOON_SOURCE_COMMIT),
         DECEMBER_17_NOON_SOURCE_COMMIT: source_tree(DECEMBER_17_NOON_SOURCE_COMMIT),
         DECEMBER_18_SOURCE_COMMIT: source_tree(DECEMBER_18_SOURCE_COMMIT),
+        DECEMBER_20_SOURCE_COMMIT: source_tree(DECEMBER_20_SOURCE_COMMIT),
     }
     result = []
     for path in paths:
@@ -121,9 +123,9 @@ def manifest_bytes(items: list[dict[str, object]]) -> bytes:
     payload = {
         "schema_version": "1.0.0",
         "source_commit": SOURCE_COMMIT,
-        "source_commits": [SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT, DECEMBER_10_SOURCE_COMMIT, DECEMBER_11_SOURCE_COMMIT, DECEMBER_15_SOURCE_COMMIT, DECEMBER_15_NOON_SOURCE_COMMIT, DECEMBER_15_AFTERNOON_SOURCE_COMMIT, DECEMBER_17_NOON_SOURCE_COMMIT, DECEMBER_18_SOURCE_COMMIT],
+        "source_commits": [SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT, DECEMBER_10_SOURCE_COMMIT, DECEMBER_11_SOURCE_COMMIT, DECEMBER_15_SOURCE_COMMIT, DECEMBER_15_NOON_SOURCE_COMMIT, DECEMBER_15_AFTERNOON_SOURCE_COMMIT, DECEMBER_17_NOON_SOURCE_COMMIT, DECEMBER_18_SOURCE_COMMIT, DECEMBER_20_SOURCE_COMMIT],
         "cutoff_rule": (
-            "Root aggregate ZIP/PDF artifacts dated before 2026-12-19, except the active "
+            "Root aggregate ZIP/PDF artifacts dated before 2026-12-20, except the active "
             "release, are served from exact accepted Git commits; three immutable July 18 candidate packs remain "
             "inside the Pages deployment. Canonical data and Git history remain unchanged."
         ),
