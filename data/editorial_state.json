@@ -13273,6 +13273,30 @@
       "provenance_path": "data/editorial_change_notes/10.294.0.json",
       "provenance_sha256": "a77816c0f26804d29bcf5bd737af05c568d95a6c7862d875f61212ff02accf4e",
       "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.295.0:NAT-2026-07-19-001:material_refresh",
+      "entry_id": "NAT-2026-07-19-001",
+      "as_of_utc": "2026-12-20T05:04:22.691332Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.295.0",
+      "summary": "Trump extended Government Transparency Task Force work through January 28, 2027 and forecast further declassification; no underlying claim or future release was treated as verified.",
+      "provenance_path": "data/editorial_change_notes/10.295.0.json",
+      "provenance_sha256": "8d99f1e790879f484bb36f7eed06067fd895a5d78f410b97f6c0fc95f57cc318",
+      "note": "Materially refreshed after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.295.0:NAT-2026-12-18-010:added",
+      "entry_id": "NAT-2026-12-18-010",
+      "as_of_utc": "2026-12-20T05:04:22.691332Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.295.0",
+      "summary": "BLM signed a no-action decision canceling the proposed Chaco withdrawal revocation and retaining Public Land Order 7923 unchanged, subject to valid existing rights.",
+      "provenance_path": "data/editorial_change_notes/10.295.0.json",
+      "provenance_sha256": "8d99f1e790879f484bb36f7eed06067fd895a5d78f410b97f6c0fc95f57cc318",
+      "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
     }
   ],
   "reviews": [
@@ -200421,140 +200445,658 @@
       "entry_id": "NAT-2026-09-15-013",
       "content_sha256": "216edad0956d9992691c2cfe959010cbdfd2dd6e44de8a77b6a888d91b6d010b",
       "reviewed_at": "2026-12-19T06:15:42.562305Z",
-      "reviewer": {"name": "OpenAI Codex editorial maintenance", "kind": "ai_assisted"},
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
       "claims": [
         {
-          "fact_index": 0, "fact_sha256": "a9efe8a79b1f5b59ca13b7ae3db84bc419f7be10fd9117b2914146e3d1cd4cb5", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "meeks_israel_bomb_hold_sep16", "locator": "Meeks's official statement confirms his informal-review hold and stated civilian-protection and legal-use concerns.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "1c5245e2313459ba7de6509a969a4c130e94e234f09cdd0f8ed23c7e8806c3d6", "origin_group": "U.S. House Committee on Foreign Affairs", "evidence_status": "announced"}]
+          "fact_index": 0,
+          "fact_sha256": "a9efe8a79b1f5b59ca13b7ae3db84bc419f7be10fd9117b2914146e3d1cd4cb5",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "meeks_israel_bomb_hold_sep16",
+              "locator": "Meeks's official statement confirms his informal-review hold and stated civilian-protection and legal-use concerns.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "1c5245e2313459ba7de6509a969a4c130e94e234f09cdd0f8ed23c7e8806c3d6",
+              "origin_group": "U.S. House Committee on Foreign Affairs",
+              "evidence_status": "announced"
+            }
+          ]
         },
         {
-          "fact_index": 1, "fact_sha256": "53e027459f727c319ea51f4547fc1222fbd19c511657c65b8c36124b9577beac", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "reuters_israel_notification_dec19_2026", "locator": "Reuters reported formal congressional notification of nearly $7 billion in proposed Israel transfers, including the previously held heavy-bomb package, without establishing contracts or deliveries.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "d211ebc47e83f07d00c312be0a24e6995afb5363c31abb47578a752261cb10ab", "origin_group": "Reuters", "evidence_status": "reported"}]
+          "fact_index": 1,
+          "fact_sha256": "53e027459f727c319ea51f4547fc1222fbd19c511657c65b8c36124b9577beac",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_israel_notification_dec19_2026",
+              "locator": "Reuters reported formal congressional notification of nearly $7 billion in proposed Israel transfers, including the previously held heavy-bomb package, without establishing contracts or deliveries.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "d211ebc47e83f07d00c312be0a24e6995afb5363c31abb47578a752261cb10ab",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
         },
         {
-          "fact_index": 2, "fact_sha256": "86cbbdfcd712ec3b009942620ef62ddf2bce11f5f318d7d5ae1436afe536ce69", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "sf_rc_israel_sale_dec18_2026", "locator": "Senate Foreign Relations Ranking Member Jeanne Shaheen said the State Department was authorizing $6 billion in offensive weapons to Israel despite her longstanding holds and urged reversal.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "9f89bd1ad90e1377a4a7526b0840032dbcde0e771cc389732e524f0338c0b3d1", "origin_group": "U.S. Senate Committee on Foreign Relations", "evidence_status": "announced"}]
+          "fact_index": 2,
+          "fact_sha256": "86cbbdfcd712ec3b009942620ef62ddf2bce11f5f318d7d5ae1436afe536ce69",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "sf_rc_israel_sale_dec18_2026",
+              "locator": "Senate Foreign Relations Ranking Member Jeanne Shaheen said the State Department was authorizing $6 billion in offensive weapons to Israel despite her longstanding holds and urged reversal.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "9f89bd1ad90e1377a4a7526b0840032dbcde0e771cc389732e524f0338c0b3d1",
+              "origin_group": "U.S. Senate Committee on Foreign Relations",
+              "evidence_status": "announced"
+            }
+          ]
         },
         {
-          "fact_index": 3, "fact_sha256": "5e29b273a79bc23e46d095724a809537352641c22b034fd9094b9e1d3af3af65", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "sf_rc_israel_sale_dec18_2026", "locator": "Shaheen's named official statement gives the strongest relevant congressional response and grounds for urging reversal.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "9f89bd1ad90e1377a4a7526b0840032dbcde0e771cc389732e524f0338c0b3d1", "origin_group": "U.S. Senate Committee on Foreign Relations", "evidence_status": "announced"}]
+          "fact_index": 3,
+          "fact_sha256": "5e29b273a79bc23e46d095724a809537352641c22b034fd9094b9e1d3af3af65",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "sf_rc_israel_sale_dec18_2026",
+              "locator": "Shaheen's named official statement gives the strongest relevant congressional response and grounds for urging reversal.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "9f89bd1ad90e1377a4a7526b0840032dbcde0e771cc389732e524f0338c0b3d1",
+              "origin_group": "U.S. Senate Committee on Foreign Relations",
+              "evidence_status": "announced"
+            }
+          ]
         },
         {
-          "fact_index": 4, "fact_sha256": "512695f80cd2453b6303c8518caa249c75015200ef773cb45c28c840eb76a5be", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "reuters_israel_notification_dec19_2026", "locator": "Reuters reported a proposal and formal-notification stage, not an emergency determination, contract, delivery or measured battlefield effect.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "d211ebc47e83f07d00c312be0a24e6995afb5363c31abb47578a752261cb10ab", "origin_group": "Reuters", "evidence_status": "reported"}]
+          "fact_index": 4,
+          "fact_sha256": "512695f80cd2453b6303c8518caa249c75015200ef773cb45c28c840eb76a5be",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_israel_notification_dec19_2026",
+              "locator": "Reuters reported a proposal and formal-notification stage, not an emergency determination, contract, delivery or measured battlefield effect.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "d211ebc47e83f07d00c312be0a24e6995afb5363c31abb47578a752261cb10ab",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
         }
       ],
       "reasoning_review": [
-        {"field": "significance", "text_sha256": "ae9ca14d880dcde222c4e69d4f73b55866daf1c69d3a0a57d9e7c6c4d3333c0c", "review_note": "Separately reviewed to distinguish formal notification from contract, delivery or measured effect."},
-        {"field": "goalpost", "text_sha256": "ce0f8ce6f66c3760d27dd07f9e58100b6d2e1a0089b51b040994a54224195d43", "review_note": "Separately reviewed to preserve the strongest relevant administration and congressional positions and measurable tests."},
-        {"field": "maybe_therefore", "text_sha256": "d4233765cff78d4b6a0dffbb2c565c4964595ec4d6835db1fecf07592115581d", "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."}
+        {
+          "field": "significance",
+          "text_sha256": "ae9ca14d880dcde222c4e69d4f73b55866daf1c69d3a0a57d9e7c6c4d3333c0c",
+          "review_note": "Separately reviewed to distinguish formal notification from contract, delivery or measured effect."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "ce0f8ce6f66c3760d27dd07f9e58100b6d2e1a0089b51b040994a54224195d43",
+          "review_note": "Separately reviewed to preserve the strongest relevant administration and congressional positions and measurable tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "d4233765cff78d4b6a0dffbb2c565c4964595ec4d6835db1fecf07592115581d",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
       ],
-      "unresolved_questions": ["Congressional review, any emergency determination, contracts, financing obligations, delivery, end-use monitoring and measured effects remain unresolved."]
+      "unresolved_questions": [
+        "Congressional review, any emergency determination, contracts, financing obligations, delivery, end-use monitoring and measured effects remain unresolved."
+      ]
     },
     {
       "review_id": "10.294.0:NAT-2026-12-18-007:962634f087ff",
       "entry_id": "NAT-2026-12-18-007",
       "content_sha256": "962634f087ffc438ae20426214b1726f684c3de05f8b75ecc91a131ec52a03eb",
       "reviewed_at": "2026-12-19T06:15:42.562305Z",
-      "reviewer": {"name": "OpenAI Codex editorial maintenance", "kind": "ai_assisted"},
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
       "claims": [
         {
-          "fact_index": 0, "fact_sha256": "bb29ac6abd54becf391d91b5e6bd6fcb7b4c732f7c5658a3c4f8887d9ea6c9c8", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dea_marijuana_recommendation_dec18_2026", "locator": "DEA Chief Administrative Law Judge Derek Julius recommended that marijuana not already in Schedule III remain in Schedule I, allowed 20 days for exceptions and left the final decision to the DEA administrator.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb", "origin_group": "Drug Enforcement Administration", "evidence_status": "proposed"}]
+          "fact_index": 0,
+          "fact_sha256": "bb29ac6abd54becf391d91b5e6bd6fcb7b4c732f7c5658a3c4f8887d9ea6c9c8",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dea_marijuana_recommendation_dec18_2026",
+              "locator": "DEA Chief Administrative Law Judge Derek Julius recommended that marijuana not already in Schedule III remain in Schedule I, allowed 20 days for exceptions and left the final decision to the DEA administrator.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb",
+              "origin_group": "Drug Enforcement Administration",
+              "evidence_status": "proposed"
+            }
+          ]
         },
         {
-          "fact_index": 1, "fact_sha256": "2e359c193e8405ba60f95c08632a6197b9b86b303ff242816c5924fbc9bdc708", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dea_marijuana_recommendation_dec18_2026", "locator": "The primary document is styled as a recommended decision and preserves the administrator's final-decision authority.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb", "origin_group": "Drug Enforcement Administration", "evidence_status": "proposed"}]
+          "fact_index": 1,
+          "fact_sha256": "2e359c193e8405ba60f95c08632a6197b9b86b303ff242816c5924fbc9bdc708",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dea_marijuana_recommendation_dec18_2026",
+              "locator": "The primary document is styled as a recommended decision and preserves the administrator's final-decision authority.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb",
+              "origin_group": "Drug Enforcement Administration",
+              "evidence_status": "proposed"
+            }
+          ]
         },
         {
-          "fact_index": 2, "fact_sha256": "e7bf0815b7c042e12dad610e453173629e76a54be499924abe4a78d4c49f6fdb", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dea_marijuana_recommendation_dec18_2026", "locator": "The recommendation expressly excludes marijuana already placed in Schedule III under the April 2026 final rule.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb", "origin_group": "Drug Enforcement Administration", "evidence_status": "proposed"}]
+          "fact_index": 2,
+          "fact_sha256": "e7bf0815b7c042e12dad610e453173629e76a54be499924abe4a78d4c49f6fdb",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dea_marijuana_recommendation_dec18_2026",
+              "locator": "The recommendation expressly excludes marijuana already placed in Schedule III under the April 2026 final rule.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb",
+              "origin_group": "Drug Enforcement Administration",
+              "evidence_status": "proposed"
+            }
+          ]
         },
         {
-          "fact_index": 3, "fact_sha256": "9233a74dd28c3388b2f789f8869ca4c5404ef160c90a0544a766dff942cb7a99", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dea_marijuana_recommendation_dec18_2026", "locator": "The recommended decision finds the government's record insufficient for the marijuana category remaining in Schedule I under the current bifurcated scheduling framework.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb", "origin_group": "Drug Enforcement Administration", "evidence_status": "proposed"}]
+          "fact_index": 3,
+          "fact_sha256": "9233a74dd28c3388b2f789f8869ca4c5404ef160c90a0544a766dff942cb7a99",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dea_marijuana_recommendation_dec18_2026",
+              "locator": "The recommended decision finds the government's record insufficient for the marijuana category remaining in Schedule I under the current bifurcated scheduling framework.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "290416eb69301d1a1fc6cd861f601dcc666aa76b006449a727c20ef2e5ff7abb",
+              "origin_group": "Drug Enforcement Administration",
+              "evidence_status": "proposed"
+            }
+          ]
         },
         {
-          "fact_index": 4, "fact_sha256": "99a753a5d528f3cd7d739c09e22e34cfa7e5c4a91577b64bbfcdfc8aa8e3ab18", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "reuters_marijuana_recommendation_dec18_2026", "locator": "Reuters independently reported the nonbinding recommendation and immediate cannabis-stock reaction without treating it as a final scheduling order.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "2756c1f55b5850c0f0c994c40fe8cb5a05fd77ee2a37bef717f0449e19a91b7c", "origin_group": "Reuters", "evidence_status": "reported"}]
+          "fact_index": 4,
+          "fact_sha256": "99a753a5d528f3cd7d739c09e22e34cfa7e5c4a91577b64bbfcdfc8aa8e3ab18",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_marijuana_recommendation_dec18_2026",
+              "locator": "Reuters independently reported the nonbinding recommendation and immediate cannabis-stock reaction without treating it as a final scheduling order.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "2756c1f55b5850c0f0c994c40fe8cb5a05fd77ee2a37bef717f0449e19a91b7c",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
         }
       ],
       "reasoning_review": [
-        {"field": "significance", "text_sha256": "c09de696a622018a23a394b582a8a63605b348fa83ecd28e7bac43e554f3493b", "review_note": "Separately reviewed to distinguish a formal recommendation from binding scheduling action."},
-        {"field": "goalpost", "text_sha256": "41137b877775fae4512f79863b811423924fdc9fd6332de08bc7ebbbdf059133", "review_note": "Separately reviewed to preserve the decision's stated evidentiary basis and the final-order tests."},
-        {"field": "maybe_therefore", "text_sha256": "02bcb2c6080d00ff28fe3e754047313d34d2f84ae5412fa9e8fdc35f0bbae21a", "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."}
+        {
+          "field": "significance",
+          "text_sha256": "c09de696a622018a23a394b582a8a63605b348fa83ecd28e7bac43e554f3493b",
+          "review_note": "Separately reviewed to distinguish a formal recommendation from binding scheduling action."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "41137b877775fae4512f79863b811423924fdc9fd6332de08bc7ebbbdf059133",
+          "review_note": "Separately reviewed to preserve the decision's stated evidentiary basis and the final-order tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "02bcb2c6080d00ff28fe3e754047313d34d2f84ae5412fa9e8fdc35f0bbae21a",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
       ],
-      "unresolved_questions": ["Party exceptions, the DEA administrator's final order, litigation, enforcement practice and measured outcomes remain unresolved."]
+      "unresolved_questions": [
+        "Party exceptions, the DEA administrator's final order, litigation, enforcement practice and measured outcomes remain unresolved."
+      ]
     },
     {
       "review_id": "10.294.0:NAT-2026-12-18-008:d1d7cee4cc0c",
       "entry_id": "NAT-2026-12-18-008",
       "content_sha256": "d1d7cee4cc0c0457934c0f11c3f3435988c6348d6b859f2ce25bd1c2bb31f0e8",
       "reviewed_at": "2026-12-19T06:15:42.562305Z",
-      "reviewer": {"name": "OpenAI Codex editorial maintenance", "kind": "ai_assisted"},
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
       "claims": [
         {
-          "fact_index": 0, "fact_sha256": "95f444107ac52d8ca949d91da59ca8e8e00d95e3e3a4961dbded74c3a4e7f486", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dcd_luna_gutierrez_opinion_dec18_2026", "locator": "The filed D.D.C. opinion in Luna Gutierrez v. Mullin granted partial summary judgment and set aside the general-purpose Guantánamo detention policy.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769", "origin_group": "U.S. District Court for the District of Columbia", "evidence_status": "enjoined"}]
+          "fact_index": 0,
+          "fact_sha256": "95f444107ac52d8ca949d91da59ca8e8e00d95e3e3a4961dbded74c3a4e7f486",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dcd_luna_gutierrez_opinion_dec18_2026",
+              "locator": "The filed D.D.C. opinion in Luna Gutierrez v. Mullin granted partial summary judgment and set aside the general-purpose Guantánamo detention policy.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "enjoined"
+            }
+          ]
         },
         {
-          "fact_index": 1, "fact_sha256": "ad849356f058d2a1007356807c341e2f08e66937b9c9b9bc9a8463d8d9ca54b3", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dcd_luna_gutierrez_opinion_dec18_2026", "locator": "The opinion holds that the INA does not authorize removal-pending detention outside the United States and finds the agency choice arbitrary and capricious.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769", "origin_group": "U.S. District Court for the District of Columbia", "evidence_status": "enjoined"}]
+          "fact_index": 1,
+          "fact_sha256": "ad849356f058d2a1007356807c341e2f08e66937b9c9b9bc9a8463d8d9ca54b3",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dcd_luna_gutierrez_opinion_dec18_2026",
+              "locator": "The opinion holds that the INA does not authorize removal-pending detention outside the United States and finds the agency choice arbitrary and capricious.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "enjoined"
+            }
+          ]
         },
         {
-          "fact_index": 2, "fact_sha256": "fb3225f9db0d16c7940eabb1e14a90c2dccd509bf819de06c7f1d7ce80814850", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dcd_luna_gutierrez_opinion_dec18_2026", "locator": "The opinion's administrative record states 797 transfers, $21.9 million in DoD flight costs and nearly $16.5 million in DHS contract costs for the specified periods.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769", "origin_group": "U.S. District Court for the District of Columbia", "evidence_status": "measured"}]
+          "fact_index": 2,
+          "fact_sha256": "fb3225f9db0d16c7940eabb1e14a90c2dccd509bf819de06c7f1d7ce80814850",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dcd_luna_gutierrez_opinion_dec18_2026",
+              "locator": "The opinion's administrative record states 797 transfers, $21.9 million in DoD flight costs and nearly $16.5 million in DHS contract costs for the specified periods.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "measured"
+            }
+          ]
         },
         {
-          "fact_index": 3, "fact_sha256": "5c03d3efe4d40241bd5d360de77d658eaccad51f3eed214e3c0a205676f68fbe", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "dcd_luna_gutierrez_opinion_dec18_2026", "locator": "The court vacated the policy and granted APA declaratory relief without invalidating individual removal orders or deciding every constitutional claim.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769", "origin_group": "U.S. District Court for the District of Columbia", "evidence_status": "enjoined"}]
+          "fact_index": 3,
+          "fact_sha256": "5c03d3efe4d40241bd5d360de77d658eaccad51f3eed214e3c0a205676f68fbe",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "dcd_luna_gutierrez_opinion_dec18_2026",
+              "locator": "The court vacated the policy and granted APA declaratory relief without invalidating individual removal orders or deciding every constitutional claim.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "75171f342d8dba202dba9207444ad073b4c9113af9fb810606290c150be5b769",
+              "origin_group": "U.S. District Court for the District of Columbia",
+              "evidence_status": "enjoined"
+            }
+          ]
         },
         {
-          "fact_index": 4, "fact_sha256": "5ba7fc0130e07236b6bae1f39b6d6d37e8a42824ddd8aa36fd2c3e8944fa2c8a", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "reuters_guantanamo_detention_ruling_dec18_2026", "locator": "Reuters independently reported the ruling and DHS general counsel James Percival's judicial-activism criticism; no appellate stay was reported.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "1f66dfcb96f98a89a758f7227a958ac557f8f84c19711c8cd3b1c99cfd7a8f07", "origin_group": "Reuters", "evidence_status": "reported"}]
+          "fact_index": 4,
+          "fact_sha256": "5ba7fc0130e07236b6bae1f39b6d6d37e8a42824ddd8aa36fd2c3e8944fa2c8a",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_guantanamo_detention_ruling_dec18_2026",
+              "locator": "Reuters independently reported the ruling and DHS general counsel James Percival's judicial-activism criticism; no appellate stay was reported.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "1f66dfcb96f98a89a758f7227a958ac557f8f84c19711c8cd3b1c99cfd7a8f07",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
         }
       ],
       "reasoning_review": [
-        {"field": "significance", "text_sha256": "2b6289ba509d0f5f94eccbf14ed2dbce19b76ebcaacb1f442a0e427ff1791967", "review_note": "Separately reviewed to distinguish the vacated national policy from individual removal orders and possible appeal."},
-        {"field": "goalpost", "text_sha256": "0dfac0fa40332400fcde2a8269857b68f31ae1630f3946dc5ceb8c0013b9e801", "review_note": "Separately reviewed to preserve the court's holding, administration response and measurable appellate tests."},
-        {"field": "maybe_therefore", "text_sha256": "c4770020b323f4e5f31c9f61a0694db93a71d5e814f356d49b58d628edd111b1", "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."}
+        {
+          "field": "significance",
+          "text_sha256": "2b6289ba509d0f5f94eccbf14ed2dbce19b76ebcaacb1f442a0e427ff1791967",
+          "review_note": "Separately reviewed to distinguish the vacated national policy from individual removal orders and possible appeal."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "0dfac0fa40332400fcde2a8269857b68f31ae1630f3946dc5ceb8c0013b9e801",
+          "review_note": "Separately reviewed to preserve the court's holding, administration response and measurable appellate tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "c4770020b323f4e5f31c9f61a0694db93a71d5e814f356d49b58d628edd111b1",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
       ],
-      "unresolved_questions": ["Appeal, any stay, cessation or resumption of transfers, revised policy and final appellate judgment remain unresolved."]
+      "unresolved_questions": [
+        "Appeal, any stay, cessation or resumption of transfers, revised policy and final appellate judgment remain unresolved."
+      ]
     },
     {
       "review_id": "10.294.0:NAT-2026-12-18-009:0a775419ff5c",
       "entry_id": "NAT-2026-12-18-009",
       "content_sha256": "0a775419ff5c7473b204e4a44814695e19ebe0803741d0bd7a68564050024807",
       "reviewed_at": "2026-12-19T06:15:42.562305Z",
-      "reviewer": {"name": "OpenAI Codex editorial maintenance", "kind": "ai_assisted"},
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
       "claims": [
         {
-          "fact_index": 0, "fact_sha256": "a7a4553103281e18d74ba38ab456a8b0d11bf95bd90ff9805b65cdbbbdf6583a", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "wh_somali_refugee_termination_dec18_2026", "locator": "The White House fact sheet says Secretary Rubio made the formal determination and authorized DHS to begin individual removal proceedings without itself completing any removal.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "87c6cac7f6f4bbe0cc6d71db2a99a1e3d5b7d7b8f6ea6801e5297c5b18ce8e57", "origin_group": "The White House / Department of State", "evidence_status": "ordered"}]
+          "fact_index": 0,
+          "fact_sha256": "a7a4553103281e18d74ba38ab456a8b0d11bf95bd90ff9805b65cdbbbdf6583a",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_somali_refugee_termination_dec18_2026",
+              "locator": "The White House fact sheet says Secretary Rubio made the formal determination and authorized DHS to begin individual removal proceedings without itself completing any removal.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "87c6cac7f6f4bbe0cc6d71db2a99a1e3d5b7d7b8f6ea6801e5297c5b18ce8e57",
+              "origin_group": "The White House / Department of State",
+              "evidence_status": "ordered"
+            }
+          ]
         },
         {
-          "fact_index": 1, "fact_sha256": "2b8b2ad7fe4b6f1088f819e47319baf8233bf7fc7e5896abd6cb42244c26043c", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "ap_somali_refugee_termination_dec19_2026", "locator": "Associated Press independently reported roughly 4,400 affected refugees and explained the ordinary refugee-to-permanent-resident process.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "6b521751587f1de663561dcfccb4159132feb0381c241161f116f6430d5b0bf6", "origin_group": "Associated Press", "evidence_status": "reported"}]
+          "fact_index": 1,
+          "fact_sha256": "2b8b2ad7fe4b6f1088f819e47319baf8233bf7fc7e5896abd6cb42244c26043c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_somali_refugee_termination_dec19_2026",
+              "locator": "Associated Press independently reported roughly 4,400 affected refugees and explained the ordinary refugee-to-permanent-resident process.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "6b521751587f1de663561dcfccb4159132feb0381c241161f116f6430d5b0bf6",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
         },
         {
-          "fact_index": 2, "fact_sha256": "a6b99ec1dd127588bc45b0ed73db1f1fa92c197e7c5b1750fda9d28005287281", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "wh_somali_refugee_termination_dec18_2026", "locator": "The fact sheet states the administration's screening, terrorism and foreign-policy rationale without making individual danger findings.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "87c6cac7f6f4bbe0cc6d71db2a99a1e3d5b7d7b8f6ea6801e5297c5b18ce8e57", "origin_group": "The White House / Department of State", "evidence_status": "announced"}]
+          "fact_index": 2,
+          "fact_sha256": "a6b99ec1dd127588bc45b0ed73db1f1fa92c197e7c5b1750fda9d28005287281",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_somali_refugee_termination_dec18_2026",
+              "locator": "The fact sheet states the administration's screening, terrorism and foreign-policy rationale without making individual danger findings.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "87c6cac7f6f4bbe0cc6d71db2a99a1e3d5b7d7b8f6ea6801e5297c5b18ce8e57",
+              "origin_group": "The White House / Department of State",
+              "evidence_status": "announced"
+            }
+          ]
         },
         {
-          "fact_index": 3, "fact_sha256": "fa2306e4a2fe6c9d4f0deb5cf5a7546a0e2161730c1e220ec0ec72de88afbc09", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "reuters_somali_refugee_termination_dec19_2026", "locator": "Reuters reported Global Refuge's response that admitted families were vetted and some permanent-residence applications remained delayed by the government.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "32fd7b26128f0f3b0670b630482905f6b4a5ddedadb0fcd7fa6fe2a7fb56b9ce", "origin_group": "Reuters", "evidence_status": "reported"}]
+          "fact_index": 3,
+          "fact_sha256": "fa2306e4a2fe6c9d4f0deb5cf5a7546a0e2161730c1e220ec0ec72de88afbc09",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_somali_refugee_termination_dec19_2026",
+              "locator": "Reuters reported Global Refuge's response that admitted families were vetted and some permanent-residence applications remained delayed by the government.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "32fd7b26128f0f3b0670b630482905f6b4a5ddedadb0fcd7fa6fe2a7fb56b9ce",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
         },
         {
-          "fact_index": 4, "fact_sha256": "6f77e6de3d4a64292e6aeaa0170a9c003e127ee5683d4b613577e07c9a33fd2b", "relies_on_unnamed_sources": false,
-          "supports": [{"source_id": "reuters_somali_refugee_termination_dec19_2026", "locator": "Reuters reported authorization to begin proceedings, not completed removals, final individual orders, an injunction or a court ruling on the policy.", "inspected_at": "2026-12-19T06:15:42.562305Z", "document_sha256": "32fd7b26128f0f3b0670b630482905f6b4a5ddedadb0fcd7fa6fe2a7fb56b9ce", "origin_group": "Reuters", "evidence_status": "reported"}]
+          "fact_index": 4,
+          "fact_sha256": "6f77e6de3d4a64292e6aeaa0170a9c003e127ee5683d4b613577e07c9a33fd2b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_somali_refugee_termination_dec19_2026",
+              "locator": "Reuters reported authorization to begin proceedings, not completed removals, final individual orders, an injunction or a court ruling on the policy.",
+              "inspected_at": "2026-12-19T06:15:42.562305Z",
+              "document_sha256": "32fd7b26128f0f3b0670b630482905f6b4a5ddedadb0fcd7fa6fe2a7fb56b9ce",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
         }
       ],
       "reasoning_review": [
-        {"field": "significance", "text_sha256": "f29537b4c33d8f1eb3261c90d798db6923c12209a765815eb749156361638761", "review_note": "Separately reviewed to distinguish authorization to begin proceedings from individual adjudications and completed removals."},
-        {"field": "goalpost", "text_sha256": "8f33040d913ddbdf2b6225326751d474871ff280c29939569a3097935339ad82", "review_note": "Separately reviewed to preserve the administration rationale, advocate response and measurable process tests."},
-        {"field": "maybe_therefore", "text_sha256": "5e60202e69fc131bad9641ded82bc7d6564f6d84b4ad6dc5271d5d908c69977b", "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."}
+        {
+          "field": "significance",
+          "text_sha256": "f29537b4c33d8f1eb3261c90d798db6923c12209a765815eb749156361638761",
+          "review_note": "Separately reviewed to distinguish authorization to begin proceedings from individual adjudications and completed removals."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "8f33040d913ddbdf2b6225326751d474871ff280c29939569a3097935339ad82",
+          "review_note": "Separately reviewed to preserve the administration rationale, advocate response and measurable process tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "5e60202e69fc131bad9641ded82bc7d6564f6d84b4ad6dc5271d5d908c69977b",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
       ],
-      "unresolved_questions": ["Notices, individual proceedings and defenses, administrative and judicial review, actual removals and measured security or humanitarian outcomes remain unresolved."]
+      "unresolved_questions": [
+        "Notices, individual proceedings and defenses, administrative and judicial review, actual removals and measured security or humanitarian outcomes remain unresolved."
+      ]
+    },
+    {
+      "review_id": "10.295.0:NAT-2026-07-19-001:a817ca9255d8",
+      "entry_id": "NAT-2026-07-19-001",
+      "content_sha256": "a817ca9255d8623860ba2052f07115b94e4f522f764e427ed4d335c3584b61f6",
+      "reviewed_at": "2026-12-20T05:04:22.691332Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "738d8027620fa7bafecae103facb833a0b19f6dfacbf192b53cc1b3b3db6a811",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_election_integrity",
+              "locator": "The White House portal published the July document collections and described the administration's asserted election-system vulnerabilities.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "4699c156a2290217543991600720da10531f5992720539d460a163d85297c97f",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "929fff607102f5f3834ebce8f500bb52642a7e276186446e16934f8fe625ee9a",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_election_response",
+              "locator": "The July 17 White House response states its vulnerability and suppression claims while distinguishing them from a changed-outcome claim.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "bbba5c2ae06a6379ed9c9add0d07949197eadc69d8dd2697ec9ef71123bb6732",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "1fc4459222848731338f5607ea086ff6bbbc99ccdc7fc3c3f4a3f0d71533590c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_election_speech",
+              "locator": "Reuters reviewed the released record and reported that it did not establish altered votes.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "9c89ea91ae3aa3c926b08a2420bb625a5402669e6e911e26fd1fca4f47821ce0",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "odni_2020_assessment",
+              "locator": "The declassified Intelligence Community assessment found no indication of attempted technical alteration of the 2020 voting process.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "a925a736dc32b799d17b806c043b4550b0420ccfe9545c6e10178abf0517617f",
+              "origin_group": "Office of the Director of National Intelligence",
+              "evidence_status": "measured"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "621475244d75b0fcb0492dfdeee3aa54be23695802648bab65f0dc801737e8ba",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "truth_task_force_extension_dec19_2026",
+              "locator": "Trump's post states the January 28 extension request and forecast declassification while supplying no independently reviewable documents.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "5acf567c6d029486ed54253e485bac4f6276ac8f36aa788b7b437a62ed9c8f9f",
+              "origin_group": "Donald J. Trump / Truth Social",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "9301295c53584314516849ef1279d4d2bd1e9c82c85de19e7c27de95281d45dd",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_task_force_extension_dec19_2026",
+              "locator": "Reuters independently reported the extension statement and the absence of details about the documents Trump described.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "f2fdc18cf6a02ae7293642ec3910282dd6316be6c890e7ecf0d0b975848c0e01",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "f78d95d2f5aae0db1449d66ebf70f8d77bd606f054276c714a504529d5e0e514",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "a6c323bc802ad8388d1e07ff035a1e44cb8976fb7781f0f1d62f27c5e3f87a53",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "0845f2e405b4505a8562f75fafa67c90d7870ec369df3894c6197459d4beb49d",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Promised releases, document provenance, declassification authority, investigative findings, task-force scope and any independently verified election-security consequences remain unresolved."
+      ]
+    },
+    {
+      "review_id": "10.295.0:NAT-2026-12-18-010:a16dbabae372",
+      "entry_id": "NAT-2026-12-18-010",
+      "content_sha256": "a16dbabae372c29ec12215df3c88590fc481c0c90e8c56974cab7a552c891441",
+      "reviewed_at": "2026-12-20T05:04:22.691332Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "d174ff40a35edad23c02eb1d9dc310f29e6365d346685284150d989ba9a6af77",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "blm_chaco_decision_dec18_2026",
+              "locator": "The signed decision selects no action, retains PLO 7923 and cancels the proposed revocation.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "fd991b0d8181d30069c1cab1217bbc21a8cbdb2a301046d7c1c2049d716d5d0b",
+              "origin_group": "Bureau of Land Management",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "e08b684f2265a6a62657ce029bb02dfc2ed1ff9c4a40c90ef271a400bb748af8",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "blm_chaco_decision_dec18_2026",
+              "locator": "The signed decision records the 336,404-acre, 20-year withdrawal and its valid-existing-rights limitation.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "fd991b0d8181d30069c1cab1217bbc21a8cbdb2a301046d7c1c2049d716d5d0b",
+              "origin_group": "Bureau of Land Management",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "ea5cc1d0122bcfa79dc9a08a95a1a894acad7ae0113852cf78e13c93e6c56272",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "blm_chaco_decision_dec18_2026",
+              "locator": "The decision identifies the full and partial revocation alternatives and rejects them by selecting no action.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "fd991b0d8181d30069c1cab1217bbc21a8cbdb2a301046d7c1c2049d716d5d0b",
+              "origin_group": "Bureau of Land Management",
+              "evidence_status": "implemented"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "7299469f38702051f2b5aceea9c4c5627c12b63c3a65e5cb395822392d357e64",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "blm_chaco_decision_dec18_2026",
+              "locator": "The decision records 80 existing leases, projected existing-rights drilling and the analytical 14-well increment associated with possible new leases.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "fd991b0d8181d30069c1cab1217bbc21a8cbdb2a301046d7c1c2049d716d5d0b",
+              "origin_group": "Bureau of Land Management",
+              "evidence_status": "measured"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "023a1e0a353f5a621295cbf4ad10f9bc48284f95405a98cd9e0934b2a076057b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "blm_chaco_decision_dec18_2026",
+              "locator": "The decision records the Navajo Nation and Pueblo Tribe positions and leaves the withdrawal in effect without enacting permanent legislation.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "fd991b0d8181d30069c1cab1217bbc21a8cbdb2a301046d7c1c2049d716d5d0b",
+              "origin_group": "Bureau of Land Management",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "ap_chaco_decision_dec18_2026",
+              "locator": "Associated Press independently reported the retained protection and tribal context.",
+              "inspected_at": "2026-12-20T05:04:22.691332Z",
+              "document_sha256": "e1c2937aafd09b79321fd0b0f196ed366551ec97550d825f96e27b620708d756",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "993ca28ee992cbea29854901b2747927fd0769187797ceb3d8e80f604f7ae22e",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "fbe8af0037c7a8b09e137140c7ffced5b88b04ff4c96c15b35491c2c2f6f59c2",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "b70ff69430b6f92067202d452dad689bea3bc8ca0924fb02c847b863edb17a0c",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "Implementation, existing-rights development, any renewed revocation effort, litigation and possible permanent legislation remain unresolved."
+      ]
     }
   ],
   "deferred_candidates": []
