@@ -53,10 +53,13 @@ def entry_pack_zip_time(entry: dict, release: dict) -> tuple[int, int, int, int,
 
 
 def stable_zip(files: dict[str, bytes], *, compress: bool = True,
+               compression: int | None = None,
                zip_time: tuple[int, int, int, int, int, int] = FIXED_ZIP_TIME) -> bytes:
     buffer = io.BytesIO()
-    compression = zipfile.ZIP_DEFLATED if compress else zipfile.ZIP_STORED
-    with zipfile.ZipFile(buffer, "w", compression=compression, compresslevel=9 if compress else None) as archive:
+    if compression is None:
+        compression = zipfile.ZIP_DEFLATED if compress else zipfile.ZIP_STORED
+    compresslevel = 9 if compression != zipfile.ZIP_STORED else None
+    with zipfile.ZipFile(buffer, "w", compression=compression, compresslevel=compresslevel) as archive:
         for name in sorted(files):
             info = zipfile.ZipInfo(name, zip_time)
             info.compress_type = compression
@@ -577,7 +580,12 @@ def build_outputs() -> dict[Path, bytes]:
     complete_files["entries/SHA256SUMS.txt"] = (
         "\n".join(complete_entry_checksums) + "\n"
     ).encode()
-    complete_pack = stable_zip(complete_files, compress=True)
+    # The complete pack embeds hundreds of already-compressed entry packs plus
+    # the full canonical text datasets. BZIP2 keeps every member byte-for-byte
+    # intact while keeping the deterministic aggregate below the authenticated
+    # GitData connector's request envelope. Python's standard zipfile reader
+    # and the repository ZIP-integrity gate both support this ZIP method.
+    complete_pack = stable_zip(complete_files, compression=zipfile.ZIP_BZIP2)
     complete_path = ARTIFACTS / COMPLETE_PACK_NAME
     outputs[complete_path] = complete_pack
     outputs[complete_path.with_suffix(complete_path.suffix + ".sha256")] = adjacent_checksum(

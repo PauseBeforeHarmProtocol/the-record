@@ -38,6 +38,16 @@ class EntryPackTimestampTests(unittest.TestCase):
         self.assertNotEqual(packed(entry, new), packed(refreshed, new))
         self.assertEqual(packed(refreshed, new), packed(refreshed, next_run))
 
+    def test_complete_pack_compression_is_deterministic_and_lossless(self):
+        files = {"data/current_entries.json": b'{"record":"complete"}\n'}
+        first = stable_zip(files, compression=zipfile.ZIP_BZIP2)
+        second = stable_zip(files, compression=zipfile.ZIP_BZIP2)
+        self.assertEqual(first, second)
+        with zipfile.ZipFile(__import__("io").BytesIO(first)) as archive:
+            info = archive.getinfo("data/current_entries.json")
+            self.assertEqual(info.compress_type, zipfile.ZIP_BZIP2)
+            self.assertEqual(archive.read(info), files[info.filename])
+
 
 class ChronologyTests(unittest.TestCase):
     def setUp(self):
