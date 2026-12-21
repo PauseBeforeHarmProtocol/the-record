@@ -13345,6 +13345,54 @@
       "provenance_path": "data/editorial_change_notes/10.296.0.json",
       "provenance_sha256": "31153d9f323639158c33ddd1e7f7d409fcca9bf8732c2671fa1c7453f69f627e",
       "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.297.0:NAT-2026-12-07-002:material_refresh",
+      "entry_id": "NAT-2026-12-07-002",
+      "as_of_utc": "2026-12-21T05:05:53.228880Z",
+      "timestamp_precision": "second",
+      "kind": "material_refresh",
+      "release_version": "10.297.0",
+      "summary": "The House concurred in the Senate amendment to H.R. 7613 by 413–9, clearing the bipartisan aviation-safety bill for presidential disposition.",
+      "provenance_path": "data/editorial_change_notes/10.297.0.json",
+      "provenance_sha256": "5db511a753aacd31bd17e13cc06df2dbb433bf7fdc685069935404bcc1ae66d7",
+      "note": "Materially refreshed after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.297.0:NAT-2026-12-16-007:added",
+      "entry_id": "NAT-2026-12-16-007",
+      "as_of_utc": "2026-12-21T05:05:53.228880Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.297.0",
+      "summary": "Congress cleared the Major Richard Star Take Care of America’s Veterans Act, a roughly 60-measure benefits, care and caregiver package.",
+      "provenance_path": "data/editorial_change_notes/10.297.0.json",
+      "provenance_sha256": "5db511a753aacd31bd17e13cc06df2dbb433bf7fdc685069935404bcc1ae66d7",
+      "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.297.0:NAT-2026-12-16-008:added",
+      "entry_id": "NAT-2026-12-16-008",
+      "as_of_utc": "2026-12-21T05:05:53.228880Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.297.0",
+      "summary": "Congress cleared the America the Beautiful Act's proposed $3.6 billion, two-year public-lands and facilities maintenance package.",
+      "provenance_path": "data/editorial_change_notes/10.297.0.json",
+      "provenance_sha256": "5db511a753aacd31bd17e13cc06df2dbb433bf7fdc685069935404bcc1ae66d7",
+      "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
+    },
+    {
+      "change_id": "10.297.0:NAT-2026-12-18-011:added",
+      "entry_id": "NAT-2026-12-18-011",
+      "as_of_utc": "2026-12-21T05:05:53.228880Z",
+      "timestamp_precision": "second",
+      "kind": "added",
+      "release_version": "10.297.0",
+      "summary": "The IC Inspector General disclosed three statutory urgent-and-apparently-credible determinations and congressional transmissions without treating the allegations as proven.",
+      "provenance_path": "data/editorial_change_notes/10.297.0.json",
+      "provenance_sha256": "5db511a753aacd31bd17e13cc06df2dbb433bf7fdc685069935404bcc1ae66d7",
+      "note": "Added after same-event deduplication and claim-level review, including separate Maybe / Therefore review."
     }
   ],
   "reviews": [
@@ -201619,6 +201667,520 @@
       ],
       "unresolved_questions": [
         "swearing-in, the 60-day litigation decision, court orders, staffing actions, enforcement and supervision activity, rules, recoveries and measured consumer outcomes."
+      ]
+    },
+    {
+      "review_id": "10.297.0:NAT-2026-12-07-002:b9f8d4da9c1e",
+      "entry_id": "NAT-2026-12-07-002",
+      "content_sha256": "b9f8d4da9c1eb48a7f8ad589040840c19cfce0c9262dc39123fe696a970e71ba",
+      "reviewed_at": "2026-12-21T05:05:53.228880Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "6d285b62ec686b4c1429142f24876eb5d8ff4a65343668b6c271a44c2393cba6",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "senate_commerce_rotor_deal_dec7_2026",
+              "locator": "The bipartisan committee announcement establishes the negotiated agreement.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "ec4cd6defa23c872d717837cbf792f2055f1cb71073543aeb732fac5ac59d85d",
+              "origin_group": "United States Senate",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "d1a5e46962c0c47d277ffc1d025373be6dd22cb0a001059df78c54c7beabaa3b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_hr7613_final_dec16_2026",
+              "locator": "The official House vote establishes 413–9 concurrence.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "4c113935a0d567011cb441e082f1b38e3b1bae9707495b4746c38ec89ed35b1e",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "reuters_rotor_final_dec16_2026",
+              "locator": "Reuters independently reports final passage and pending presidential disposition.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "26f0dd5b7dd2369c0f99349fb986a596f347a1966a2e20d1df745a6cae9acc04",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "aeeee327ffbc1ef66616ccc7be2b2155ffd66b92a918cf8f8910e62e2b80c4b5",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_rotor_final_dec16_2026",
+              "locator": "Reuters describes the ADS-B requirements and deadline.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "26f0dd5b7dd2369c0f99349fb986a596f347a1966a2e20d1df745a6cae9acc04",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "464aa0358958dc861bf45205a45412a4d3d28e69b413e4df9cc8cb17c8464fe1",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_hr7613_final_dec16_2026",
+              "locator": "The official final-stage record and attached measure support the institutional duties.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "4c113935a0d567011cb441e082f1b38e3b1bae9707495b4746c38ec89ed35b1e",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "ce7ced7528a6a33d48698c7d791956ebc0590141e2f77401a8ee1f52756bf2c4",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "reuters_rotor_final_dec16_2026",
+              "locator": "Reuters reports the crash context and NTSB recommendations.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "26f0dd5b7dd2369c0f99349fb986a596f347a1966a2e20d1df745a6cae9acc04",
+              "origin_group": "Reuters",
+              "evidence_status": "reported"
+            },
+            {
+              "source_id": "wh_congress_results_dec20_2026",
+              "locator": "The White House supplies the administration's safety rationale.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "e781377408f8f05e878eca3d752ca9e1de5523c01dd3fcc53162c61a7a8c6de9",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "47f39dcbe09a58f2e16f9228ad2085c83a0fa710ddea81b7bb170db79b1f1f79",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_hr7613_final_dec16_2026",
+              "locator": "The vote establishes congressional clearance only.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "4c113935a0d567011cb441e082f1b38e3b1bae9707495b4746c38ec89ed35b1e",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "implemented"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "f0fceeafce3aabf07b96e9e9cb76b2ae5f0f06cf5adefb5ecfb5ff04f5856d02",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "6efcabb99b30581eaa27e2c2c008bec05a13eb7988f72b427ebc873e2461c891",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "0ea779c8a01aa8da9cd5931cf6a980486a11ec56a4b82436a5769fa8abfcb5b6",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "presidential disposition, final statutory text, implementing rules, equipment deadlines, exemption use, audits and measured collision-risk outcomes"
+      ]
+    },
+    {
+      "review_id": "10.297.0:NAT-2026-12-16-007:79db1ec4e58a",
+      "entry_id": "NAT-2026-12-16-007",
+      "content_sha256": "79db1ec4e58ae9be70d171c55655ed3251207672de0328024f184211c91486da",
+      "reviewed_at": "2026-12-21T05:05:53.228880Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "fa7b7a05e2a02cbc8559b0edd9bcbbb98326487f5c5237c6f17645477c966c42",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_hr9237_final_dec16_2026",
+              "locator": "The official House vote establishes final concurrence and its 372–51 tally.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "eb2d7bbd84745a69cde039f0a618bdf2be2c992014f80209073be044c8614e92",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "govinfo_hr9237_final_text_dec11_2026",
+              "locator": "The engrossed amendment establishes the Senate-adopted final text.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "6b5e178cbf95869d4eaf2d138bb71ade31ebe7f77a1ea1c0b887d07839586c9a",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "9c280f32027e76598128045f6c5473c6405fca13550f99908e97b597ea401209",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "stripes_hr9237_final_dec17_2026",
+              "locator": "Stars and Stripes independently describes the package's scope.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "e014ae5652da1f9e8f00ec68da9a4e561bfa80934ad96875160603093fa302b4",
+              "origin_group": "Stars and Stripes",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "cd75bf0493c6ef8ed6385a831ea17f8478fb85e8711499c088d2ff020b454534",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "govinfo_hr9237_final_text_dec11_2026",
+              "locator": "The primary text contains the Major Richard Star and claims provisions.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "6b5e178cbf95869d4eaf2d138bb71ade31ebe7f77a1ea1c0b887d07839586c9a",
+              "origin_group": "U.S. Government Publishing Office",
+              "evidence_status": "proposed"
+            },
+            {
+              "source_id": "stripes_hr9237_final_dec17_2026",
+              "locator": "Independent reporting summarizes the practical benefit changes.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "e014ae5652da1f9e8f00ec68da9a4e561bfa80934ad96875160603093fa302b4",
+              "origin_group": "Stars and Stripes",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "7582756859a7892ebb43355ac2668de0e267240f5b384b861a0b60061a67dfbb",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "stripes_hr9237_final_dec17_2026",
+              "locator": "Independent reporting documents the removed rating cuts and competing private-care views.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "e014ae5652da1f9e8f00ec68da9a4e561bfa80934ad96875160603093fa302b4",
+              "origin_group": "Stars and Stripes",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "3f9f50c1c2b9ab10ccae3728864567ffb52143386300a02f63d65a6b2051d14c",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_congress_results_dec20_2026",
+              "locator": "The White House supplies the administration's benefits-and-care rationale.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "e781377408f8f05e878eca3d752ca9e1de5523c01dd3fcc53162c61a7a8c6de9",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "house_hr9237_final_dec16_2026",
+              "locator": "The official vote establishes clearance, not implementation.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "eb2d7bbd84745a69cde039f0a618bdf2be2c992014f80209073be044c8614e92",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "implemented"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "74a27d3d9e9222de7fa497a9e2f266e17e15fe872b537e9c36813ff21e6c4b41",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "f262db99fe19e9a73b6191634eb008671691443104493751244c2a4d06fc4d3c",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "036df7c39bd2250f9f6f0ad02465dd22077b4287b04184c998c588ee8bae540c",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "presidential disposition, effective dates, appropriations, VA rules and guidance, benefit delivery, care access, costs, wait times and measured veteran outcomes"
+      ]
+    },
+    {
+      "review_id": "10.297.0:NAT-2026-12-16-008:7cc25ed65887",
+      "entry_id": "NAT-2026-12-16-008",
+      "content_sha256": "7cc25ed6588727adda57f841bd48bf8709abf9eabe7754972e96fece4b0b785b",
+      "reviewed_at": "2026-12-21T05:05:53.228880Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "d013fe0e6788278a48bee9c18f4a24a6cf339f10c0628e69216d90991c697bda",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_hr6703_final_dec16_2026",
+              "locator": "The official House vote establishes 408–15 adoption of H. Res. 1704.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "469d850b1d84e2fb2567834680a61dc0bcf45741100413445e694438c085d438",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "implemented"
+            },
+            {
+              "source_id": "house_natural_resources_hr6703_dec18_2026",
+              "locator": "The committee reports subsequent Senate unanimous consent and final clearance.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "cbb02998c7a7c6744b1e6107dbef5194fd5261ab84f5189ec9151f3ebd9f4728",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "announced"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "a3f6f311ffe7e74aa8b180a7cb53431b0e2a94730c631dabac723fef6bd75efc",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_natural_resources_hr6703_dec18_2026",
+              "locator": "The committee summary states the two-year amount and covered facilities.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "cbb02998c7a7c6744b1e6107dbef5194fd5261ab84f5189ec9151f3ebd9f4728",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "09a7bb0f6178d06dcc68f3b3332393b45d42f871eabddb53ffec6e2442739540",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "ap_hr6703_final_dec17_2026",
+              "locator": "AP independently reports the fund history and maintenance backlog.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "446666f63bd209b189be027632a21ab9c5f212033e16b1f7cdde43284cbec3b8",
+              "origin_group": "Associated Press",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "f3ce7deb6b79afb97bbe82fbc5f91f780ec4e0bddae79ffec9895888fa8e73b7",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "house_natural_resources_hr6703_dec18_2026",
+              "locator": "The committee describes proposed offsets, acquisition limits and reporting.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "cbb02998c7a7c6744b1e6107dbef5194fd5261ab84f5189ec9151f3ebd9f4728",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "proposed"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "2f44435dd83af6c28ace4a38425c1279cdc6def1199a9f1d312e4f5c40f4c133",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "wh_congress_results_dec20_2026",
+              "locator": "The White House supplies the administration's infrastructure rationale.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "e781377408f8f05e878eca3d752ca9e1de5523c01dd3fcc53162c61a7a8c6de9",
+              "origin_group": "The White House",
+              "evidence_status": "announced"
+            },
+            {
+              "source_id": "house_hr6703_final_dec16_2026",
+              "locator": "The vote establishes a legislative stage, not implementation.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "469d850b1d84e2fb2567834680a61dc0bcf45741100413445e694438c085d438",
+              "origin_group": "U.S. House of Representatives",
+              "evidence_status": "implemented"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "9361beb122f9f978cd118f6cec514382ca5bf2ef0344e4cf95c60ecc09f93d7b",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "0b21b187d9aa9851ef63522f2b53ec1b5f0a15c870abd5904e17fadacf0e7d42",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "270a61de0f722208869ffb6ea2d7b558baa685533787c82ba157ab7e23d802f2",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "presidential disposition, effective funding, offsets, project selection, contracting, audit reports, completed repairs, backlog changes, visitor access and measured fiscal and environmental effects"
+      ]
+    },
+    {
+      "review_id": "10.297.0:NAT-2026-12-18-011:3e1a2c9aa584",
+      "entry_id": "NAT-2026-12-18-011",
+      "content_sha256": "3e1a2c9aa584858c0462d12448e7345979b4d66aa3ebac5998eebff1abee90d4",
+      "reviewed_at": "2026-12-21T05:05:53.228880Z",
+      "reviewer": {
+        "name": "OpenAI Codex editorial maintenance",
+        "kind": "ai_assisted"
+      },
+      "claims": [
+        {
+          "fact_index": 0,
+          "fact_sha256": "1145beb70d89b7620acee2d768452a4f39d44c0db670d7423200a215b5de8e3b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "icig_semiannual_apr_sep_2026",
+              "locator": "The primary report supplies the publication, complaint total and determination counts.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "630ef2864e7c10a59ca8a6404748711e874244a9583b53fdf13f535f4cf984fb",
+              "origin_group": "IC Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 1,
+          "fact_sha256": "86c788e6e9b018a15140df3f53d6a7392f751e791a64a4e891c8706815a8a407",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "icig_semiannual_apr_sep_2026",
+              "locator": "The primary report supplies complaint 26-0012-CD's bounded determination and transmission.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "630ef2864e7c10a59ca8a6404748711e874244a9583b53fdf13f535f4cf984fb",
+              "origin_group": "IC Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 2,
+          "fact_sha256": "2e77362c1bf3580562c0e2fd1e35d550ae583cd7abf94db698ed06c8bf6590a5",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "icig_semiannual_apr_sep_2026",
+              "locator": "The primary report identifies the allegations, statutory determination and transmission for 26-0013-CD.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "630ef2864e7c10a59ca8a6404748711e874244a9583b53fdf13f535f4cf984fb",
+              "origin_group": "IC Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 3,
+          "fact_sha256": "4731a2d4b53a9eef0c4a1167d392b59ecd9cefd306d222015bb61bb10909298b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "icig_semiannual_apr_sep_2026",
+              "locator": "The primary report distinguishes the one qualifying allegation from two that did not qualify in 26-0014-CD.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "630ef2864e7c10a59ca8a6404748711e874244a9583b53fdf13f535f4cf984fb",
+              "origin_group": "IC Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 4,
+          "fact_sha256": "31d81e0a62a0047bcad5e3c9125dee8d53cb1bc3448926ef55a3dc97e544e45b",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "icig_semiannual_apr_sep_2026",
+              "locator": "The report's statutory process and action categories preserve the referral-versus-merits distinction.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "630ef2864e7c10a59ca8a6404748711e874244a9583b53fdf13f535f4cf984fb",
+              "origin_group": "IC Inspector General",
+              "evidence_status": "reported"
+            }
+          ]
+        },
+        {
+          "fact_index": 5,
+          "fact_sha256": "0c32ff2d891f0eedaee52a15e077a3e4744bf20e1cc89f06cf40e37423f17ecf",
+          "relies_on_unnamed_sources": false,
+          "supports": [
+            {
+              "source_id": "truth_icig_referral_post_dec20_2026",
+              "locator": "The post establishes only that Trump published the link at 11:06 p.m. EST.",
+              "inspected_at": "2026-12-21T05:05:53.228880Z",
+              "document_sha256": "f0740560c5900af2b5b5da7b489a2810741bb045c3d5ef48316323230ef6da86",
+              "origin_group": "Donald J. Trump on Truth Social",
+              "evidence_status": "announced"
+            }
+          ]
+        }
+      ],
+      "reasoning_review": [
+        {
+          "field": "significance",
+          "text_sha256": "2590aa012ca88ad52187ec02ca444177809f11eb43152dabfafe5383783c1bb3",
+          "review_note": "Separately reviewed to identify the material national consequence while preserving the action's legal and evidentiary limits."
+        },
+        {
+          "field": "goalpost",
+          "text_sha256": "2e7389626b3d142d3cb7cbe8e1e09349b2cd5e039da70002e6cd291685f87680",
+          "review_note": "Separately reviewed to preserve the strongest relevant explanation or response and state measurable future tests."
+        },
+        {
+          "field": "maybe_therefore",
+          "text_sha256": "f9fea20238a37b8ada7c0042f0d1ca82a391f72188e3712a2e75dddbf7f53108",
+          "review_note": "Separately reviewed to preserve uncertainty before stating the bounded editorial conclusion."
+        }
+      ],
+      "unresolved_questions": [
+        "congressional action, ICIG or agency investigations, documentary findings, witness evidence, corrective action, reprisal adjudication and any public final reports—not the urgent-concern label alone"
       ]
     }
   ],
