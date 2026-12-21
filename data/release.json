@@ -1,47 +1,47 @@
 {
-  "version": "10.296.0",
+  "version": "10.297.0",
   "run_changes": {
     "added_entry_ids": [
-      "NAT-2026-12-20-001"
+      "NAT-2026-12-16-007",
+      "NAT-2026-12-16-008",
+      "NAT-2026-12-18-011"
     ],
     "refreshed_entry_ids": [
-      "NAT-2026-07-18-004",
-      "NAT-2026-09-17-005",
-      "NAT-2026-12-16-006"
+      "NAT-2026-12-07-002"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-20T05:04:22.691332Z",
-    "through_utc": "2026-12-20T17:04:02.983159Z",
+    "from_utc": "2026-12-20T17:04:02.983159Z",
+    "through_utc": "2026-12-21T05:05:53.228880Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through the December 20 noon review. The separately disclosed November 20–December 3 selected catch-up gap remains unchanged."
+    "note": "Exact prior accepted boundary through the December 21 midnight review. The separately disclosed November 20–December 3 selected catch-up gap remains unchanged."
   },
-  "release_iso": "2026-12-20",
-  "release_human": "December 20, 2026",
-  "checked_at": "2026-12-20 12:04 PM EST",
-  "previous_version": "10.295.0",
-  "previous_checked_at": "2026-12-20 12:04 AM EST",
-  "window_started_at": "2026-12-20T05:04:22.691332Z",
-  "window_ended_at": "2026-12-20T17:04:02.983159Z",
+  "release_iso": "2026-12-21",
+  "release_human": "December 21, 2026",
+  "checked_at": "2026-12-21 12:05 AM EST",
+  "previous_version": "10.296.0",
+  "previous_checked_at": "2026-12-20 12:04 PM EST",
+  "window_started_at": "2026-12-20T17:04:02.983159Z",
+  "window_ended_at": "2026-12-21T05:05:53.228880Z",
   "week_start": "2026-12-20",
   "week_end": "2026-12-26",
   "week_label": "December 20–26, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-07-18-004",
-    "NAT-2026-09-17-005",
-    "NAT-2026-12-16-006",
-    "NAT-2026-12-20-001"
+    "NAT-2026-12-07-002",
+    "NAT-2026-12-16-007",
+    "NAT-2026-12-16-008",
+    "NAT-2026-12-18-011"
   ],
   "added_entry_ids": [
-    "NAT-2026-12-20-001"
+    "NAT-2026-12-16-007",
+    "NAT-2026-12-16-008",
+    "NAT-2026-12-18-011"
   ],
   "refreshed_entry_ids": [
-    "NAT-2026-07-18-004",
-    "NAT-2026-09-17-005",
-    "NAT-2026-12-16-006"
+    "NAT-2026-12-07-002"
   ],
   "dedupe_resolutions": [
     {
@@ -2029,43 +2029,69 @@
       "target_id": "NAT-2026-12-20-001",
       "decision": "false_positive",
       "notes": "S. 1353 surveillance legislation and PN1079 CFPB leadership confirmation are separate actions with different institutions, authorities and consequences."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-007",
+      "target_id": "NAT-2026-12-16-007",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy record, normalized title, stored source URL or recent maintenance pull request covered the final H.R. 9237 veterans package."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-008",
+      "target_id": "NAT-2026-12-16-008",
+      "decision": "false_positive",
+      "notes": "No existing canonical record covered final passage of H.R. 6703's two-year public-lands maintenance package; other public-lands records involve different lands or instruments."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-011",
+      "target_id": "NAT-2026-12-18-011",
+      "decision": "false_positive",
+      "notes": "No existing record covered the three ICIG statutory urgent-concern determinations and congressional transmissions. The post is publication evidence and a lead, not a separate event or independent verification."
+    },
+    {
+      "entry_id": "NAT-2026-12-07-002",
+      "target_id": "NAT-2026-12-16-007",
+      "decision": "false_positive",
+      "notes": "The shared White House year-end summary describes separate cleared bills. H.R. 7613 governs aviation safety, while H.R. 9237 governs veterans benefits and care; their formal identifiers, institutions, legal effects and outcome tests differ."
+    },
+    {
+      "entry_id": "NAT-2026-12-07-002",
+      "target_id": "NAT-2026-12-16-008",
+      "decision": "false_positive",
+      "notes": "The shared White House year-end summary is a retrospective publication source, not one event. H.R. 7613 concerns aviation safety; H.R. 6703 concerns public-lands maintenance funding."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-007",
+      "target_id": "NAT-2026-12-16-008",
+      "decision": "false_positive",
+      "notes": "The shared White House year-end summary covers distinct legislation. H.R. 9237 changes veterans benefits and care, while H.R. 6703 creates a public-lands maintenance package; neither is counted as the other."
     }
   ],
   "rejected_candidates": [
     {
-      "title": "Classified election-fraud and foreign-interference report announcement",
-      "reason": "Trump announced that a report was submitted and classified, but no report, official transmission record or independently verified findings were available. The post proves publication of the statement, not the report's accuracy.",
+      "title": "Grassley majority staff report on Jack Smith investigations",
+      "reason": "A formal majority staff report and Trump's repost were located, but independent response and evidentiary reconciliation were not complete; partisan allegations were not treated as settled findings.",
       "source_urls": [
-        "https://truthsocial.com/@realDonaldTrump/117818580397816732",
-        "https://www.reuters.com/world/us/trump-says-report-election-fraud-foreign-interference-submitted-time-2026-12-20/"
+        "https://truthsocial.com/@realDonaldTrump/117822318955741881"
       ]
     },
     {
-      "title": "Other new December 20 Truth Social posts",
-      "reason": "A media-show compliment and two reposts of commentary about diplomatic conversation supplied no independently qualifying government action. Media was inspected only through archive descriptions where playback was unavailable.",
+      "title": "Other post-boundary Truth Social material",
+      "reason": "Link posts, rhetoric, reposts and media metadata did not independently establish another qualifying action. Claims inside posts were not treated as verified.",
       "source_urls": [
-        "https://www.trumpstruth.org/statuses/44001",
-        "https://www.trumpstruth.org/statuses/44005",
-        "https://www.trumpstruth.org/statuses/44006"
+        "https://www.trumpalert.app/latest-trump-truth-social-posts"
       ]
     },
     {
-      "title": "Rejected FTC and ambassador nominations",
-      "reason": "The formal Senate outcomes were reviewed but concerned routine personnel dispositions without a separately evidenced material national-policy consequence in this bounded run.",
+      "title": "Other year-end legislative catch-up leads",
+      "reason": "Kayleigh’s Law, the James T. Woods Act and a health package require primary-text, procedural and same-event reconciliation in a later bounded batch.",
       "source_urls": [
-        "https://www.dailypress.senate.gov/saturday-december-19-2026/"
-      ]
-    },
-    {
-      "title": "Health and clean-water legislative vehicles",
-      "reason": "The Senate floor chronology recorded late action on H.R. 2290 and H.R. 11424, but final text, presidential disposition and same-event canonical reconciliation were not completed by cutoff.",
-      "source_urls": [
-        "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+        "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/"
       ]
     },
     {
       "title": "Trump TV material reviewed",
-      "reason": "The official channel, live page, dated video library, remarks and releases were rechecked. No qualifying new item was located in the material reviewed; metadata only was available and no broadcast-minute boundary advanced.",
+      "reason": "No qualifying new item was located in the material reviewed; metadata only was available and no broadcast-minute boundary advanced.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -2078,13 +2104,13 @@
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-20T17:04:02.983159Z",
-    "checked_at_eastern": "2026-12-20 12:04 PM EST",
+    "checked_at_utc": "2026-12-21T05:05:53.228880Z",
+    "checked_at_eastern": "2026-12-21 12:05 AM EST",
     "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; metadata only, audiovisual content and complete transcripts unavailable",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Trump TV retained the previously observed stream identifier. The newest dated library items remained the two December 19 uploads reviewed in the prior release. No footage or complete transcript was retrieved, no broadcast-minute boundary advanced and no qualifying new item was located in the material reviewed.",
+    "summary": "Trump TV retained the previously observed stream identifier. The newest dated library items remained the two December 19 uploads already reviewed. The new December 20 White House legislative retrospective was inspected as an official release and used as a lead, but no new Trump TV recording was located. No footage or complete transcript was retrieved, no broadcast-minute boundary advanced and no qualifying new item was located in the Trump TV material reviewed.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -2142,25 +2168,25 @@
     ]
   },
   "truth_social_inspection": {
-    "new_posts": 4,
-    "new_text_reviewed": 2,
-    "new_media_reviewed": 2,
+    "new_posts": 22,
+    "new_text_reviewed": 13,
+    "new_media_reviewed": 0,
     "new_media_pending": 0,
-    "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-20T17:04:02.983159Z",
-    "checked_at_eastern": "2026-12-20 12:04 PM EST",
+    "new_media_unavailable": 9,
+    "checked_at_utc": "2026-12-21T05:05:53.228880Z",
+    "checked_at_eastern": "2026-12-21 12:05 AM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
-    "latest_observed_official_post_id": "117818584345696534",
-    "latest_observed_official_post_at_utc": "2026-12-20T12:15:00Z",
-    "latest_observed_official_post_at_eastern": "2026-12-20 7:15 AM EST",
-    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117818584345696534",
+    "latest_observed_official_post_id": "117822460733753300",
+    "latest_observed_official_post_at_utc": "2026-12-21T04:41:00Z",
+    "latest_observed_official_post_at_eastern": "2026-12-20 11:41 PM EST",
+    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117822460733753300",
     "counts": {
-      "official_archive_items_reviewed": 4,
-      "text_posts": 2,
-      "media_or_repost_items": 2
+      "official_archive_items_reviewed": 22,
+      "text_posts": 13,
+      "media_or_repost_items": 9
     },
-    "note": "The validated CNN fallback refreshed at the start of the run but remained stale, with its newest retained item at December 10 at 2:12:15 PM EST. Independent official-linked archive inspection located four newer posts after the prior snapshot boundary; the newest was posted December 20 at 7:15 AM EST. The classified-report statement was withheld because no report or independently verified findings were available; the other three posts were nonqualifying media commentary. Claims inside posts were not treated as independently verified."
+    "note": "The validated fallback refreshed at the start of the run and found no new fallback post; its newest retained item remains December 10 at 2:12:15 PM EST. Independent official-linked archives showed 22 newer items after the prior official snapshot, with the newest at December 20 at 11:41 PM EST. The ICIG link led to an independently inspected primary report; other links, rhetoric, reposts and media metadata did not independently establish another qualifying item. Claims inside posts were not treated as verified, and unavailable media was not described as watched."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -2172,28 +2198,26 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-20 12:04 PM EST",
-    "checked_at_utc": "2026-12-20T17:04:02.983159Z",
-    "summary": "All four registered project pages were rechecked as discovery inputs. Trump Archive displayed 16,622 total items, 13,779 Truth Social posts and 2,159 speeches/transcripts; IPTP displayed 1,869 actions; Record47 displayed 8,421 entries, 333 reversals/conflicts, 7,142 social posts and 6,087 primary sources; UndoTrump remained at 1,264 actions. Units remain separate, never summed, and zero external items entered the canonical archive by default.",
+    "checked_at": "2026-12-21 12:05 AM EST",
+    "checked_at_utc": "2026-12-21T05:05:53.228880Z",
+    "summary": "All four registered project pages were rechecked as discovery inputs. Trump Archive displayed 16,629 total items, 13,786 Truth Social posts and 2,159 speeches/transcripts. UndoTrump remained at 1,264 actions. IPTP's homepage and browse page disagreed at 1,869 versus 1,868, so measurements were retained. Record47 loaded without comparable dynamic counts in inspected text. Units remain separate, never summed, and zero external items entered the canonical archive by default.",
     "updated_archives": [
-      "trump_archive",
-      "immigration_policy_tracking_project",
-      "record47"
+      "trump_archive"
     ],
     "unchanged_archives": [
       "undotrump"
     ],
     "observed_changed_archives": [
-      "trump_archive",
-      "immigration_policy_tracking_project",
+      "trump_archive"
+    ],
+    "access_gap_archives": [
       "record47"
     ],
-    "access_gap_archives": [],
     "scope_reconciliation_archives": [
-      "record47"
+      "immigration_policy_tracking_project"
     ]
   },
-  "editorial_notes": "Published one new CFPB leadership record and materially refreshed three existing congressional lifecycle records after exact-boundary research and same-event deduplication. The December 20 classified-report post remains a lead, not proof of findings. No correction was required. The November 20–December 3 selected catch-up disclosure and entry-package timestamp baseline are preserved.",
+  "editorial_notes": "Published three selected catch-up additions and materially refreshed one existing legislative record after exact-boundary research and same-event deduplication. The ICIG item records statutory referrals without treating allegations as proven. No correction was required. The November 20–December 3 selected catch-up disclosure and entry-package timestamp baseline are preserved.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
