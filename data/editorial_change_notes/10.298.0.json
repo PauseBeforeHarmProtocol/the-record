@@ -1,0 +1,91 @@
+{
+  "version": "10.298.0",
+  "checked_at_utc": "2026-12-21T17:13:14.110158Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-21-001",
+      "kind": "added",
+      "summary": "BLM published a final grazing rule with unified land-health standards, new participation and livestock criteria and operational flexibility effective January 20."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-002",
+      "kind": "added",
+      "summary": "HHS proposed an optional CCDF category paying one married parent for at-home child care while acknowledging fixed-funding and workforce tradeoffs."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-003",
+      "kind": "added",
+      "summary": "Labor proposed a new ERISA association-health-plan pathway with estimated coverage and savings alongside acknowledged market and oversight risks."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-004",
+      "kind": "added",
+      "summary": "FRA finalized English-proficiency, certification, monitoring and cross-border rail-crew requirements that are not yet effective."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "fr_blm_grazing_final_dec21_2026",
+      "normalized_summary": "The published final rule supplies the legal text, January 20 effective date, land-health standards, livestock definition, participation rules, flexibility and appeal provisions.",
+      "sha256": "ce9d9b5d9fe88979886b8497309497e8045ef3ee25d5fa001bdf93d209fbe84f"
+    },
+    {
+      "source_id": "blm_grazing_release_dec16_2026",
+      "normalized_summary": "BLM supplies the administration's regulatory-relief rationale and portfolio, permit and acreage context.",
+      "sha256": "6bc2b8d17c36f13d6987e1a1fbf1c0883872e020f7272906bf2e03cb7612be53"
+    },
+    {
+      "source_id": "earthjustice_blm_grazing_response_dec16_2026",
+      "normalized_summary": "Earthjustice supplies the conservation and bison-operator response to the production-purpose and participation changes.",
+      "sha256": "41356f250279f54c536f97b0c1ea51ba5cde1920bf37f8610233a0756f4e9784"
+    },
+    {
+      "source_id": "fr_hhs_ccdf_nprm_dec21_2026",
+      "normalized_summary": "The public-inspection NPRM supplies the optional parent-care category, eligibility, funding, participation and quantified transfer and wage scenarios.",
+      "sha256": "0d055b415224bb340332bb469c766f0218b7746ae9a0e9e2120446015596ebda"
+    },
+    {
+      "source_id": "ap_hhs_ccdf_parent_care_dec21_2026",
+      "normalized_summary": "AP independently reports the proposal, existing waitlists, fixed-funding tradeoff and HHS response.",
+      "sha256": "4e0811562f8de6d58fb337a75932b0d1c555a0bee908a91cd054d9465232e301"
+    },
+    {
+      "source_id": "fr_dol_ahp_nprm_dec21_2026",
+      "normalized_summary": "The public-inspection NPRM supplies the ERISA criteria, eligibility safeguards, coverage and savings estimates and acknowledged market and oversight risks.",
+      "sha256": "697a9fd5d0f67031e6f9530343b7984e4eed35b617ef500f86f664ec8324849c"
+    },
+    {
+      "source_id": "foxbusiness_dol_ahp_dec21_2026",
+      "normalized_summary": "Fox Business independently reports the proposal and administration's small-business cost and coverage rationale.",
+      "sha256": "ac3af42b4b28c8cd974a8e702c29aea4765fbeed243907d1d784a97d61691b55"
+    },
+    {
+      "source_id": "fr_fra_english_final_dec21_2026",
+      "normalized_summary": "The public-inspection final rule supplies the English-proficiency, certification, monitoring, territorial and 10-mile cross-border requirements and FRA's evidence assessment.",
+      "sha256": "90bf16cc9ddf6f3900ccc977aae5259d9b3582e5241f984cf70003d18922b88c"
+    },
+    {
+      "source_id": "ttd_fra_english_comment_sep29_2026",
+      "normalized_summary": "Transportation Trades Department supplies rail labor's support for formal engineer and conductor proficiency standards.",
+      "sha256": "09617f6d8a3a697b894094558da5c6cb84dea607cab0d486b13ff371717b8e2d"
+    },
+    {
+      "source_id": "aslrra_fra_english_comment_2026",
+      "normalized_summary": "ASLRRA supplies short-line industry objections concerning operational, distance and monitoring requirements.",
+      "sha256": "75a8a53f64b9a7f08eb557a3bc3996113ce89760d5c02ab402ca98b753a4d3d9"
+    }
+  ],
+  "engineering_changes": [
+    {
+      "summary": "Advanced the SHA-pinned Pages external-artifact cutoff through December 20 aggregates, preserving the exact files at accepted source commits b997a04862075cb1f8dc8cf08ac9ff2b11e564a6 and 3b24e6a016343e429bd5bc0074fa67beb8182682 while keeping staged source below the locked deployment limit.",
+      "paths": [
+        "scripts/build_pages_external_artifacts.py",
+      "tests/test_pages_external_artifacts.py",
+        "data/pages_external_artifacts.json",
+        "downloads/history/index.html",
+        "_config.yml"
+      ]
+    }
+  ],
+  "scope": "Exact-boundary review from 2026-12-21T05:05:53.228880Z through the December 21 noon cutoff; four material federal rulemaking records added after same-event deduplication, with no padding and no claim of exhaustive gap coverage."
+}
