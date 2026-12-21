@@ -19,6 +19,7 @@ DECEMBER_15_AFTERNOON_SOURCE_COMMIT = "c0aee46cd30ca0316c903e996ead89b435c75301"
 DECEMBER_17_SOURCE_COMMIT = "f0a303de47d68b54578e620ba43e6943e477ab4d"
 DECEMBER_18_SOURCE_COMMIT = "bb651751efd05dc8879c03469582c4ff662b8a2f"
 DECEMBER_20_SOURCE_COMMIT = "b997a04862075cb1f8dc8cf08ac9ff2b11e564a6"
+DECEMBER_20_NOON_SOURCE_COMMIT = "3b24e6a016343e429bd5bc0074fa67beb8182682"
 SOURCE_COMMITS = {
     SOURCE_COMMIT,
     ADDITIONAL_SOURCE_COMMIT,
@@ -31,6 +32,7 @@ SOURCE_COMMITS = {
     DECEMBER_17_SOURCE_COMMIT,
     DECEMBER_18_SOURCE_COMMIT,
     DECEMBER_20_SOURCE_COMMIT,
+    DECEMBER_20_NOON_SOURCE_COMMIT,
 }
 
 
@@ -43,7 +45,7 @@ class PagesExternalArtifactsTest(unittest.TestCase):
     def test_inventory_is_exact_and_unique(self) -> None:
         self.assertEqual(self.payload["source_commit"], SOURCE_COMMIT)
         self.assertEqual(set(self.payload["source_commits"]), SOURCE_COMMITS)
-        self.assertEqual(self.payload["excluded_from_pages_count"], 634)
+        self.assertEqual(self.payload["excluded_from_pages_count"], 638)
         paths = [item["path"] for item in self.items]
         self.assertEqual(len(paths), len(set(paths)))
         self.assertEqual(
@@ -64,7 +66,7 @@ class PagesExternalArtifactsTest(unittest.TestCase):
             self.assertIn(Path(path).suffix.lower(), {".zip", ".pdf"})
             dates = re.findall(r"2026-\d{2}-\d{2}", Path(path).name)
             self.assertTrue(dates)
-            self.assertLess(dates[-1], "2026-12-20")
+            self.assertLess(dates[-1], "2026-12-21")
             self.assertNotIn(path, retained)
             self.assertIn(item["source_commit"], SOURCE_COMMITS)
             self.assertTrue(
