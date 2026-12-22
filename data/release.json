@@ -1,47 +1,50 @@
 {
-  "version": "10.299.0",
+  "version": "10.300.0",
   "run_changes": {
     "added_entry_ids": [
-      "NAT-2026-12-21-005",
-      "NAT-2026-12-21-006"
+      "NAT-2026-12-21-007",
+      "NAT-2026-12-21-008",
+      "NAT-2026-12-22-001"
     ],
     "refreshed_entry_ids": [
-      "NAT-2026-08-27-005",
-      "NAT-2026-09-29-005"
+      "NAT-2026-08-17-001",
+      "NAT-2026-09-19-001"
     ],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-21T17:13:14.110158Z",
-    "through_utc": "2026-12-22T05:18:47.026050Z",
+    "from_utc": "2026-12-22T05:18:47.026050Z",
+    "through_utc": "2026-12-22T17:12:01.835165Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through the December 22 midnight review. The separately disclosed November 20–December 3 selected catch-up gap remains unchanged."
+    "note": "Exact prior accepted boundary through the December 22 noon review. The separately disclosed November 20–December 3 selected catch-up gap remains unchanged."
   },
   "release_iso": "2026-12-22",
   "release_human": "December 22, 2026",
-  "checked_at": "2026-12-22 12:18 AM EST",
-  "previous_version": "10.298.0",
-  "previous_checked_at": "2026-12-21 12:13 PM EST",
-  "window_started_at": "2026-12-21T17:13:14.110158Z",
-  "window_ended_at": "2026-12-22T05:18:47.026050Z",
+  "checked_at": "2026-12-22 12:12 PM EST",
+  "previous_version": "10.299.0",
+  "previous_checked_at": "2026-12-22 12:18 AM EST",
+  "window_started_at": "2026-12-22T05:18:47.026050Z",
+  "window_ended_at": "2026-12-22T17:12:01.835165Z",
   "week_start": "2026-12-20",
   "week_end": "2026-12-26",
   "week_label": "December 20–26, 2026",
   "cutoff_start": "2026-07-13",
   "new_entry_ids": [
-    "NAT-2026-12-21-005",
-    "NAT-2026-12-21-006",
-    "NAT-2026-08-27-005",
-    "NAT-2026-09-29-005"
+    "NAT-2026-12-21-007",
+    "NAT-2026-12-21-008",
+    "NAT-2026-12-22-001",
+    "NAT-2026-08-17-001",
+    "NAT-2026-09-19-001"
   ],
   "added_entry_ids": [
-    "NAT-2026-12-21-005",
-    "NAT-2026-12-21-006"
+    "NAT-2026-12-21-007",
+    "NAT-2026-12-21-008",
+    "NAT-2026-12-22-001"
   ],
   "refreshed_entry_ids": [
-    "NAT-2026-08-27-005",
-    "NAT-2026-09-29-005"
+    "NAT-2026-08-17-001",
+    "NAT-2026-09-19-001"
   ],
   "dedupe_resolutions": [
     {
@@ -2065,26 +2068,38 @@
       "target_id": "NAT-2026-12-16-008",
       "decision": "false_positive",
       "notes": "The shared White House year-end summary covers distinct legislation. H.R. 9237 changes veterans benefits and care, while H.R. 6703 creates a public-lands maintenance package; neither is counted as the other."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-007",
+      "target_id": "NAT-2026-12-21-007",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy record, normalized title, formal rule identifier, stored source URL or recent maintenance pull request covered the final refundable-credit PRWORA regulations."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-008",
+      "target_id": "NAT-2026-12-21-008",
+      "decision": "false_positive",
+      "notes": "Earlier interest in the Red Cross property did not record a signed GSA purchase-and-sale agreement; the contract stage is retained as one new stable event, with closing pending."
+    },
+    {
+      "entry_id": "NAT-2026-12-22-001",
+      "target_id": "NAT-2026-12-18-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both concern ITAR, but the December 22 rule expands a NATO-plus-five parts exemption and creates a future general-license framework; the December 18 record concerns space articles and coordinated Commerce controls."
     }
   ],
   "rejected_candidates": [
     {
-      "title": "David Hearn administrative tort claim",
-      "reason": "A pending claimant allegation is not an adjudicated finding, settlement or expenditure.",
+      "title": "Truth Social ballroom construction posts",
+      "reason": "Five official-linked posts after the prior review were construction images or routine promotion; they did not independently establish another qualifying action. No December 22 post was located by cutoff.",
       "source_urls": [
-        "https://apnews.com/"
-      ]
-    },
-    {
-      "title": "Truth Social material after the prior boundary",
-      "reason": "No official-linked post newer than the previously reviewed December 21 11:30 AM EST item was located; claims inside posts were not treated as verified.",
-      "source_urls": [
-        "https://www.trumpalert.app/latest-trump-truth-social-posts"
+        "https://rollcall.com/factbase/trump/topic/social",
+        "https://truthsocial.com/@realDonaldTrump/117826655702262998"
       ]
     },
     {
       "title": "Trump TV audiovisual material",
-      "reason": "New Trump Accounts pages were inspected as metadata only; the underlying development was sourced through an official release and AP, and no footage or complete transcript was claimed as reviewed.",
+      "reason": "The official channel, live page, dated library, remarks and releases were inspected. No new upload after the prior boundary or qualifying new item was located in the material reviewed; no footage or complete transcript was claimed as reviewed.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
@@ -2092,18 +2107,33 @@
         "https://www.whitehouse.gov/remarks/",
         "https://www.whitehouse.gov/releases/"
       ]
+    },
+    {
+      "title": "Iranian claims of a failed U.S. Jask incursion and Kuwait damage",
+      "reason": "Iran attributed motive, target and operational effects, while Kuwait confirmed hostile threats without those details and the United States issued no public account. The claims remain attributed rather than established facts.",
+      "source_urls": [
+        "https://apnews.com/article/058cf9a85800b18c3d2d453c118da459",
+        "https://www.reuters.com/world/middle-east/kuwaits-army-says-it-is-responding-hostile-drone-missile-threats-2026-12-21/"
+      ]
+    },
+    {
+      "title": "Lower Trump Archive edge counts",
+      "reason": "One project edge displayed lower stale-like values than the durable prior observation, so no measurement was overwritten and no external item was promoted.",
+      "source_urls": [
+        "https://www.trumptwitterarchive.com/"
+      ]
     }
   ],
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-22T05:18:47.026050Z",
-    "checked_at_eastern": "2026-12-22 12:18 AM EST",
-    "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; new Trump Accounts pages reviewed as metadata only, audiovisual content and complete transcripts unavailable",
+    "checked_at_utc": "2026-12-22T17:12:01.835165Z",
+    "checked_at_eastern": "2026-12-22 12:12 PM EST",
+    "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; no new upload after the prior boundary, metadata only and audiovisual access gap retained",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "Trump TV retained the previously observed stream identifier. Two December 21 Trump Accounts uploads were newly listed: a 1:08:38 event page and a 1:30 edited promotional clip. Title, date and duration metadata were inspected; footage, audio, captions and complete transcripts were not retrieved, and no broadcast-minute boundary advanced. The underlying account implementation development qualified through the official release and AP reporting. Fallback page text was not treated as proof the stream was offline.",
+    "summary": "Trump TV retained the previously observed stream identifier. The newest dated-library items remained the two December 21 Trump Accounts pages already inspected in the prior run. No new upload after the exact boundary or qualifying new item was located in the material reviewed. Titles, dates and durations were inspected as metadata only; footage, audio, captions and complete transcripts were not retrieved, and no broadcast-minute boundary advanced. Fallback text was not treated as proof the stream was offline.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
@@ -2115,71 +2145,29 @@
       "Playback, audio, captions and complete transcripts were not retrieved; no claim is made that footage was watched or every minute reviewed.",
       "Fallback error text was not treated as proof that a stream was offline."
     ],
-    "items": [
-      {
-        "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
-        "video_ids": [],
-        "posted_date": "2026-12-21",
-        "original_event_date": "2026-12-21",
-        "broadcast_time": null,
-        "observed_at": "2026-12-22T05:18:47.026050Z",
-        "observed_at_eastern": "2026-12-22 12:18 AM EST",
-        "format": "official event-video metadata",
-        "inspection": "Metadata only; title and 1:08:38 duration inspected. Underlying program development independently sourced and refreshed."
-      },
-      {
-        "url": "https://www.whitehouse.gov/videos/trump-accounts/",
-        "video_ids": [],
-        "posted_date": "2026-12-21",
-        "original_event_date": null,
-        "broadcast_time": null,
-        "observed_at": "2026-12-22T05:18:47.026050Z",
-        "observed_at_eastern": "2026-12-22 12:18 AM EST",
-        "format": "edited promotional clip metadata",
-        "inspection": "Metadata only; title and 1:30 duration inspected. A replay or promotional upload is not a separate government action."
-      }
-    ],
-    "inspected_items": [
-      {
-        "duration": "1:08:38",
-        "event_date": "2026-12-21",
-        "format": "official event-video metadata",
-        "review_result": "Metadata only; underlying program development independently sourced and refreshed.",
-        "title": "President Trump Makes an Announcement on Trump Accounts",
-        "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
-        "video_id": null
-      },
-      {
-        "duration": "1:30",
-        "event_date": null,
-        "format": "edited promotional clip metadata",
-        "review_result": "Metadata only; not counted as a separate action.",
-        "title": "Trump Accounts",
-        "url": "https://www.whitehouse.gov/videos/trump-accounts/",
-        "video_id": null
-      }
-    ]
+    "items": [],
+    "inspected_items": []
   },
   "truth_social_inspection": {
-    "new_posts": 0,
-    "new_text_reviewed": 0,
+    "new_posts": 5,
+    "new_text_reviewed": 1,
     "new_media_reviewed": 0,
     "new_media_pending": 0,
-    "new_media_unavailable": 0,
-    "checked_at_utc": "2026-12-22T05:04:37.345259Z",
-    "checked_at_eastern": "2026-12-22 12:04:37 AM EST",
+    "new_media_unavailable": 5,
+    "checked_at_utc": "2026-12-22T17:04:09.678898Z",
+    "checked_at_eastern": "2026-12-22 12:04:09 PM EST",
     "latest_post_id": "117763600257404139",
     "latest_post_at_eastern": "2026-12-10 2:12:15 PM EST",
-    "latest_observed_official_post_id": "117825248937495045",
-    "latest_observed_official_post_at_utc": "2026-12-21T16:30:00Z",
-    "latest_observed_official_post_at_eastern": "2026-12-21 11:30 AM EST",
-    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117825248937495045",
+    "latest_observed_official_post_id": "117826655702262998",
+    "latest_observed_official_post_at_utc": "2026-12-21T22:28:00Z",
+    "latest_observed_official_post_at_eastern": "2026-12-21 5:28 PM EST",
+    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117826655702262998",
     "counts": {
-      "official_archive_items_reviewed": 0,
-      "text_posts": 0,
-      "media_or_repost_items": 0
+      "official_archive_items_reviewed": 5,
+      "text_posts": 1,
+      "media_or_repost_items": 5
     },
-    "note": "The validated fallback refreshed at the start of the run and found no new fallback post; its newest retained item remains December 10 at 2:12:15 PM EST. Independent official-linked archives showed no post newer than the previously reviewed December 21 11:30 AM EST item. Claims inside posts were not treated as verified."
+    "note": "The validated fallback refreshed at the start of the run and found no new fallback item; its newest retained post remains December 10 at 2:12:15 PM EST. Official-linked archives showed five newer December 21 ballroom-construction image posts, newest at 5:28 PM EST. Caption and metadata were reviewed, image files were not retrieved, and no December 22 post was located by cutoff. Claims inside posts were not treated as verified."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -2191,31 +2179,28 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-22 12:18 AM EST",
-    "checked_at_utc": "2026-12-22T05:18:47.026050Z",
-    "summary": "All four registered project pages were rechecked as discovery inputs. Trump Archive displayed 16,655 total items, 13,809 Truth Social posts and 2,161 speeches/transcripts. UndoTrump remained at 1,264 actions and IPTP at 1,869 policy actions. Record47 displayed lower stale-like feature values, so durable measurements were retained. Units remain separate, never summed, and zero external items entered the canonical archive by default.",
-    "updated_archives": [
-      "trump_archive"
-    ],
+    "checked_at": "2026-12-22 12:12 PM EST",
+    "checked_at_utc": "2026-12-22T17:12:01.835165Z",
+    "summary": "All four registered project pages were rechecked as discovery inputs. Trump Archive displayed lower stale-like values than the durable 16,655 total items, 13,809 Truth Social posts and 2,161 speeches/transcripts, so those measurements were retained. UndoTrump remained at 1,264 actions, IPTP at 1,869 policy actions and Record47 at 8,421 entries with 6,087 primary sources. Units remain separate, never summed, and zero external items entered the canonical archive by default.",
+    "updated_archives": [],
     "unchanged_archives": [
       "undotrump",
-      "immigration_policy_tracking_project"
+      "immigration_policy_tracking_project",
+      "record47"
     ],
-    "observed_changed_archives": [
-      "trump_archive"
-    ],
+    "observed_changed_archives": [],
     "access_gap_archives": [],
     "scope_reconciliation_archives": [
-      "record47"
+      "trump_archive"
     ]
   },
-  "editorial_notes": "Published two material national actions and materially refreshed two existing events after exact-boundary review and same-event deduplication. Evidence status is explicit: anthracite duties are ordered for January; Interior directives are signed and effective with transitions pending; Title X priorities are vacated; Trump Account creation and private deposits are reported. No correction was required. The November 20–December 3 selected catch-up disclosure and entry-package timestamp baseline are preserved.",
+  "editorial_notes": "Published three material federal actions and materially refreshed two existing events after exact-boundary review and same-event deduplication. Evidence status is explicit: the Red Cross transaction is a signed agreement with closing pending; the tax and ITAR rules are final but not yet effective; the AI memorandum maps existing authority without creating new power; and the Iraq strike remains multiply reported while Kuwait confirmed threats without validating Iranian target or damage claims. No correction was required. The existing SHA-pinned historical-download split advanced one day to preserve four byte-identical December 21 aggregate packs outside the staged Pages payload without deleting repository history. The November 20–December 3 selected catch-up disclosure and entry-package timestamp baseline are preserved.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-22T05:18:47.026050Z",
+    "checked_at_utc": "2026-12-22T17:12:01.835165Z",
     "result": "no_material_change",
     "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed."
   },
