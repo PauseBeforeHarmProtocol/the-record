@@ -1,0 +1,97 @@
+{
+  "version": "10.300.0",
+  "checked_at_utc": "2026-12-22T17:12:01.835165Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-21-007",
+      "kind": "added",
+      "summary": "Treasury and IRS finalized future-effective eligibility limits for refunded portions of four tax credits."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-008",
+      "kind": "added",
+      "summary": "GSA confirmed a signed $25 million agreement for Red Cross Square, with closing pending."
+    },
+    {
+      "entry_id": "NAT-2026-12-22-001",
+      "kind": "added",
+      "summary": "State published an interim final allied ITAR exemption and future general-license framework."
+    },
+    {
+      "entry_id": "NAT-2026-08-17-001",
+      "kind": "refreshed",
+      "summary": "The Iran campaign record now distinguishes a multiply reported U.S. Iraq strike from Iranian and Kuwaiti claims and confirmations."
+    },
+    {
+      "entry_id": "NAT-2026-09-19-001",
+      "kind": "refreshed",
+      "summary": "The Super Intelligence record now includes the task force's reported map of existing federal authorities."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "fr_irs_refundable_credits_final_dec21_2026",
+      "normalized_summary": "The primary final rule supplies eligibility, timing, administration and quantified impact estimates.",
+      "sha256": "c9d528a14c2fb054dc8b73b7779bef4bfa395c9ff056e8c6ef2e21f56b3c9817"
+    },
+    {
+      "source_id": "treasury_refundable_credits_final_dec21_2026",
+      "normalized_summary": "The agency release supplies the administration's stated program-integrity rationale.",
+      "sha256": "0f0bb62757e1704a4fdaeb8bd6ee8110f2d3c526ef5bd05b8a47ed59af087c53"
+    },
+    {
+      "source_id": "wapo_red_cross_sale_dec21_2026",
+      "normalized_summary": "The investigation supplies named GSA confirmation, contract, appraisal and closing details.",
+      "sha256": "6aa31972c2c3a3a6057a21eac21323c9e536ae51c23f30098de544a9423c24bb"
+    },
+    {
+      "source_id": "ap_red_cross_sale_dec22_2026",
+      "normalized_summary": "AP independently confirms the agreement and supplies the Red Cross and GSA responses.",
+      "sha256": "0f5c03215e13a66fd0c8544c14e42dc5adcf6bcc57a3be5bd4a9bbf22d4971fb"
+    },
+    {
+      "source_id": "red_cross_hq_statement_dec1_2026",
+      "normalized_summary": "The affected organization supplies its operational, fundraising and legal position.",
+      "sha256": "14242f3db7b4ea63de641008514a75fea17a347d15d4b6a4deb1f3da067a6454"
+    },
+    {
+      "source_id": "fr_itar_allies_general_license_final_dec22_2026",
+      "normalized_summary": "The primary interim final rule supplies scope, exclusions, timing and the future general-license framework.",
+      "sha256": "b16d8d00f701a7192896380f662c9a870921002244cc271aaa80315d9c2d3039"
+    },
+    {
+      "source_id": "ap_super_intelligence_legal_map_dec22_2026",
+      "normalized_summary": "AP reports from the task-force memorandum and supplies its four risk categories and administration framing.",
+      "sha256": "cf0ea65b8a9d0f209726cc7a4c904997a06b55627304b011a4f4e4945645adae"
+    },
+    {
+      "source_id": "politico_super_intelligence_legal_map_dec22_2026",
+      "normalized_summary": "Politico independently reports from the circulating memorandum and details the mapped authorities.",
+      "sha256": "291ead1c3898543444d1af56b749e8bbe2f6b9964fac66b20ea1c7772c43077b"
+    },
+    {
+      "source_id": "wapo_iraq_vehicle_strike_dec21_2026",
+      "normalized_summary": "The Post reports U.S.-official attribution while preserving the absence of formal acknowledgment.",
+      "sha256": "b23f9e5bc0e341e05d784601974e0bdfddc568eae6412ba3fe30d2495e0be510"
+    },
+    {
+      "source_id": "reuters_iraq_vehicle_strike_dec21_2026",
+      "normalized_summary": "Reuters supplies Iraq's primary response, verified scene video and attribution caveats.",
+      "sha256": "fc5c0ec92a0a0dce58a3cd33c38b4684c40a7f4a7fe442006400a98e898f6968"
+    },
+    {
+      "source_id": "ap_iraq_iran_kuwait_strikes_dec22_2026",
+      "normalized_summary": "AP supplies Iraqi and Iranian accounts and preserves claim status for casualties and retaliation.",
+      "sha256": "467b46ef4a47e821f2b2ea73354de4e3b30b080351f89e3a30185c26bf9c6e0b"
+    },
+    {
+      "source_id": "reuters_kuwait_hostile_threats_dec21_2026",
+      "normalized_summary": "Reuters supplies Kuwait's confirmation of hostile threats without validating Iran's target or damage claims.",
+      "sha256": "e5e45c8e674ee2662f0a41962744a1fe8cd5813b2c2786c9cac9cb99fcacc9cf"
+    }
+  ],
+  "engineering_changes": [
+    "Advanced the existing SHA-pinned Pages historical-artifact cutoff by one day, preserving four byte-identical December 21 aggregate packs at accepted commit daaf3bf1404bb0a4de9ef9bbaa00fd9e6e62577b while keeping the staged site below its source-size gate; updated the exact inventory, cutoff and source-commit regressions."
+  ],
+  "scope": "Exact-boundary review from 2026-12-22T05:18:47.026050Z through the December 22 noon cutoff; three material actions added and two same-event records materially refreshed after deduplication."
+}
