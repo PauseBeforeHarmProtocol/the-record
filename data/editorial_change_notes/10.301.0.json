@@ -1,0 +1,72 @@
+{
+  "version": "10.301.0",
+  "checked_at_utc": "2026-12-23T05:27:50.406807Z",
+  "changes": [
+    {
+      "entry_id": "NAT-2026-12-21-009",
+      "kind": "added",
+      "summary": "Congress cleared enrolled AI-chip export controls; presidential disposition remains pending."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-006",
+      "kind": "refreshed",
+      "summary": "Released FISC and FISC-R opinions document deficient Section 702 processes, a partial reversal and remand."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-008",
+      "kind": "refreshed",
+      "summary": "Trump supplied a White House-expansion purpose and conditional-contribution account for the pending Red Cross transaction."
+    },
+    {
+      "entry_id": "NAT-2026-11-03-004",
+      "kind": "refreshed",
+      "summary": "Trump reiterated the intended end of Israel military aid after meeting Eisenkot, without timing or implementation."
+    }
+  ],
+  "evidence_extracts": [
+    {
+      "source_id": "govinfo_s6088_enrolled_dec22_2026",
+      "normalized_summary": "The enrolled text supplies proposed licensing, notice, allied-alignment and chip-security duties while preserving pending enactment status.",
+      "sha256": "193f1636dcf6b97cd546af521c2755ee1b3959cf7bda84419529d337de8febec"
+    },
+    {
+      "source_id": "house_s6088_vote_dec21_2026",
+      "normalized_summary": "The official roll call records House passage 331–0.",
+      "sha256": "f89788a5cc9dcdfd3c28c4eea7ac1cd079058b792440ddf8396aa12cf2ff5757"
+    },
+    {
+      "source_id": "reuters_s6088_trump_dec22_2026",
+      "normalized_summary": "Reuters supplies Trump's noncommittal presidential response and independent passage context.",
+      "sha256": "b5c11d9fb80f957cce2577f192f7257a539fca9f015b1e91ae67b725107205b7"
+    },
+    {
+      "source_id": "odni_fisc_702_release_dec21_2026",
+      "normalized_summary": "The official release supplies the lower and appellate findings, use restriction, safeguards and remand.",
+      "sha256": "bd72f6b2d2f174d73ece678634111522978b5594d8da31986b6aad67115e1ee3"
+    },
+    {
+      "source_id": "reuters_fisc_702_dec22_2026",
+      "normalized_summary": "Reuters independently reports the surveillance compliance findings.",
+      "sha256": "2a0f9c39a5f92680468cd63fd908ececdbf92d698c210538d22293deeff5cb90"
+    },
+    {
+      "source_id": "reuters_red_cross_purpose_dec22_2026",
+      "normalized_summary": "Reuters supplies the stated White House-expansion purpose and transaction response.",
+      "sha256": "82f4a5fa1e73e1fafa554e137fca01784acb25f62c2c5baa0ecf6b0050fd2ba5"
+    },
+    {
+      "source_id": "factbase_eisenkot_transcript_dec22_2026",
+      "normalized_summary": "The transcript supplies Trump's exact aid and property-purpose statements.",
+      "sha256": "7e0e8da2e062078b4265e8d5049b16830d29aa4f4d45f716c0585a5258c5adaa"
+    },
+    {
+      "source_id": "reuters_eisenkot_meeting_dec22_2026",
+      "normalized_summary": "Reuters supplies independent meeting and military-aid context.",
+      "sha256": "9d85db72d1ecf398caf73a957c4ad5d028691c050ddd3502091e8b83120a58a0"
+    }
+  ],
+  "engineering_changes": [
+    "Advanced the existing SHA-pinned Pages historical-artifact cutoff by one day, preserving four December 22 aggregate packs byte-for-byte at accepted commit 0d64285ec3770827129dcf25f8b5a481fe45167b while keeping the staged site below its source-size gate; updated the exact inventory, cutoff and source-commit regressions."
+  ],
+  "scope": "Exact-boundary review from 2026-12-22T17:12:01.835165Z through the December 23 midnight cutoff; one material legislative event added and three same-event records materially refreshed after deduplication."
+}
