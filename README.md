@@ -26,20 +26,20 @@ The Record pairs a concise, source-bound editorial front page with a full search
 <!-- GENERATED_ARCHIVE_METRICS_START -->
 ## Generated Scope and Quality Snapshot
 
-Generated deterministically from canonical JSON for maintenance release **10.300.0**. Editorial news currentness was checked **2026-12-22 12:12 PM EST**; QA inputs were updated **2026-12-21T05:05:53.228880Z**.
+Generated deterministically from canonical JSON for maintenance release **10.301.0**. Editorial news currentness was checked **2026-12-23 12:27 AM EST**; QA inputs were updated **2026-12-23T05:27:50.406807Z**.
 
 | Measure | Exact count |
 |---|---:|
 | Canonical legacy rows stored | 4,742 |
 | Active canonical legacy entries | 4,731 |
 | Superseded duplicate tombstones (excluded from totals/search) | 11 |
-| Current national entries bridged into the archive | 664 |
-| Full archive entries rendered at runtime | 5,395 |
-| Attached source references at runtime | 9,086 |
-| Distinct stored source URLs at runtime | 7,669 |
-| Current entries with Maybe / Therefore | 668 |
+| Current national entries bridged into the archive | 665 |
+| Full archive entries rendered at runtime | 5,396 |
+| Attached source references at runtime | 9,101 |
+| Distinct stored source URLs at runtime | 7,682 |
+| Current entries with Maybe / Therefore | 669 |
 | Current entries awaiting Maybe / Therefore | 0 |
-| Current entries explicitly reviewed or corrected | 668 |
+| Current entries explicitly reviewed or corrected | 669 |
 | Current entries pending current-standard review | 0 |
 | Legacy entries with Maybe / Therefore | 1,539 |
 | Legacy entries awaiting Maybe / Therefore | 3,192 |
