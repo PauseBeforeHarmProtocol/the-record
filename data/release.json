@@ -1,48 +1,31 @@
 {
-  "version": "10.301.0",
+  "version": "10.302.0",
   "run_changes": {
-    "added_entry_ids": [
-      "NAT-2026-12-21-009"
-    ],
-    "refreshed_entry_ids": [
-      "NAT-2026-12-16-006",
-      "NAT-2026-12-21-008",
-      "NAT-2026-11-03-004"
-    ],
+    "added_entry_ids": [],
+    "refreshed_entry_ids": [],
     "retained_entry_ids": []
   },
   "research_window": {
-    "from_utc": "2026-12-22T17:12:01.835165Z",
-    "through_utc": "2026-12-23T05:27:50.406807Z",
+    "from_utc": "2026-12-23T05:27:50.406807Z",
+    "through_utc": "2026-12-23T17:06:14.655078Z",
     "precision": "second",
     "timezone": "America/Indiana/Indianapolis",
-    "note": "Exact prior accepted boundary through the December 23 midnight review. The separately disclosed November 20–December 3 selected catch-up gap remains unchanged."
+    "note": "Exact prior accepted boundary through the December 23 noon review. No new canonical item passed the threshold; the materially newer validated Truth Social fallback is published separately. The November 20–December 3 selected catch-up gap remains unchanged."
   },
   "release_iso": "2026-12-23",
   "release_human": "December 23, 2026",
-  "checked_at": "2026-12-23 12:27 AM EST",
-  "previous_version": "10.300.0",
-  "previous_checked_at": "2026-12-22 12:12 PM EST",
-  "window_started_at": "2026-12-22T17:12:01.835165Z",
-  "window_ended_at": "2026-12-23T05:27:50.406807Z",
+  "checked_at": "2026-12-23 12:06 PM EST",
+  "previous_version": "10.301.0",
+  "previous_checked_at": "2026-12-23 12:27 AM EST",
+  "window_started_at": "2026-12-23T05:27:50.406807Z",
+  "window_ended_at": "2026-12-23T17:06:14.655078Z",
   "week_start": "2026-12-20",
   "week_end": "2026-12-26",
   "week_label": "December 20–26, 2026",
   "cutoff_start": "2026-07-13",
-  "new_entry_ids": [
-    "NAT-2026-12-21-009",
-    "NAT-2026-12-16-006",
-    "NAT-2026-12-21-008",
-    "NAT-2026-11-03-004"
-  ],
-  "added_entry_ids": [
-    "NAT-2026-12-21-009"
-  ],
-  "refreshed_entry_ids": [
-    "NAT-2026-12-16-006",
-    "NAT-2026-12-21-008",
-    "NAT-2026-11-03-004"
-  ],
+  "new_entry_ids": [],
+  "added_entry_ids": [],
+  "refreshed_entry_ids": [],
   "dedupe_resolutions": [
     {
       "entry_id": "NAT-2026-11-10-006",
@@ -2099,63 +2082,61 @@
   ],
   "rejected_candidates": [
     {
-      "title": "Truth Social posts after the noon review",
-      "reason": "Thirty text leads were reviewed. Routine personnel, reposts, rhetoric and inaccessible media did not independently establish another qualifying action; independently sourced Red Cross reporting refreshed the existing record.",
+      "title": "Truth Social post after the prior snapshot",
+      "reason": "The single newer text post was reviewed as a Clint Eastwood tribute and political appreciation. It establishes only that Trump published the statement and independently supports no qualifying government action or measured outcome.",
       "source_urls": [
-        "https://truthsocial.com/@realDonaldTrump/117833623529019707",
-        "https://truthsocial.com/@realDonaldTrump/117831150056298432"
+        "https://truthsocial.com/@realDonaldTrump/117836079496892874"
       ]
     },
     {
-      "title": "Trump TV audiovisual material",
-      "reason": "The official pages were inspected. A new bilateral video page supplied metadata and statements used in existing-record refreshes; other short clips were metadata-only, and no qualifying new item was located in the material reviewed.",
+      "title": "Trump TV December 23 greeting clip",
+      "reason": "The official dated library exposed a 50-second greeting clip from the already recorded Trump-Eisenkot visit. Only page metadata was available; the clip supplied no independently verified new policy stage and a newly uploaded replay or excerpt is not a new government action.",
       "source_urls": [
         "https://www.whitehouse.gov/trumptv/",
         "https://www.whitehouse.gov/live/",
         "https://www.whitehouse.gov/videos/",
+        "https://www.whitehouse.gov/videos/president-trump-greets-the-prime-minister-of-the-state-of-israel-3/",
         "https://www.whitehouse.gov/remarks/",
         "https://www.whitehouse.gov/releases/"
       ]
     },
     {
       "title": "Scheduled December 23 farm-bill signature",
-      "reason": "The listed future event did not establish that the President had signed the bill.",
+      "reason": "Reuters, AP and the White House live schedule described a future 4:00 PM EST signing. At the noon cutoff no signed-bill announcement or public-law record was located, so the scheduled act was not represented as completed.",
       "source_urls": [
-        "https://www.whitehouse.gov/live/"
+        "https://www.whitehouse.gov/live/",
+        "https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/",
+        "https://apnews.com/article/1334fb1bff422873274ccdbed3045bc5"
       ]
     },
     {
-      "title": "Super Intelligence Force memorandum",
-      "reason": "Already materially incorporated in release 10.300.0; no distinct lifecycle change was located.",
+      "title": "External archive discovery checks",
+      "reason": "Trump Archive displayed changed upstream statement/post/transcript counts, while UndoTrump and IPTP remained stable and Record47 again exposed a lower edge view. External units remain discovery inputs and zero canonical records were imported; the editorial no-op rule leaves registry measurements unchanged in this feed-only release.",
       "source_urls": [
-        "https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c"
-      ]
-    },
-    {
-      "title": "Lower Record47 edge counts",
-      "reason": "One project edge displayed materially lower values than the durable verified observations, so no measurement was overwritten and no external item was promoted.",
-      "source_urls": [
-        "https://www.record47.org/"
+        "https://trump-archive.com/archive",
+        "https://www.undotrump.com/",
+        "https://immpolicytracking.org/policies/",
+        "https://record47.org/"
       ]
     }
   ],
   "corrections": [],
   "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
   "trump_tv_monitoring": {
-    "checked_at_utc": "2026-12-23T05:27:50.406807Z",
-    "checked_at_eastern": "2026-12-23 12:27 AM EST",
-    "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; one new bilateral video page reviewed as metadata and transcript-supported statements, audiovisual access gap retained",
+    "checked_at_utc": "2026-12-23T17:06:14.655078Z",
+    "checked_at_eastern": "2026-12-23 12:06 PM EST",
+    "inspection_status": "Official Trump TV, live, dated-library, remarks and releases pages inspected; one new greeting clip reviewed as metadata only, audiovisual access gap retained",
     "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
     "stream_video_id": "A4gNgHfZ-v4",
     "last_successful_broadcast_review_through": null,
-    "summary": "The official channel retained the previously observed stream identifier. The December 22 Trump-Eisenkot working-visit page was inspected as official metadata, and an independent timestamped transcript plus Reuters and AP reporting supported two existing-record refreshes. Two other short clips were metadata-only. No qualifying new item was located in the remaining material reviewed. Footage, audio and complete captions were not retrieved, so no claim is made that the videos were watched or that every broadcast minute was reviewed.",
+    "summary": "The official channel retained the previously observed stream identifier. The dated library exposed a 50-second December 23 greeting clip from the already recorded Trump-Eisenkot visit. Only page metadata was inspected; footage, audio and complete captions were not retrieved. No qualifying new item was located in the material reviewed, and no claim is made that every broadcast minute was reviewed.",
     "sources": [
       "https://www.whitehouse.gov/trumptv/",
       "https://www.whitehouse.gov/live/",
       "https://www.whitehouse.gov/videos/",
       "https://www.whitehouse.gov/remarks/",
       "https://www.whitehouse.gov/releases/",
-      "https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-prime-minister-of-the-state-of-israel/"
+      "https://www.whitehouse.gov/videos/president-trump-greets-the-prime-minister-of-the-state-of-israel-3/"
     ],
     "gaps": [
       "Playback, audio, captions and complete transcripts were not retrieved from the official channel; no claim is made that footage was watched or every minute reviewed.",
@@ -2163,41 +2144,42 @@
     ],
     "items": [
       {
-        "inspection": "December 22 Trump-Eisenkot working-visit official video-page metadata; audiovisual content not retrieved; transcript-supported statements used only for the two named same-event refreshes",
-        "title": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel",
-        "event_date": "2026-12-22",
-        "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-prime-minister-of-the-state-of-israel/",
-        "format": "official video page; metadata inspected, audiovisual content not retrieved",
-        "disposition": "Statements independently transcribed and corroborated; used to refresh NAT-2026-11-03-004 and NAT-2026-12-21-008."
+        "inspection": "December 23 Trump-Eisenkot greeting clip official video-page metadata; audiovisual content not retrieved",
+        "title": "President Trump Greets the Prime Minister of the State of Israel",
+        "event_date": "2026-12-23",
+        "url": "https://www.whitehouse.gov/videos/president-trump-greets-the-prime-minister-of-the-state-of-israel-3/",
+        "format": "official 50-second video page; metadata inspected, audiovisual content not retrieved",
+        "disposition": "Repeated/edited footage from an already recorded visit; no new canonical action."
       }
     ],
     "inspected_items": [
-      "December 22 Trump-Eisenkot working-visit video-page metadata",
-      "December 22 short clips titled 'Gruesome Violence' and 'Vance AmericaFest' as metadata only"
+      "December 23 50-second Trump-Eisenkot greeting clip as metadata only",
+      "Trump TV and White House Live channel state",
+      "Dated video library, remarks and releases indexes"
     ]
   },
   "truth_social_inspection": {
-    "new_posts": 30,
-    "new_text_reviewed": 9,
-    "new_text_not_recorded": 21,
+    "new_posts": 1,
+    "new_text_reviewed": 1,
+    "new_text_not_recorded": 0,
     "new_media_reviewed": 0,
     "new_media_pending": 0,
-    "new_media_unavailable": 29,
-    "checked_at_utc": "2026-12-23T05:00:50.405920Z",
-    "checked_at_eastern": "2026-12-23 12:00:50 AM EST",
-    "latest_post_id": "117833623529019707",
-    "latest_post_at_utc": "2026-12-23T04:00:05.899000Z",
-    "latest_post_at_eastern": "2026-12-22 11:00:05 PM EST",
-    "latest_observed_official_post_id": "117833623529019707",
-    "latest_observed_official_post_at_utc": "2026-12-23T04:00:05.899000Z",
-    "latest_observed_official_post_at_eastern": "2026-12-22 11:00:05 PM EST",
-    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117833623529019707",
+    "new_media_unavailable": 0,
+    "checked_at_utc": "2026-12-23T17:01:58.527448Z",
+    "checked_at_eastern": "2026-12-23 12:01:58 PM EST",
+    "latest_post_id": "117836079496892874",
+    "latest_post_at_utc": "2026-12-23T14:24:40.994000Z",
+    "latest_post_at_eastern": "2026-12-23 9:24:40 AM EST",
+    "latest_observed_official_post_id": "117836079496892874",
+    "latest_observed_official_post_at_utc": "2026-12-23T14:24:40.994000Z",
+    "latest_observed_official_post_at_eastern": "2026-12-23 9:24:40 AM EST",
+    "latest_observed_official_post_url": "https://truthsocial.com/@realDonaldTrump/117836079496892874",
     "counts": {
-      "official_archive_items_reviewed": 30,
-      "text_posts": 9,
-      "media_or_repost_items": 29
+      "official_archive_items_reviewed": 1,
+      "text_posts": 1,
+      "media_or_repost_items": 0
     },
-    "note": "The validated fallback refreshed at the start of the run and contained 30 posts newer than the prior exact boundary. Nine retained text bodies were reviewed; 21 posts had no retained text. Twenty-nine posts referenced media that could not be retrieved, so no visual or audiovisual claim was used. The newest post was published December 22 at 11:00:05 PM EST. Routine personnel, reposts and rhetoric were withheld; the underlying Red Cross action was independently sourced and used only to refresh its stable record."
+    "note": "The validated fallback refreshed at the start of the run and contained one post newer than the prior snapshot. Its retained text was reviewed; it carried no media. The newest post was published December 23 at 9:24:40 AM EST. It was a Clint Eastwood tribute and supplied no qualifying independently verified action or outcome."
   },
   "publication_authorization": {
     "authority": "Phillip Linstrum",
@@ -2209,12 +2191,10 @@
     }
   },
   "external_archive_inspection": {
-    "checked_at": "2026-12-23 12:27 AM EST",
-    "checked_at_utc": "2026-12-23T05:27:50.406807Z",
-    "summary": "All four registered project pages were rechecked as discovery inputs. Trump Archive displayed 16,656 total items and 13,810 Truth Social posts; its 2,161 speeches/transcripts count was unchanged. UndoTrump remained at 1,264 actions and IPTP at 1,869 policy actions. A lower Record47 edge display was retained as a stale-page observation rather than overwriting durable measurements. Units remain separate, never summed, and zero external items entered the canonical archive by default.",
-    "updated_archives": [
-      "trump_archive"
-    ],
+    "checked_at": "2026-12-23 12:06 PM EST",
+    "checked_at_utc": "2026-12-23T17:06:14.655078Z",
+    "summary": "All four registered primary project pages were rechecked as discovery inputs. Trump Archive displayed 16,706 total items, 13,854 Truth Social posts and 2,167 speeches/transcripts. UndoTrump remained at 1,264 actions and IPTP at 1,869 policy actions. Record47 again displayed a lower edge view than durable measurements, so no overwrite was made. Units remain separate, never summed, and zero external items entered the canonical archive by default. Registry measurements remain unchanged under the editorial no-op rule.",
+    "updated_archives": [],
     "unchanged_archives": [
       "undotrump",
       "immigration_policy_tracking_project"
@@ -2227,18 +2207,36 @@
       "record47"
     ]
   },
-  "editorial_notes": "Published one material federal proposal and materially refreshed three existing events after exact-boundary review and same-event deduplication. Evidence status is explicit: S. 6088 is enrolled but not enacted; the Section 702 opinions are released with a partial reversal and remand while surveillance remains active; the Red Cross agreement is signed but no transfer, donation or construction is complete; and Israel aid remains an announced policy without timing or implementation. No correction was required. The existing SHA-pinned historical-download split advanced one day to preserve four December 22 aggregate packs byte-for-byte at accepted commit 0d64285ec3770827129dcf25f8b5a481fe45167b without deleting repository history. The November 20–December 3 selected catch-up disclosure and entry-package timestamp baseline are preserved.",
+  "editorial_notes": "Editorial no-op after exact-boundary review: no national candidate passed the publication threshold before the noon cutoff. The farm-bill signature remained scheduled for later in the day, the AI-chip bill remained pending, and EFTA II was already disposition-complete in the stable canonical record. Release 10.302.0 therefore publishes only the materially newer validated Truth Social fallback and its inspection state while reusing the byte-identical 10.301.0 editorial snapshot. No canonical record, source-ledger, legacy, federation, correction or evidence-pack content changed. The November 20–December 3 selected catch-up disclosure and entry-package timestamp baseline are preserved.",
   "retained_stages": 0,
   "publication_transport_attempts": 0,
   "maintenance_revision": null,
   "engineering_revision": null,
   "legacy_quality": {
-    "checked_at_utc": "2026-12-23T05:27:50.406807Z",
+    "checked_at_utc": "2026-12-23T17:06:14.655078Z",
     "result": "no_material_change",
-    "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded run, so no legacy prose or stable ID was changed and the visible queue remains intact."
+    "summary": "The generated duplicate and source-health queues were reviewed. No historical candidate had an evidence-complete, record-specific remediation packet in this bounded no-op run; no legacy prose, stable ID or revision ledger changed."
   },
-  "artifact_mode": "full",
+  "artifact_mode": "feed-only",
   "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3 and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",
   "entry_pack_timestamp_baseline": "2026-11-20",
-  "editorial_snapshot": null
+  "editorial_snapshot": {
+    "version": "10.301.0",
+    "complete_pack": {
+      "path": "artifacts/THE_RECORD_CURRENT_UPDATE_PACK_2026-12-23_v10.301.0.zip",
+      "sha256": "c13359ed9a852eda32632d1b1707f3abbee8d2bfe703f05d9bc9fb16071641d3"
+    },
+    "national_pack": {
+      "path": "artifacts/THE_RECORD_NATIONAL_UPDATE_PACK_2026-12-23_v10.301.0.zip",
+      "sha256": "f7fff24f34d61917363b0e697b299f688587d7ff9dba18bcc6452461b62271c3"
+    },
+    "national_brief": {
+      "path": "artifacts/THE_RECORD_NATIONAL_UPDATE_BRIEF_2026-12-23_v10.301.0.md",
+      "sha256": "6c99aa089426372d8663db4482952312dbf5e1975f9bb6c7535f7191bf3d3fec"
+    },
+    "in6_brief": {
+      "path": "artifacts/THE_RECORD_IN6_CURRENT_BRIEF_2026-12-23_v10.301.0.md",
+      "sha256": "266807e33292351a80af1e3728b276fb28c1a81d9e0e2ed6cf3f198383cbd279"
+    }
+  }
 }
