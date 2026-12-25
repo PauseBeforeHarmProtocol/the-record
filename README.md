@@ -26,7 +26,7 @@ The Record pairs a concise, source-bound editorial front page with a full search
 <!-- GENERATED_ARCHIVE_METRICS_START -->
 ## Generated Scope and Quality Snapshot
 
-Generated deterministically from canonical JSON for maintenance release **10.306.0**. Editorial news currentness was checked **2026-12-25 12:10 PM EST**; QA inputs were updated **2026-12-25 12:10 PM EST**.
+Generated deterministically from canonical JSON for maintenance release **10.307.0**. Editorial news currentness was checked **2026-12-25 1:13 PM EST**; QA inputs were updated **2026-12-25 12:10 PM EST**.
 
 | Measure | Exact count |
 |---|---:|
