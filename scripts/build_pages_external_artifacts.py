@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-CUTOFF = "2026-12-24"
+CUTOFF = "2026-12-25"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
 ADDITIONAL_SOURCE_COMMIT = "846ef64803ce7adb60f486179cd7608b810771c9"
 DECEMBER_9_SOURCE_COMMIT = "062578cc02f995e9fcda17ae9fc65ce46fd61ce9"
@@ -28,8 +28,17 @@ DECEMBER_20_NOON_SOURCE_COMMIT = "3b24e6a016343e429bd5bc0074fa67beb8182682"
 DECEMBER_22_SOURCE_COMMIT = "daaf3bf1404bb0a4de9ef9bbaa00fd9e6e62577b"
 DECEMBER_22_NOON_SOURCE_COMMIT = "0d64285ec3770827129dcf25f8b5a481fe45167b"
 DECEMBER_23_SOURCE_COMMIT = "5c02bfa3287f66b5c81aab48e99ada4a220d1d1c"
+DECEMBER_24_SOURCE_COMMIT = "d8b0f5f5ddf6926ecd2a07fb1d5cc54438844d48"
+PINNED_SOURCE_COMMITS = (
+    SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT,
+    DECEMBER_10_SOURCE_COMMIT, DECEMBER_11_SOURCE_COMMIT, DECEMBER_15_SOURCE_COMMIT,
+    DECEMBER_15_NOON_SOURCE_COMMIT, DECEMBER_15_AFTERNOON_SOURCE_COMMIT,
+    DECEMBER_17_NOON_SOURCE_COMMIT, DECEMBER_18_SOURCE_COMMIT, DECEMBER_20_SOURCE_COMMIT,
+    DECEMBER_20_NOON_SOURCE_COMMIT, DECEMBER_22_SOURCE_COMMIT,
+    DECEMBER_22_NOON_SOURCE_COMMIT, DECEMBER_23_SOURCE_COMMIT, DECEMBER_24_SOURCE_COMMIT,
+)
 MAX_STAGED_SOURCE_BYTES = 650_000_000
-EXPECTED_EXTERNAL_COUNT = 648
+EXPECTED_EXTERNAL_COUNT = 652
 CURRENT_VERSION = json.loads((ROOT / "data/release.json").read_text())["version"]
 RETAINED_LEGACY_PACKS = {
     "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
@@ -62,9 +71,11 @@ def external_artifacts() -> list[Path]:
     return selected
 
 
-def source_tree(commit: str) -> dict[str, tuple[str, int]]:
+def source_tree(commit: str, selected: list[str]) -> dict[str, tuple[str, int]]:
+    # Only stat the archived files this manifest can actually select. This
+    # avoids hydrating unrelated historical blobs in a partial clone.
     output = subprocess.check_output(
-        ["git", "ls-tree", "-r", "-l", commit, "--", "artifacts"],
+        ["git", "--literal-pathspecs", "ls-tree", "-r", "-l", commit, "--", *selected],
         cwd=ROOT,
         text=True,
     )
@@ -78,23 +89,8 @@ def source_tree(commit: str) -> dict[str, tuple[str, int]]:
 
 
 def records(paths: list[Path]) -> list[dict[str, object]]:
-    trees = {
-        SOURCE_COMMIT: source_tree(SOURCE_COMMIT),
-        ADDITIONAL_SOURCE_COMMIT: source_tree(ADDITIONAL_SOURCE_COMMIT),
-        DECEMBER_9_SOURCE_COMMIT: source_tree(DECEMBER_9_SOURCE_COMMIT),
-        DECEMBER_10_SOURCE_COMMIT: source_tree(DECEMBER_10_SOURCE_COMMIT),
-        DECEMBER_11_SOURCE_COMMIT: source_tree(DECEMBER_11_SOURCE_COMMIT),
-        DECEMBER_15_SOURCE_COMMIT: source_tree(DECEMBER_15_SOURCE_COMMIT),
-        DECEMBER_15_NOON_SOURCE_COMMIT: source_tree(DECEMBER_15_NOON_SOURCE_COMMIT),
-        DECEMBER_15_AFTERNOON_SOURCE_COMMIT: source_tree(DECEMBER_15_AFTERNOON_SOURCE_COMMIT),
-        DECEMBER_17_NOON_SOURCE_COMMIT: source_tree(DECEMBER_17_NOON_SOURCE_COMMIT),
-        DECEMBER_18_SOURCE_COMMIT: source_tree(DECEMBER_18_SOURCE_COMMIT),
-        DECEMBER_20_SOURCE_COMMIT: source_tree(DECEMBER_20_SOURCE_COMMIT),
-        DECEMBER_20_NOON_SOURCE_COMMIT: source_tree(DECEMBER_20_NOON_SOURCE_COMMIT),
-        DECEMBER_22_SOURCE_COMMIT: source_tree(DECEMBER_22_SOURCE_COMMIT),
-        DECEMBER_22_NOON_SOURCE_COMMIT: source_tree(DECEMBER_22_NOON_SOURCE_COMMIT),
-        DECEMBER_23_SOURCE_COMMIT: source_tree(DECEMBER_23_SOURCE_COMMIT),
-    }
+    selected = [path.relative_to(ROOT).as_posix() for path in paths]
+    trees = {commit: source_tree(commit, selected) for commit in PINNED_SOURCE_COMMITS}
     result = []
     for path in paths:
         relative = path.relative_to(ROOT).as_posix()
@@ -131,7 +127,7 @@ def manifest_bytes(items: list[dict[str, object]]) -> bytes:
     payload = {
         "schema_version": "1.0.0",
         "source_commit": SOURCE_COMMIT,
-        "source_commits": [SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT, DECEMBER_10_SOURCE_COMMIT, DECEMBER_11_SOURCE_COMMIT, DECEMBER_15_SOURCE_COMMIT, DECEMBER_15_NOON_SOURCE_COMMIT, DECEMBER_15_AFTERNOON_SOURCE_COMMIT, DECEMBER_17_NOON_SOURCE_COMMIT, DECEMBER_18_SOURCE_COMMIT, DECEMBER_20_SOURCE_COMMIT, DECEMBER_20_NOON_SOURCE_COMMIT, DECEMBER_22_SOURCE_COMMIT, DECEMBER_22_NOON_SOURCE_COMMIT, DECEMBER_23_SOURCE_COMMIT],
+        "source_commits": list(PINNED_SOURCE_COMMITS),
         "cutoff_rule": (
             "Root aggregate ZIP/PDF artifacts dated before 2026-12-24, except the active "
             "release, are served from exact accepted Git commits; three immutable July 18 candidate packs remain "
