@@ -1,0 +1,38 @@
+{
+  "status": "accepted-locally-not-published",
+  "version": "10.309.0",
+  "prerequisite": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "candidate_commit": "57e06ea3498167149b8b456bd4cb06a409ea03d4",
+  "candidate_tree": "853448440d2ce4138ba16a6b75f9c5a59d25f9a5",
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-26T17:12:41Z"
+  },
+  "bundle_sha256": "afa2b2c920b06b61bd18b8dd3be348a00eae40af1e3a9155d932570dfa73b7f6",
+  "bundle_bytes": 18745041,
+  "parts": [
+    {
+      "path": "candidate.bundle.part-00",
+      "bytes": 6291456,
+      "sha256": "f678978e2c697980af98c9ae8c906f79f06082988c701d4d3a09d2bb680d8beb"
+    },
+    {
+      "path": "candidate.bundle.part-01",
+      "bytes": 6291456,
+      "sha256": "7adcc83919e0305b986a4cd9f023f80d7b89f533224465b8c1b1744cb6cdaa76"
+    },
+    {
+      "path": "candidate.bundle.part-02",
+      "bytes": 6162129,
+      "sha256": "2705882d2069914fd8f901d5b4718ae643b58fbd5b6ebf43b447c931fcee9445"
+    }
+  ],
+  "local_acceptance_status": "passed",
+  "gitdata_preflight": {
+    "path": "data/current_entries.json",
+    "exact_envelope_with_reserve_bytes": 16800949,
+    "connector_limit_bytes": 16777216
+  },
+  "blocker": "GitData preflight requires 16,800,949 bytes including its reserve, beyond the 16,777,216-byte connector envelope for the exact canonical JSON. Native Git's noninteractive dry run returned 'fatal: unable to get password from user'; browser upload is unavailable in this workspace.",
+  "live_release_remains": "10.308.0"
+}

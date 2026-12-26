@@ -1,0 +1,2317 @@
+{
+  "version": "10.309.0",
+  "run_changes": {
+    "added_entry_ids": [
+      "NAT-2026-12-14-006",
+      "NAT-2026-12-23-006"
+    ],
+    "refreshed_entry_ids": [
+      "NAT-2026-09-05-001",
+      "NAT-2026-12-25-001",
+      "NAT-2026-12-21-009"
+    ],
+    "retained_entry_ids": []
+  },
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-26T17:12:41Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Bounded current review with separately dated selected earlier evidence. November 20–December 3 catch-up remains incomplete."
+  },
+  "release_iso": "2026-12-26",
+  "release_human": "December 26, 2026",
+  "checked_at": "2026-12-26 12:12 PM EST",
+  "previous_version": "10.308.0",
+  "previous_checked_at": "2026-12-26 12:14 AM EST",
+  "window_started_at": "2026-12-26T05:14:40Z",
+  "window_ended_at": "2026-12-26T17:12:41Z",
+  "week_start": "2026-12-20",
+  "week_end": "2026-12-26",
+  "week_label": "2026-12-20 through 2026-12-26",
+  "cutoff_start": "2026-07-13",
+  "new_entry_ids": [
+    "NAT-2026-12-14-006",
+    "NAT-2026-12-23-006",
+    "NAT-2026-09-05-001",
+    "NAT-2026-12-25-001",
+    "NAT-2026-12-21-009"
+  ],
+  "added_entry_ids": [
+    "NAT-2026-12-14-006",
+    "NAT-2026-12-23-006"
+  ],
+  "refreshed_entry_ids": [
+    "NAT-2026-09-05-001",
+    "NAT-2026-12-25-001",
+    "NAT-2026-12-21-009"
+  ],
+  "dedupe_resolutions": [
+    {
+      "entry_id": "NAT-2026-11-10-006",
+      "target_id": "NAT-2026-11-10-007",
+      "decision": "false_positive",
+      "notes": "The records share one White House signature announcement but concern distinct enacted laws, formal identifiers, agencies and legal effects: H.R. 997 changes National Taxpayer Advocate authority, while H.R. 1703 changes Medicare wheelchair coding and beneficiary liability."
+    },
+    {
+      "entry_id": "NAT-2026-11-10-006",
+      "target_id": "NAT-2026-11-10-008",
+      "decision": "false_positive",
+      "notes": "The shared signature announcement is a publication convenience, not one event unit. H.R. 997 restructures taxpayer-advocate authority; H.R. 7730 separately changes bankruptcy eligibility thresholds under title 11."
+    },
+    {
+      "entry_id": "NAT-2026-11-10-007",
+      "target_id": "NAT-2026-11-10-008",
+      "decision": "false_positive",
+      "notes": "H.R. 1703 and H.R. 7730 were signed and announced together but have distinct bill numbers, statutory subjects, implementing institutions and consequences: Medicare mobility-equipment payment versus bankruptcy eligibility."
+    },
+    {
+      "entry_id": "NAT-2026-11-06-003",
+      "target_id": "NAT-2026-09-04-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions invoke Executive Order 13902, but the November 6 record concerns eight newly designated Canadian money-services businesses plus a separate FinCEN order against MEXC Global. The September 4 record covers different Turkish banking, aviation and proxy targets, licenses and a civil settlement. Shared authority is not shared event."
+    },
+    {
+      "entry_id": "NAT-2026-11-06-003",
+      "target_id": "NAT-2026-09-14-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 14 record designates Russia's VTB Bank under Iran authority. The November 6 record imposes target-level restrictions on different Canadian firms and MEXC Global under separate OFAC and FinCEN instruments."
+    },
+    {
+      "entry_id": "NAT-2026-11-06-003",
+      "target_id": "NAT-2026-09-17-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 17 record covers BitBank, its developer and three people. The November 6 record covers different Canadian money-services businesses and MEXC Global; the shared EO 13902 authority does not duplicate the targets or instruments."
+    },
+    {
+      "entry_id": "NAT-2026-11-06-003",
+      "target_id": "NAT-2026-10-01-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 1 record concerns separate shipping and petroleum-network targets. The November 6 record concerns financial intermediaries and a distinct future-effective FinCEN transfer prohibition."
+    },
+    {
+      "entry_id": "NAT-2026-11-06-003",
+      "target_id": "NAT-2026-10-08-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 8 record concerns Iraq Development Bank sanctions and a wind-down license. The November 6 record concerns eight Canadian businesses and MEXC Global, with different targets, authorities and legal effects despite a shared Iran-sanctions framework."
+    },
+    {
+      "entry_id": "NAT-2026-09-11-015",
+      "target_id": "NAT-2026-08-26-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 11 notice continues the Executive Order 13224 national-emergency framework for another year. The August 26 record concerns three specific OFAC designations made under that authority; the renewal and target-level sanctions are distinct legal actions and consequences."
+    },
+    {
+      "entry_id": "NAT-2026-08-31-014",
+      "target_id": "NAT-2026-08-17-001",
+      "decision": "false_positive",
+      "notes": "Vance's end-times statement was made in a broad faith interview and did not explicitly concern Iran or any particular official act. It remains a distinct governance and risk-framing statement rather than being merged into the Iran/Hormuz war record."
+    },
+    {
+      "entry_id": "NAT-2026-08-26-004",
+      "target_id": "NAT-2026-09-01-006",
+      "decision": "false_positive",
+      "notes": "The shared EO 14420 token is intentionally preserved in the grid record's timestamped correction note and source description. The official Federal Register assigns EO 14421 to the August 26 grid order and EO 14420 to the August 10 vaccine order; the records concern distinct events and subjects."
+    },
+    {
+      "entry_id": "NAT-2026-08-31-006",
+      "target_id": "NAT-2026-08-31-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The shared White House fact sheet reports both manufacturer pricing arrangements and Medicare Bridge uptake. One record concerns announced company agreements; the other concerns an administration-reported program measurement."
+    },
+    {
+      "entry_id": "NAT-2026-09-04-004",
+      "target_id": "NAT-2026-09-04-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The August employment release is an independently measured economic outcome. Trump's subsequent trade threat used the report as context but is a distinct presidential risk statement with no implementing instrument; neither record substitutes for the other."
+    },
+    {
+      "entry_id": "NAT-2026-09-04-010",
+      "target_id": "NAT-2026-08-26-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 4 orders direct ranching, competition, processing, wolf and labeling actions. The August 26 proclamation separately implemented a temporary lean-beef import quota increase; the instruments and outcome tests are distinct."
+    },
+    {
+      "entry_id": "NAT-2026-09-04-014",
+      "target_id": "NAT-2026-08-31-008",
+      "decision": "false_positive",
+      "notes": "The national measles surveillance outcome concerns a vaccine-preventable infectious disease. The August 31 newborn record measures vitamin K nonreceipt, which is not a vaccine and involves a different intervention, population and outcome."
+    },
+    {
+      "entry_id": "NAT-2026-09-04-017",
+      "target_id": "LEG-004706",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004706 records the June 22 district-court summary judgment vacating modified SAVE. The new record covers the September 4 appellate refusal to stay that judgment and the expedited merits appeal; both stages remain cross-referenced under the same litigation."
+    },
+    {
+      "entry_id": "NAT-2026-09-04-018",
+      "target_id": "NAT-2026-08-29-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The Central African Republic record covers a second implemented flight to that country. The Guyana record covers the first implemented group under a separate bilateral arrangement, different people and different post-transfer terms."
+    },
+    {
+      "entry_id": "NAT-2026-09-04-018",
+      "target_id": "NAT-2026-08-20-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The Liberia record documents a separate agreement and capacity announcement. The Guyana record documents actual arrival of a different six-person group under a one-year temporary arrangement; neither is a duplicate of the other."
+    },
+    {
+      "entry_id": "NAT-2026-09-07-001",
+      "target_id": "NAT-2026-09-04-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 4 record concerns a conditional threat to restrict trade with unspecified deficit countries if the Federal Reserve did not cut rates. The September 7 Bombardier statement names one company, ties U.S. market access to domestic manufacturing and arises in a separate Canada aviation dispute; neither threat had an implementing instrument by its cutoff."
+    },
+    {
+      "entry_id": "NAT-2026-09-08-005",
+      "target_id": "NAT-2026-08-22-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The new record documents a named GSA procurement direction, not another tariff implementation. Tariffs, Bombardier sales threats and schedule eligibility have distinct instruments and consequences."
+    },
+    {
+      "entry_id": "NAT-2026-09-08-006",
+      "target_id": "LEG-003957",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 8 appellate ruling in No. 26-5006 is distinct from the April 2025 DOGE-management account. The latter remains unreviewed and queued for source repair; it is not counted as the same court event."
+    },
+    {
+      "entry_id": "NAT-2026-09-09-003",
+      "target_id": "NAT-2026-08-25-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The Los Tiguerones legal designations and Ecuador assistance package are distinct from the SOUTHCOM vessel-interdiction campaign; the records concern different instruments and outcome tests."
+    },
+    {
+      "entry_id": "NAT-2026-09-09-002",
+      "target_id": "NAT-2026-08-28-007",
+      "decision": "false_positive",
+      "notes": "Both records touch immigration status, but the Census proposal concerns decennial apportionment and questionnaire design while the birthright-citizenship record concerns citizenship and permanent residence under a separate order and rule."
+    },
+    {
+      "entry_id": "NAT-2026-09-09-004",
+      "target_id": "LEG-001443",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-001443 concerns the first-term 2018 termination announcement. The new record concerns a separate 2026 statutory continuation and pending DHS determination; the historical ID and later status remain distinct."
+    },
+    {
+      "entry_id": "NAT-2026-09-09-005",
+      "target_id": "NAT-2026-08-31-001",
+      "decision": "false_positive",
+      "notes": "The shared tariff-revenue theme does not make Trump's new conditional $5,000 payment pledge the same event as the earlier court ruling on tariff authority. One is an unfunded campaign proposal; the other is a judicial lifecycle stage."
+    },
+    {
+      "entry_id": "NAT-2026-09-09-005",
+      "target_id": "NAT-2026-09-11-009",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The payment record uses the August Treasury statement only to test the pledge's asserted funding scale. NAT-2026-09-11-009 independently records the government's complete monthly and fiscal-year-to-date cash-flow measurement; a campaign proposal and an official fiscal outcome remain distinct events."
+    },
+    {
+      "entry_id": "NAT-2026-09-12-001",
+      "target_id": "LEG-004698",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004698 records the June 2026 collapse of Minnesota church-protest prosecutions. The new record is a later, separately measured outcome analysis of 167 arrests in Los Angeles, Chicago, Portland and Washington; geography, case set and measurement date differ, and neither record is counted as the other."
+    },
+    {
+      "entry_id": "NAT-2026-09-13-002",
+      "target_id": "NAT-2026-08-22-001",
+      "decision": "false_positive",
+      "notes": "Both records concern alcoholic-beverage tariffs, but the new record is a product-specific Irish/EU tariff-removal announcement while the existing record concerns implemented and scheduled Canada measures under separate instruments and dates."
+    },
+    {
+      "entry_id": "NAT-2026-09-14-005",
+      "target_id": "NAT-2026-09-04-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both records use Executive Order 13902, but NAT-2026-09-04-007 covers Turkish financial institutions, later aviation and proxy-network listings, licenses and a civil settlement. NAT-2026-09-14-005 records a separate OFAC designation of Russia’s VTB Bank under Iran authority with different counterparties and secondary-sanctions consequences."
+    },
+    {
+      "entry_id": "NAT-2026-09-14-009",
+      "target_id": "LEG-004698",
+      "decision": "false_positive",
+      "notes": "The Big Bend land-use and statutory-authority lawsuit is unrelated to the Minnesota protest-prosecution record despite a broad litigation token match."
+    },
+    {
+      "entry_id": "NAT-2026-09-15-005",
+      "target_id": "NAT-2026-09-03-002",
+      "decision": "false_positive",
+      "notes": "Both records cite Executive Order 14192 only as a deregulatory-policy framework. The September 15 proposal concerns banking organizations' third-party risk management, while NAT-2026-09-03-002 concerns a separate regulatory action with different agencies, requirements and outcome tests."
+    },
+    {
+      "entry_id": "NAT-2026-09-15-006",
+      "target_id": "LEG-004657",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004657 records the May injunction against closure and renaming; the new record covers the September board vote, implemented closure, new naming restraint and appeal."
+    },
+    {
+      "entry_id": "NAT-2026-09-15-006",
+      "target_id": "LEG-004686",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004686 records the June stay denial and removal of Trump's name; the September record is a later court order and closure decision with separate consequences."
+    },
+    {
+      "entry_id": "NAT-2026-09-15-017",
+      "target_id": "NAT-2026-08-27-014",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The August 27 record tests EPA's estimated savings from a vehicle-emissions rollback. The September 15 record measures subsequent EV-factory cancellations and auto-employment outcomes across multiple tax, regulatory, trade and immigration policies; the study subjects and lifecycle stages differ."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-001",
+      "target_id": "NAT-2026-09-17-002",
+      "decision": "false_positive",
+      "notes": "One OFAC daily notice covers distinct Iran and Cuba target-level actions under different programs; shared URL is not shared event."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-001",
+      "target_id": "NAT-2026-09-16-001",
+      "decision": "false_positive",
+      "notes": "The OFAC daily notice includes both Iranian additions and Belarus deletions; these are different targets, programs and directions of legal change."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-002",
+      "target_id": "NAT-2026-09-16-001",
+      "decision": "false_positive",
+      "notes": "The shared daily notice does not merge Cuba additions with the implementation of a separate Belarus diplomatic exchange."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-001",
+      "target_id": "NAT-2026-09-04-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The shared EO 13902 authority covers distinct designation actions. September 17 identifies BitBank, its developer and three individuals rather than the earlier banking, aviation and proxy targets."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-001",
+      "target_id": "NAT-2026-09-14-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 17 digital-asset listings are a distinct target-level action from VTB's September 14 listing, despite shared Iran authority."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-002",
+      "target_id": "NAT-2026-09-03-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 17 nickel and military-research targets differ from the September 3 Cuba action; neither set is counted again."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-004",
+      "target_id": "NAT-2026-09-15-013",
+      "decision": "false_positive",
+      "notes": "Both concern Middle East arms transfers, but the Saudi F-35 notification and proposed Israel bomb package have different recipients, equipment, review paths and consequences."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "target_id": "NAT-2026-09-16-008",
+      "decision": "false_positive",
+      "notes": "The shared Senate procedural context does not merge the college-sports proposal with the separate agriculture and nutrition bill."
+    },
+    {
+      "entry_id": "NAT-2026-09-18-012",
+      "target_id": "NAT-2026-08-24-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The August record includes the payment-backed entry restriction and distinct proposed permanent fee. The September executive order separately creates interagency screening, layoff review and labor-data duties; the instruments, authorities and outcome tests differ."
+    },
+    {
+      "entry_id": "NAT-2026-09-18-015",
+      "target_id": "NAT-2026-09-18-016",
+      "decision": "false_positive",
+      "notes": "OFAC published both actions on one recent-actions page, but expiration of the Ethiopia emergency and Eritrea-related delistings are distinct from the separately issued Russia-related Lukoil license. The programs, targets, legal effects and outcome tests differ."
+    },
+    {
+      "entry_id": "NAT-2026-09-23-004",
+      "target_id": "LEG-004279",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004279 records the corrected February 25 district-court judgment. The new record covers the First Circuit's September 23 stay dissolution, immediate reported flight consequence and announced Supreme Court response; the stages are reciprocally preserved rather than double-counted as the same action."
+    },
+    {
+      "entry_id": "NAT-2026-09-23-004",
+      "target_id": "NAT-2026-08-29-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "NAT-2026-08-29-001 records a completed transfer of seven people to the Central African Republic. The new record concerns program-wide appellate procedure and a later planned flight reported blocked; implemented transfer and litigation stages remain distinct."
+    },
+    {
+      "entry_id": "NAT-2026-09-25-005",
+      "target_id": "NAT-2026-09-25-006",
+      "decision": "false_positive",
+      "notes": "The White House announced six bill signings on one page, but these records concern separate enacted bills with different statutory texts, institutions, duties and outcome tests; the shared signing URL does not make them one event."
+    },
+    {
+      "entry_id": "NAT-2026-09-25-005",
+      "target_id": "NAT-2026-09-25-007",
+      "decision": "false_positive",
+      "notes": "The White House announced six bill signings on one page, but these records concern separate enacted bills with different statutory texts, institutions, duties and outcome tests; the shared signing URL does not make them one event."
+    },
+    {
+      "entry_id": "NAT-2026-09-25-005",
+      "target_id": "NAT-2026-09-25-008",
+      "decision": "false_positive",
+      "notes": "The White House announced six bill signings on one page, but these records concern separate enacted bills with different statutory texts, institutions, duties and outcome tests; the shared signing URL does not make them one event."
+    },
+    {
+      "entry_id": "NAT-2026-09-25-006",
+      "target_id": "NAT-2026-09-25-007",
+      "decision": "false_positive",
+      "notes": "The White House announced six bill signings on one page, but these records concern separate enacted bills with different statutory texts, institutions, duties and outcome tests; the shared signing URL does not make them one event."
+    },
+    {
+      "entry_id": "NAT-2026-09-25-006",
+      "target_id": "NAT-2026-09-25-008",
+      "decision": "false_positive",
+      "notes": "The White House announced six bill signings on one page, but these records concern separate enacted bills with different statutory texts, institutions, duties and outcome tests; the shared signing URL does not make them one event."
+    },
+    {
+      "entry_id": "NAT-2026-09-25-007",
+      "target_id": "NAT-2026-09-25-008",
+      "decision": "false_positive",
+      "notes": "The White House announced six bill signings on one page, but these records concern separate enacted bills with different statutory texts, institutions, duties and outcome tests; the shared signing URL does not make them one event."
+    },
+    {
+      "entry_id": "NAT-2026-09-28-006",
+      "target_id": "LEG-004693",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004693 records the June district-court injunction requiring continued care. The new record covers the administration's later Supreme Court emergency application after appellate interim relief was denied; both stages remain visible and reciprocally contextualized."
+    },
+    {
+      "entry_id": "NAT-2026-09-28-008",
+      "target_id": "NAT-2026-09-14-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 14 record measures existing modernization gaps and tariff/outage consequences under the funded initiative. The September 28 record is a separate proposed $30 billion legislative package that has not been enacted, obligated or implemented."
+    },
+    {
+      "entry_id": "NAT-2026-09-28-011",
+      "target_id": "NAT-2026-09-15-014",
+      "decision": "false_positive",
+      "notes": "Both concern visa restrictions, but the September 15 record is a South Africa-specific policy tied to violence and discriminatory laws; the September 28 record establishes a separate Western Hemisphere policy and first target batch."
+    },
+    {
+      "entry_id": "NAT-2026-09-28-012",
+      "target_id": "NAT-2026-09-28-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The Defense memorandum concerns a foreign-interference cyber and intelligence mission. The September 28 court record concerns FEMA conditions on domestic counterterrorism grants; the instruments, institutions and legal effects are distinct."
+    },
+    {
+      "entry_id": "NAT-2026-09-10-007",
+      "target_id": "NAT-2026-09-10-007",
+      "decision": "same_event_update",
+      "notes": "The senior resignations are a staffing and investigation-posture development in the existing grand-conspiracy inquiry record, not a separate personnel event."
+    },
+    {
+      "entry_id": "NAT-2026-08-22-001",
+      "target_id": "NAT-2026-08-22-001",
+      "decision": "same_event_update",
+      "notes": "The effective-time development belongs to the same proclamations and bilateral trade dispute; it updates the stable record."
+    },
+    {
+      "entry_id": "NAT-2026-08-17-001",
+      "target_id": "NAT-2026-08-17-001",
+      "decision": "same_event_update",
+      "notes": "The currency measurement, October 17 Kuwait-failure acknowledgment and claimed protective changes test the economic, casualty and effectiveness claims already tracked in the Iran campaign record."
+    },
+    {
+      "entry_id": "NAT-2026-09-23-004",
+      "target_id": "NAT-2026-09-23-004",
+      "decision": "same_event_update",
+      "notes": "The Supreme Court stay, granted review and Soliman case-specific return order are later consequences within the same third-country-removal policy and litigation lifecycle; they were consolidated into the stable canonical record."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-003",
+      "target_id": "NAT-2026-09-29-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The executive terminology order and voluntary private-sector safety accord are separate instruments with different parties, legal effects and outcome tests."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-002",
+      "target_id": "NAT-2026-09-29-002",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no same-event canonical record or recent maintenance item; the vector-control order is a new instrument."
+    },
+    {
+      "entry_id": "NAT-2026-08-31-001",
+      "target_id": "NAT-2026-08-31-001",
+      "decision": "same_event_update",
+      "notes": "The September 30 effective date is the implementation stage of the already catalogued Bureau of Prisons rule. The stable canonical record was refreshed rather than duplicating the rule."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-009",
+      "target_id": "NAT-2026-09-29-009",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no existing current-layer event for the completed GRECO withdrawal; earlier multilateral-withdrawal records concern different organizations and legal instruments."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-010",
+      "target_id": "NAT-2026-09-29-010",
+      "decision": "false_positive",
+      "notes": "The filed EPA-specific complaint challenges termination of a particular 2024 collective-bargaining agreement and is not the same event as broader union-order litigation or separate employee disciplinary cases."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-001",
+      "target_id": "NAT-2026-09-30-001",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no existing current-layer record for completion of the Iraq withdrawal and formal end of Operation Inherent Resolve; arms-sale and Iran-conflict records concern different actions."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-002",
+      "target_id": "NAT-2026-09-30-002",
+      "decision": "false_positive",
+      "notes": "No same-event current record, source URL or recent maintenance item covered the inspector-general findings and the president's resulting legal-pressure response; general Federal Reserve and Powell records concern distinct actions."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-003",
+      "target_id": "NAT-2026-09-30-003",
+      "decision": "false_positive",
+      "notes": "Existing South Korea trade or investment references did not record this newly announced project package. Headline values were retained as prospective plans rather than completed spending."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-004",
+      "target_id": "NAT-2026-09-30-004",
+      "decision": "false_positive",
+      "notes": "No existing record covered this filed judicial-misconduct complaint. Minnesota immigration litigation records remain distinct underlying cases and were not duplicated as misconduct findings."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-005",
+      "target_id": "NAT-2026-09-30-005",
+      "decision": "false_positive",
+      "notes": "No current-layer record covered the newly expanded force-wide 20 percent target. The May 2025 directive is preserved as the prior baseline rather than counted as a separate new event."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-011",
+      "target_id": "NAT-2026-09-29-011",
+      "decision": "false_positive",
+      "notes": "No existing record covered the final Title IX recodification; the rule is described as formalizing a post-vacatur baseline rather than a wholly new operational regime."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-012",
+      "target_id": "NAT-2026-09-29-010",
+      "decision": "false_positive",
+      "notes": "The Bureau of Prisons preliminary injunction concerns a different agency, contract and lawsuit than the EPA union complaint."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-013",
+      "target_id": "NAT-2026-08-28-005",
+      "decision": "false_positive",
+      "notes": "The civilian-faculty tenure directive is distinct from the proposed U.S. Space Academy commission."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-006",
+      "target_id": "NAT-2026-09-29-002",
+      "decision": "false_positive",
+      "notes": "The enacted national tick-disease reauthorization is a statute with separate funding authorizations; the earlier Washington campaign is an executive order concerning a different geographic campaign, scope and outcome tests."
+    },
+    {
+      "entry_id": "NAT-2026-08-24-001",
+      "target_id": "NAT-2026-08-24-001",
+      "decision": "same_event_update",
+      "notes": "The September 30 order is a later judicial stage of the existing six-figure H-1B charge and was consolidated into the stable record."
+    },
+    {
+      "entry_id": "NAT-2026-09-24-002",
+      "target_id": "NAT-2026-09-24-002",
+      "decision": "same_event_update",
+      "notes": "FCC commentary, oversight requests, funding statements, the reimbursement clarification, the October 7 complaints, the October 11 temporary restraining order and the October 12 measured airtime and post-order broadcasts all concern the same government-paid advertisement series. The stable record preserves later funding and litigation stages, operative interim relief, preliminary status and no inferred Trump TV linkage without adding a duplicate event count. Original expanded TRO covers three named ads, online removal and authorized third-party placements; partial denial and unresolved modification preserved. Existing event updated, no parallel count."
+    },
+    {
+      "entry_id": "NAT-2026-09-25-009",
+      "target_id": "NAT-2026-09-25-009",
+      "decision": "same_event_update",
+      "notes": "The seven-state complaint is a later litigation stage of the same pocket-rescission dispute."
+    },
+    {
+      "entry_id": "NAT-2026-09-10-003",
+      "target_id": "NAT-2026-09-10-003",
+      "decision": "same_event_update",
+      "notes": "Initial check mailing implements the already catalogued ACA refund announcement and was consolidated into the stable record."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-007",
+      "target_id": "NAT-2026-09-29-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The FTC inquiry is a formal consumer-protection investigation; the voluntary AI accord is a separate nonbinding executive-industry commitment."
+    },
+    {
+      "entry_id": "NAT-2026-08-19-003",
+      "target_id": "NAT-2026-08-19-003",
+      "decision": "false_positive",
+      "notes": "No existing record covered the proposed refundable-credit eligibility rule and related draft forms; general tax and immigration records concern different instruments."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-001",
+      "target_id": "NAT-2026-10-01-001",
+      "decision": "same_event_update",
+      "notes": "The stable queue lead, dismissal and later inspector-general jurisdictional response concern one prosecution and oversight sequence; the existing record was refreshed instead of creating a parallel event."
+    },
+    {
+      "entry_id": "NAT-2026-09-10-005",
+      "target_id": "NAT-2026-09-10-005",
+      "decision": "same_event_update",
+      "notes": "The Supreme Court certiorari grant is a later stage of the same statutory detention case and was consolidated into the Fourth Circuit record."
+    },
+    {
+      "entry_id": "NAT-2026-09-15-003",
+      "target_id": "NAT-2026-09-15-003",
+      "decision": "same_event_update",
+      "notes": "New enforcement totals, state examples, the Cox constitutional dismissal, California letters, Nevada subpoenas, the filed California complaint, the October 16 charging batch, the election-official prosecution warning, the related presidential statement, the October 20 DSCC complaint, the preliminary county accuracy findings and the October 26 Ninth Circuit disposition are developments in the same noncitizen-voting record. They were consolidated into the stable canonical entry rather than counted as parallel events. Later 10.199.0 review: California subpoena reporting belongs to existing election-pressure event. Dates October21/24 and appearance November4 retained; no parallel event or guilt finding. DOJ announcement adds18 North Carolina defendants; allegations and informations distinguished from convictions. California emergency injunction denied; Alaska amended theory and requested relief remain allegations and requests. Reported nationwide temporary restraint on list-based election demands and threats; no final merits or individual eligibility finding. The November 2 Supreme Court emergency request and Ninth Circuit panel/en banc sequence are later procedural stages of the same election-enforcement litigation. Existing event updated, no parallel count."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-002",
+      "target_id": "NAT-2026-10-01-002",
+      "decision": "false_positive",
+      "notes": "No current record or recent maintenance item covered the Rogoff preliminary injunction; other U.S.-attorney appointment cases involve different districts, officeholders and rulings."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-003",
+      "target_id": "NAT-2026-09-04-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The new rail and automotive sectoral determinations create separate categories of sanctionable activity and designate different industrial networks; the September 4 record covers earlier banking, aviation and proxy actions."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-004",
+      "target_id": "NAT-2026-10-01-004",
+      "decision": "false_positive",
+      "notes": "No current record covered the Section 25F temporary and proposed regulations; other education and tax-credit records involve different statutes and instruments."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-005",
+      "target_id": "NAT-2026-09-30-005",
+      "decision": "false_positive",
+      "notes": "The hazard-pay implementation changes compensation rates and is distinct from the prior senior-officer reduction directive."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-003",
+      "target_id": "NAT-2026-09-14-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions use Executive Order 13902, but the October 1 sectoral determinations and rail, automotive and industrial targets are distinct from the September 14 VTB Bank designation."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-003",
+      "target_id": "NAT-2026-09-17-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions use Executive Order 13902, but the October 1 sectoral determinations and industrial targets are distinct from the September 17 BitBank digital-asset network designations."
+    },
+    {
+      "entry_id": "NAT-2026-10-02-001",
+      "target_id": "NAT-2026-09-04-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September Employment Situation measures a new monthly period and incorporates revisions to July and August. It is retained as a separate measured outcome rather than rewriting the August report."
+    },
+    {
+      "entry_id": "NAT-2026-10-02-002",
+      "target_id": "QUEUE-20261001-1800-01",
+      "decision": "false_positive",
+      "notes": "Associated Press directly reviewed the internal memo and obtained an ICE response, resolving the earlier single-source evidence gap."
+    },
+    {
+      "entry_id": "NAT-2026-09-22-006",
+      "target_id": "QUEUE-20260929-1756-01",
+      "decision": "same_event_update",
+      "notes": "The G7 commitment is the implemented multilateral response to the same diesel-supply and export-restriction episode; it was consolidated into the stable diesel-policy record."
+    },
+    {
+      "entry_id": "NAT-2026-09-03-003",
+      "target_id": "NAT-2026-09-03-003",
+      "decision": "same_event_update",
+      "notes": "The Coast Guard fuel-vessel interdiction is a ship-level enforcement development within the existing Cuba sanctions and fuel-restriction record."
+    },
+    {
+      "entry_id": "NAT-2026-09-14-009",
+      "target_id": "QUEUE-20260930-1206-04",
+      "decision": "same_event_update",
+      "notes": "The Western District of Texas preliminary injunction concerns the same Big Bend barrier program and is preserved as a separate-case lifecycle development in the stable canonical Big Bend record."
+    },
+    {
+      "entry_id": "NAT-2026-09-22-006",
+      "target_id": "NAT-2026-09-22-006",
+      "decision": "same_event_update",
+      "notes": "Trump's direct rejection of a diesel export ban resolves the immediate policy choice within the existing diesel and reserve-release episode; it does not warrant a parallel record."
+    },
+    {
+      "entry_id": "NAT-2026-10-02-003",
+      "target_id": "NAT-2026-09-14-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 2 Hamas-financing designations target a different organization, authority predicate and alleged network than the September Iran-related bank sanctions."
+    },
+    {
+      "entry_id": "NAT-2026-10-02-003",
+      "target_id": "NAT-2026-08-26-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both invoke Executive Order 13224, but the October Hamas-financing network designations have different targets, alleged conduct and operative designation action from the August foreign-organization sanctions."
+    },
+    {
+      "entry_id": "NAT-2026-10-02-003",
+      "target_id": "NAT-2026-09-11-015",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The annual continuation preserves the underlying national emergency; the October 2 record is a separate target-specific designation action under that authority."
+    },
+    {
+      "entry_id": "NAT-2026-10-05-001",
+      "target_id": "NAT-2026-09-22-006",
+      "decision": "false_positive",
+      "notes": "The signed domestic diesel tax-and-penalty instrument is a distinct government action from NAT-2026-09-22-006’s export-ban proposal and G7 reserve commitment. Retain a contextual crosslink in release dedupe resolutions; do not imply the export proposal was implemented or classify these as duplicate lifecycle stages."
+    },
+    {
+      "entry_id": "NAT-2026-09-11-014",
+      "target_id": "NAT-2026-09-11-014",
+      "decision": "same_event_update",
+      "notes": "October 6 staffing, cost and response evidence updates the existing Ebola-control lifecycle rather than creating a new effectiveness event."
+    },
+    {
+      "entry_id": "NAT-2026-09-30-011",
+      "target_id": "NAT-2026-09-30-011",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The signed preliminary stay is a judicial stage distinct from the underlying rule and individual assessments."
+    },
+    {
+      "entry_id": "NAT-2026-10-05-004",
+      "target_id": "NAT-2026-09-09-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The Venezuela-and-Haiti GVR is distinct from the Salvador TPS continuation; no parallel same-event count was created."
+    },
+    {
+      "entry_id": "NAT-2026-10-05-005",
+      "target_id": "NAT-2026-10-05-005",
+      "decision": "same_event_update",
+      "notes": "The October 15 public-livestream cancellation and December 5 completed execution are stages of the same scheduled military sentence. The stable Hasan record was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-10-05-006",
+      "target_id": "NAT-2026-07-18-001",
+      "decision": "false_positive",
+      "notes": "The new EEOC FOIA cases concern record disclosure and an October5 summary-judgment filing. The July18 DOJ subpoenas concern a different agency investigation and14 firms; similar law-firm/DEI subject matter does not establish the same event."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-002",
+      "target_id": "NAT-2026-10-07-002",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy event, normalized title, source URL or recent maintenance pull request matched the proposed OPT fee rule."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-003",
+      "target_id": "NAT-2026-10-07-003",
+      "decision": "same_event_update",
+      "notes": "CBP’s 90-day compliance delay modifies the implementation timeline for the same Type 13 mail-entry rule. The stable record was refreshed rather than creating a parallel delay record."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-004",
+      "target_id": "NAT-2026-10-07-004",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy event, normalized title, source URL or recent maintenance pull request matched the CLIA modernization filing; its connected provisions are consolidated here."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-005",
+      "target_id": "NAT-2026-10-07-005",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy event, normalized title, source URL or recent maintenance pull request matched the 2027 legacy-contract rate notice."
+    },
+    {
+      "entry_id": "NAT-2026-10-06-004",
+      "target_id": "NAT-2026-10-06-004",
+      "decision": "same_event_update",
+      "notes": "October 6 Anduril full-event and edited Trump TV uploads repeat the already canonical facility announcement and were not counted again."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-006",
+      "target_id": "NAT-2026-10-07-006",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy event, normalized title, stored source URL or recent maintenance pull request matched the enacted SSA identity-theft contact requirement."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-007",
+      "target_id": "NAT-2026-10-07-007",
+      "decision": "false_positive",
+      "notes": "The shared White House signing page does not merge S. 766 with H.R. 5345; they are separate enacted statutes with distinct duties, institutions and outcome tests."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-008",
+      "target_id": "NAT-2026-10-07-008",
+      "decision": "false_positive",
+      "notes": "No current record or recent maintenance item covered the first implemented OISP penalty; the July penalty and October public disclosure are one enforcement event, not two counts."
+    },
+    {
+      "entry_id": "NAT-2026-10-07-006",
+      "target_id": "NAT-2026-10-07-007",
+      "decision": "false_positive",
+      "notes": "The White House announced both bill signings on one page, but H.R. 5345 and S. 766 are separate enacted statutes with different legal duties, implementing institutions and outcome tests."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-001",
+      "target_id": "NAT-2026-09-18-012",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September order established interagency H-1B screening; the October 8 action imposes company-specific PERM processing suspensions on eight firms."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-002",
+      "target_id": "NAT-2026-10-01-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 1 court order concerns publication of foreign-donor identities; the October 8 subpoenas open a different inspector-general visa and foreign-influence investigation."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-003",
+      "target_id": "NAT-2026-09-29-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September naming directive changed executive terminology; the October 8 package launches specific funding, infrastructure, fellowship, competition and partnership mechanisms. Connected summit components are consolidated into one record."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-004",
+      "target_id": "NAT-2026-10-08-004",
+      "decision": "same_event_update",
+      "notes": "The named Megaspeed-linked superseding indictment advances the existing Nvidia conflict and enforcement record; the stable ID was materially refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-001",
+      "target_id": "NAT-2026-10-08-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The shared official press-conference page reported two distinct exercises of power: a company-specific PERM processing suspension and a subpoena-backed inspector-general investigation of universities. Separate targets, authorities and outcome tests justify separate records."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-005",
+      "target_id": "NAT-2026-10-08-005",
+      "decision": "same_event_update",
+      "notes": "The Supreme Court’s October 14 vacatur is the final procedural stage in the same FCC advertising-rate deadline dispute. The stable court record was materially refreshed rather than counted again."
+    },
+    {
+      "entry_id": "NAT-2026-09-28-005",
+      "target_id": "NAT-2026-09-28-005",
+      "decision": "same_event_update",
+      "notes": "The rescission implements the same grant-condition litigation development; stable canonical ID retained."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-006",
+      "target_id": "NAT-2026-10-08-006",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy event, normalized title, source URL or recent maintenance pull request matched the HHS agency-wide vaccine-injury package."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-007",
+      "target_id": "NAT-2026-10-08-007",
+      "decision": "same_event_update",
+      "notes": "The October 8 target-level shadow-fleet designations and delistings are distinct from earlier Iran sanctions actions with different targets and list changes. Operative FF-1 license extends bank wind-down to December1 with blocking safeguards intact."
+    },
+    {
+      "entry_id": "NAT-2026-10-06-005",
+      "target_id": "NAT-2026-10-06-005",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy event or recent pull request matched the Gate Canyon road approval litigation; other public-lands cases concern different sites and instruments."
+    },
+    {
+      "entry_id": "NAT-2026-08-28-012",
+      "target_id": "NAT-2026-08-28-012",
+      "decision": "same_event_update",
+      "notes": "Arlington County's lawsuit, the October 31 D.C.–Virginia filing, the October 21 conditional timetable, the November 2 rapid-notice order, the December 11 appropriations inquiry and the December 15 emergency appellate stay request all concern the same proposed Memorial Circle arch, settlement-transfer and approval lifecycle. Current and active legacy headings, dates, facts, source URLs, queue and recent maintenance PRs were checked; the stable canonical ID was materially refreshed with no parallel count, and neither the oversight allegations nor the stay request were treated as findings, expenditures or an appellate order."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-007",
+      "target_id": "NAT-2026-09-04-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions use Executive Order 13902, but the October 8 shadow-fleet designations and two vessel delistings concern different targets and list changes from the September 4 banking, aviation and proxy-network action."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-007",
+      "target_id": "NAT-2026-09-14-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions use Executive Order 13902, but the October 8 vessel and shipping-company action is distinct from the September 14 designation of Russia's VTB Bank under Iran authority."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-007",
+      "target_id": "NAT-2026-09-17-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions use Executive Order 13902, but the October 8 shadow-fleet designations and delistings involve different targets and legal list changes from the September 17 BitBank digital-asset network designations."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-007",
+      "target_id": "NAT-2026-10-01-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions use Executive Order 13902, but the October 8 vessel and shipping-network list changes are distinct from the October 1 rail and automotive sectoral determinations and industrial-network designations."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-001",
+      "target_id": "NAT-2026-10-08-007",
+      "decision": "false_positive",
+      "notes": "The October 9 action blocks the International Criminal Court as an institution. Earlier sanctions records concern different named officials, Iranian targets or other programs; shared sanctions vocabulary is not a shared event."
+    },
+    {
+      "entry_id": "NAT-2026-10-05-001",
+      "target_id": "NAT-2026-10-05-001",
+      "decision": "same_event_update",
+      "notes": "The October 9 price and retailer-uptake findings are an effectiveness stage of the existing October 5 diesel-relief order. The stable canonical record was refreshed and no parallel row was created."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-003",
+      "target_id": "NAT-2026-10-05-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 5 record concerns domestic dyed-diesel tax and penalty relief. The October 9 record implements a Russia-sanctions license and reports a foreign supply announcement; instruments and outcome tests differ."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-003",
+      "target_id": "NAT-2026-09-13-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September record concerns claimed reciprocal restraint on energy attacks. The October action is a later sanctions-license and supply stage with separate legal effects, quantities and delivery tests."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-004",
+      "target_id": "LEG-004675",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004675 records the June implementation memorandum for the national voter-list machinery. The October 9 district-court vacatur is a later judicial stage and is preserved separately with the relationship disclosed."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-004",
+      "target_id": "LEG-004635",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004635 records a May ripeness ruling concerning related election machinery. The October 9 merits ruling addresses DOJ's list-maintenance policy on a developed administrative record; the procedural and substantive stages differ."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-005",
+      "target_id": "LEG-004555",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004555 concerns rescission of bump-stock and stabilizing-brace rules. The October 9 record is a separate nationwide enforcement-discretion action involving NFA approval and registration for silencers and specified short-barreled firearms."
+    },
+    {
+      "entry_id": "NAT-2026-09-18-007",
+      "target_id": "NAT-2026-09-18-007",
+      "decision": "same_event_update",
+      "notes": "The October 10 Justice Department antitrust inquiry, October 13 preliminary injunction, CNN counsel's reported October 20 Air Force One exclusions and October 26 Roth complaint are later developments concerning the White House credential ban and access policy. They were consolidated into the stable press-access record rather than counted as parallel events."
+    },
+    {
+      "entry_id": "NAT-2026-10-01-007",
+      "target_id": "NAT-2026-09-14-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 1 restriction implements a separate 2025 statutory limit on federal Medicaid and CHIP matching funds. NAT-2026-09-14-002 concerns litigation over DHS's broader public-charge rule; the instruments, agencies and legal consequences differ."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-003",
+      "target_id": "NAT-2026-10-09-003",
+      "decision": "same_event_update",
+      "notes": "The October 11 bipartisan Senate legality challenge and administration response concern the same October 9 Russian-diesel license and import plan. The stable canonical record was materially refreshed rather than creating a parallel count."
+    },
+    {
+      "entry_id": "NAT-2026-10-12-001",
+      "target_id": "LEG-004083",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "LEG-004083 records the July 2025 presidential denaturalization statement and DOJ policy memorandum. The October 2026 record documents a later court-authorized search in an unresolved criminal investigation; the statement/policy stage and executed-search stage remain separately counted and reciprocally discoverable through the shared subject and source trail."
+    },
+    {
+      "entry_id": "NAT-2026-10-12-001",
+      "target_id": "NAT-2026-10-12-001",
+      "decision": "same_event_update",
+      "notes": "Omar’s response belongs to the same executed-search event and corrects the earlier response-status omission without creating a parallel record."
+    },
+    {
+      "entry_id": "NAT-2026-09-13-001",
+      "target_id": "NAT-2026-09-13-001",
+      "decision": "same_event_update",
+      "notes": "The October 12 strikes and October 13 Kremlin statement are implementation and compliance developments in the same energy-ceasefire claim. The stable September record was refreshed rather than counted again."
+    },
+    {
+      "entry_id": "LEG-004414",
+      "target_id": "LEG-004414",
+      "decision": "same_event_update",
+      "notes": "The October 13 certiorari grant advances the same DOGE FOIA litigation already represented by LEG-004414. The stable legacy ID was corrected and refreshed rather than creating a parallel current record."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-001",
+      "target_id": "NAT-2026-10-13-001",
+      "decision": "false_positive",
+      "notes": "No current or legacy record, normalized title, source URL or recent maintenance pull request matched the proposed international-rail advance-information framework."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-002",
+      "target_id": "NAT-2026-10-13-002",
+      "decision": "same_event_update",
+      "notes": "The October 9 FDA announcement and October 13 formal publication are one final-rule lifecycle and are consolidated in one record."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-003",
+      "target_id": "NAT-2026-10-13-003",
+      "decision": "same_event_update",
+      "notes": "The October 5 CFTC announcement and October 13 formal publication are one advance-rulemaking lifecycle and are consolidated in one record."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-004",
+      "target_id": "NAT-2026-10-13-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The final rule's effective date is a separate implementable financing stage from related executive-order and provider-subpoena litigation records; no parallel record covers this rule."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-005",
+      "target_id": "NAT-2026-10-13-005",
+      "decision": "false_positive",
+      "notes": "Prior refugee admission and case-review records provide context but do not cover this newly ordered administrative challenge deadline."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-006",
+      "target_id": "NAT-2026-10-13-006",
+      "decision": "false_positive",
+      "notes": "No current or legacy record covers the CVS settlement; other opioid and healthcare-fraud matters involve different defendants and conduct."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-007",
+      "target_id": "NAT-2026-10-13-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Prior DPRK remote-worker cases are different charging and enforcement actions. This record is limited to the new indictment, arrests and Texas operation."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-011",
+      "target_id": "NAT-2026-10-13-011",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Individual pardon records document grants; this record is a later cross-case, records-based measurement of recipient affiliation and avoided penalties and is not counted as another clemency act."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-010",
+      "target_id": "NAT-2026-10-13-010",
+      "decision": "same_event_update",
+      "notes": "Reuters' filed-notice details clarify the same deferred-prosecution agreement added in 10.145.0; the stable case record was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-001",
+      "target_id": "NAT-2026-10-14-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The implemented 2026 subsidy removals and record-level outcomes are distinct from earlier ACA enrollment proposals and broader fraud estimates."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-002",
+      "target_id": "NAT-2026-10-14-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The final nine-bank supervisory report is a distinct measured finding; it is not merged with individual account disputes or Trump's separate JPMorgan lawsuit."
+    },
+    {
+      "entry_id": "NAT-2026-09-11-006",
+      "target_id": "NAT-2026-09-11-006",
+      "decision": "same_event_update",
+      "notes": "September CPI is the next release in the same monthly national consumer-price series and updates the stable inflation record rather than creating a parallel series record."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-003",
+      "target_id": "NAT-2026-09-11-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The COLA uses CPI-W but is a separate statutory benefit and tax-threshold determination affecting approximately 76 million recipients; it is cross-context, not another CPI count."
+    },
+    {
+      "entry_id": "NAT-2026-10-13-008",
+      "target_id": "NAT-2026-10-13-008",
+      "decision": "same_event_update",
+      "notes": "Bank of America's reported 1,000-person staffing shift and investment claims implement the same consent-order remediation and were consolidated into the enforcement record."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-004",
+      "target_id": "NAT-2026-10-14-004",
+      "decision": "false_positive",
+      "notes": "No current or legacy record, normalized title, source URL or recent maintenance pull request matched the announced New York fab structure."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-005",
+      "target_id": "NAT-2026-10-14-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The Jorge Rodriguez delisting is a distinct target-level Venezuela sanctions change, not another oil-access or prior designation record."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-006",
+      "target_id": "NAT-2026-10-14-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The filed preliminary-injunction ruling is a distinct judicial stage in the March contractor-order litigation."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-007",
+      "target_id": "NAT-2026-10-14-007",
+      "decision": "false_positive",
+      "notes": "The coordinated national tax surge consolidates its listed constituent cases and does not duplicate earlier unrelated fraud or tax-policy records."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-008",
+      "target_id": "NAT-2026-10-14-008",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The GAO audit measures management, guidance and activation-control gaps across CBP and ICE camera programs. It is not a duplicate of individual use-of-force, detention or procurement records."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-009",
+      "target_id": "NAT-2026-10-14-009",
+      "decision": "false_positive",
+      "notes": "No current or legacy record, source URL or recent maintenance pull request covers the newly announced Montana advanced-weapons testing range."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-001",
+      "target_id": "NAT-2026-10-09-001",
+      "decision": "same_event_update",
+      "notes": "The plaintiff-specific preliminary injunction limits enforcement of the same institution-wide ICC sanctions action. The stable sanctions record was refreshed and the wider regime remains separately described as operative."
+    },
+    {
+      "entry_id": "NAT-2026-10-15-001",
+      "target_id": "NAT-2026-10-15-001",
+      "decision": "false_positive",
+      "notes": "No current or legacy record, source URL or recent maintenance pull request covered this OIRA-listed peptide-compounding proposal."
+    },
+    {
+      "entry_id": "NAT-2026-10-15-002",
+      "target_id": "NAT-2026-10-15-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Prior health-care fraud matters concern individual schemes or enforcement cases; this record covers a new cross-agency self-disclosure protocol."
+    },
+    {
+      "entry_id": "NAT-2026-10-15-003",
+      "target_id": "NAT-2026-10-15-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The two coordinated city complaints form one federal litigation action and are distinct from earlier suits involving other jurisdictions."
+    },
+    {
+      "entry_id": "NAT-2026-10-15-004",
+      "target_id": "NAT-2026-10-15-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 15 district-court dismissal is a new judicial lifecycle stage in the 2025 New York City sanctuary-policy case; no active current record counted that ruling."
+    },
+    {
+      "entry_id": "NAT-2026-10-15-005",
+      "target_id": "NAT-2026-10-09-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The new complaint challenges an alleged DHS voter-data collection policy, while NAT-2026-10-09-004 records the vacatur of a separate DOJ voter-list maintenance policy. Separate agencies, policies, legal claims and remedies warrant distinct linked records."
+    },
+    {
+      "entry_id": "NAT-2026-10-15-006",
+      "target_id": "NAT-2026-10-15-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "No current or active legacy record covered the Fourth Circuit jurisdictional ruling in the Fairfax and Arlington Title IX grant cases."
+    },
+    {
+      "entry_id": "NAT-2026-10-15-007",
+      "target_id": "NAT-2026-10-15-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The completed February firings and October reinstatement suit are distinct from older list-compilation litigation and from the separate DOJ inquiry into former officials."
+    },
+    {
+      "entry_id": "NAT-2026-09-15-001",
+      "target_id": "NAT-2026-09-15-001",
+      "decision": "same_event_update",
+      "notes": "The October 16 FBI/CISA alert advances the existing election-security preparation record; the stable row was refreshed."
+    },
+    {
+      "entry_id": "NAT-2026-09-04-014",
+      "target_id": "NAT-2026-09-04-014",
+      "decision": "same_event_update",
+      "notes": "New totals and announced Epi-Aid support advance the same measles outbreak, classification and assistance lifecycle; the stable row was refreshed."
+    },
+    {
+      "entry_id": "NAT-2026-09-10-006",
+      "target_id": "NAT-2026-09-10-006",
+      "decision": "same_event_update",
+      "notes": "September PPI and the August revision extend the same federal statistical series; the stable row was refreshed."
+    },
+    {
+      "entry_id": "NAT-2026-10-14-010",
+      "target_id": "NAT-2026-10-14-010",
+      "decision": "false_positive",
+      "notes": "No current or recent maintenance record covered the Oglethorpe/Smarr rural-utility financing."
+    },
+    {
+      "entry_id": "NAT-2026-10-16-001",
+      "target_id": "NAT-2026-10-16-001",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no same-event canonical record, source URL or recent maintenance item; this is a distinct appellate ruling or implementation-stage development."
+    },
+    {
+      "entry_id": "NAT-2026-10-16-002",
+      "target_id": "NAT-2026-10-16-002",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no same-event canonical record, source URL or recent maintenance item; this is a distinct appellate ruling or implementation-stage development."
+    },
+    {
+      "entry_id": "NAT-2026-10-16-003",
+      "target_id": "NAT-2026-10-16-003",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no same-event canonical record, source URL or recent maintenance item; this is a distinct appellate ruling or implementation-stage development."
+    },
+    {
+      "entry_id": "NAT-2026-09-16-004",
+      "target_id": "NAT-2026-09-16-004",
+      "decision": "same_event_update",
+      "notes": "The October 16 implementation and waiver order, October 17 announced 60-day review, October 18 presidential explanation and October 19 initial market measurement advance the same Graham Act lifecycle as the September enactment and were consolidated into the stable record."
+    },
+    {
+      "entry_id": "NAT-2026-10-16-004",
+      "target_id": "NAT-2026-10-16-004",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no same-event canonical record, source URL or recent maintenance item; this is a distinct implemented agreement, financing commitment or precedential adjudication."
+    },
+    {
+      "entry_id": "NAT-2026-10-16-005",
+      "target_id": "NAT-2026-10-16-005",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no same-event canonical record, source URL or recent maintenance item; this is a distinct implemented agreement, financing commitment or precedential adjudication."
+    },
+    {
+      "entry_id": "NAT-2026-10-16-006",
+      "target_id": "NAT-2026-10-16-006",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no same-event canonical record, source URL or recent maintenance item; this is a distinct implemented agreement, financing commitment or precedential adjudication."
+    },
+    {
+      "entry_id": "NAT-2026-10-18-001",
+      "target_id": "NAT-2026-09-13-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September and October energy-ceasefire record concerns reciprocal strike restraint and sanctions diplomacy. The new record concerns a reported operational interruption and restoration of U.S. missile-warning intelligence; instruments, effects and verification tests differ."
+    },
+    {
+      "entry_id": "NAT-2026-10-19-002",
+      "target_id": "NAT-2026-10-19-002",
+      "decision": "false_positive",
+      "notes": "No canonical record or recent maintenance item covered the signed women's-health organizational order."
+    },
+    {
+      "entry_id": "NAT-2026-10-19-003",
+      "target_id": "NAT-2026-10-19-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The DeepSeek supply-chain order is a distinct binding procurement and removal instrument, not a duplicate of broader AI policy records."
+    },
+    {
+      "entry_id": "NAT-2026-10-19-004",
+      "target_id": "NAT-2026-10-19-004",
+      "decision": "same_event_update",
+      "notes": "The formal Sudan TPS notice resolves the pending stage in the October DHS record; the stable ID was refreshed rather than duplicated, and Ukraine remains a separate unresolved designation."
+    },
+    {
+      "entry_id": "NAT-2026-10-20-002",
+      "target_id": "NAT-2026-10-20-002",
+      "decision": "same_event_update",
+      "notes": "The Reuters comparison of presidential and DOJ reward descriptions and the first announced award advances the same WHIP launch and was consolidated into the stable record."
+    },
+    {
+      "entry_id": "NAT-2026-10-20-003",
+      "target_id": "NAT-2026-10-20-003",
+      "decision": "false_positive",
+      "notes": "No canonical record, normalized-title match, shared source URL or recent pull request covered SSA's newly reported record-integrity measurements."
+    },
+    {
+      "entry_id": "NAT-2026-10-20-004",
+      "target_id": "NAT-2026-10-20-004",
+      "decision": "false_positive",
+      "notes": "No canonical record, normalized-title match, shared source URL or recent pull request covered the newly reported Operation Not Forgotten 2026 results."
+    },
+    {
+      "entry_id": "NAT-2026-10-20-005",
+      "target_id": "NAT-2026-10-20-005",
+      "decision": "false_positive",
+      "notes": "No canonical record, normalized-title match, source URL or recent maintenance item covered the new aggregate visa-revocation measurement."
+    },
+    {
+      "entry_id": "NAT-2026-10-20-006",
+      "target_id": "NAT-2026-10-20-006",
+      "decision": "false_positive",
+      "notes": "No canonical record or recent maintenance item covered the October 20 ten-bill signing package."
+    },
+    {
+      "entry_id": "NAT-2026-10-21-002",
+      "target_id": "NAT-2026-10-21-002",
+      "decision": "false_positive",
+      "notes": "No canonical record, normalized-title match, source URL or recent maintenance item covered the October 21 Northeast heating-oil reserve exchange solicitation."
+    },
+    {
+      "entry_id": "NAT-2026-09-05-001",
+      "target_id": "NAT-2026-09-05-001",
+      "decision": "same_event_update",
+      "notes": "The October 21 agreement to resume U.S.-mediated technical talks continues the same Ukraine negotiation channel and was consolidated into the stable record rather than counted as a second diplomatic event."
+    },
+    {
+      "entry_id": "NAT-2026-09-28-006",
+      "target_id": "NAT-2026-09-28-006",
+      "decision": "same_event_update",
+      "notes": "The Supreme Court's denial resolves the emergency application already tracked by this record; the stable entry was refreshed rather than duplicating the litigation stage."
+    },
+    {
+      "entry_id": "NAT-2026-10-21-001",
+      "target_id": "NAT-2026-10-21-001",
+      "decision": "same_event_update",
+      "notes": "Trump's no-swap assertion concerns the release terms of the already catalogued Hubbard event and was preserved as an attributed claim in the stable record."
+    },
+    {
+      "entry_id": "NAT-2026-10-21-003",
+      "target_id": "NAT-2026-10-21-003",
+      "decision": "false_positive",
+      "notes": "No canonical record, normalized-title match, shared source URL or recent maintenance item covered the first nationwide USDA benefits and program fraud enforcement surge. Its constituent cases remain consolidated into the national initiative rather than counted separately."
+    },
+    {
+      "entry_id": "NAT-2026-10-20-007",
+      "target_id": "NAT-2026-10-20-007",
+      "decision": "false_positive",
+      "notes": "No canonical entry, source URL, normalized title or recent maintenance item covered the formal New England Wind remand request. Other offshore-wind records concern different projects, permits and proceedings."
+    },
+    {
+      "entry_id": "NAT-2026-10-21-004",
+      "target_id": "NAT-2026-10-21-004",
+      "decision": "false_positive",
+      "notes": "No canonical entry, source URL, normalized title or recent maintenance item covered the two PSLF employer-rule appeal dismissals. The still-pending companion appeal is preserved as part of the same litigation lifecycle, not counted separately."
+    },
+    {
+      "entry_id": "NAT-2026-10-22-003",
+      "target_id": "NAT-2026-10-07-008",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 7 record covers a completed civil penalty under the prior outbound-investment rules. The October 22 record covers a new COINS Act proposed-rule stage; neither is counted as the other."
+    },
+    {
+      "entry_id": "NAT-2026-10-22-004",
+      "target_id": "NAT-2026-09-08-009",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September 8 order delegates general DPA priority and allocation authority. The October 22 instrument is a separate Section 303 petroleum determination directed to the Secretary of War and does not repeat a project award."
+    },
+    {
+      "entry_id": "NAT-2026-10-22-005",
+      "target_id": "NAT-2026-10-20-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both are grouped presidential signing notices, but they enact different bills on different dates with different statutory duties and consequences."
+    },
+    {
+      "entry_id": "NAT-2026-10-23-001",
+      "target_id": "NAT-2026-10-23-001",
+      "decision": "false_positive",
+      "notes": "No canonical entry, normalized-title match, shared source URL or recent maintenance pull request covered the two criminal complaints; the event is a recovered prior-window omission."
+    },
+    {
+      "entry_id": "NAT-2026-10-23-005",
+      "target_id": "NAT-2026-10-23-001",
+      "decision": "false_positive",
+      "notes": "Both are October 23 criminal complaints, but Brinksman's alleged national-defense disclosures, court, statute, defendant and evidence differ from the Floris/Benavides congressional-testimony cases. No event, title, source URL or recent pull request otherwise matched."
+    },
+    {
+      "entry_id": "NAT-2026-09-10-008",
+      "target_id": "NAT-2026-09-10-008",
+      "decision": "same_event_update",
+      "notes": "The October 23 Utah dismissal resolves the voter-file lawsuit already described in this stable record. The same parties, demand, statutory theory and litigation lifecycle were updated rather than counted as a new event."
+    },
+    {
+      "entry_id": "NAT-2026-10-26-001",
+      "target_id": "NAT-2026-10-26-001",
+      "decision": "false_positive",
+      "notes": "No current or legacy canonical entry, normalized title, source URL or recent maintenance pull request covered Maurene Comey's civil-service judgment. Litigation involving James Comey concerns a different person, employment event and legal proceeding."
+    },
+    {
+      "entry_id": "NAT-2026-10-26-002",
+      "target_id": "LEG-004516",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October 26 criminal information alleges an October 2016 national-defense disclosure and is a third prosecution. LEG-004516 covers the separate April 2026 seashell-threat indictment; defendants overlap but alleged acts, statutes, charging documents and case numbers differ."
+    },
+    {
+      "entry_id": "NAT-2026-10-26-003",
+      "target_id": "NAT-2026-08-17-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "NAT-2026-08-17-001 tracks the continuing Iran campaign and operational developments. The October 26 record isolates newly published, independently measured consumer fuel-cost consequences without recounting the war decision."
+    },
+    {
+      "entry_id": "NAT-2026-10-27-001",
+      "target_id": "NAT-2026-09-10-005",
+      "decision": "false_positive",
+      "notes": "The September 10 record concerns a circuit ruling on constitutional and statutory bond-hearing rights for detained noncitizens. The October 27 record concerns documentary evidence supporting one detainee's disputed U.S. citizenship claim, mental-health evidence and a separate habeas petition; the people, legal questions and evidence differ."
+    },
+    {
+      "entry_id": "NAT-2026-10-28-001",
+      "target_id": "NAT-2026-10-28-002",
+      "decision": "false_positive",
+      "notes": "Shared October 28 OFAC notice contains distinct DRCONGO and DPRK target-level actions, authorities and consequences."
+    },
+    {
+      "entry_id": "NAT-2026-10-28-002",
+      "target_id": "NAT-2026-10-13-007",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "October 28 administrative designations are a different instrument and target set from October 13 criminal arrests and laptop-farm seizures."
+    },
+    {
+      "entry_id": "NAT-2026-10-28-005",
+      "target_id": "NAT-2026-09-28-009",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "October28 bilateral technical-sharing/FACO agreement is a distinct instrument from September28 provisional Raytheon award; neither is completed funding/output and no contract value is assigned to the facility."
+    },
+    {
+      "entry_id": "NAT-2026-10-06-001",
+      "target_id": "NAT-2026-10-06-001",
+      "decision": "same_event_update",
+      "notes": "Original IW study and Reuters add descriptive trade/FDI findings, with series and causal limits. Same continuing canonical event; no additional count."
+    },
+    {
+      "entry_id": "NAT-2026-10-28-006",
+      "target_id": "NAT-2026-10-23-005",
+      "decision": "false_positive",
+      "notes": "Sylvia personnel/investigation event is distinct from Brinksman criminal complaint: different person, alleged acts, process and dates. No Sylvia event, normalized title or source URL in active current/legacy entries or recent PRs; no new count for raw reposts."
+    },
+    {
+      "entry_id": "NAT-2026-10-26-002",
+      "target_id": "NAT-2026-10-26-002",
+      "decision": "same_event_update",
+      "notes": "Dismissal ruling deferred while prosecutors pursue grand-jury indictment; no new indictment or merits ruling established. Existing continuing event updated; no parallel canonical count."
+    },
+    {
+      "entry_id": "NAT-2026-10-30-001",
+      "target_id": "NAT-2026-10-26-005",
+      "decision": "false_positive",
+      "notes": "Model Cities award selections are a funding decision, not the separately measured national crime survey. No matching award event, normalized heading or source URL in canonical current/legacy entries or recent maintenance PRs. No claim that awards caused earlier crime changes."
+    },
+    {
+      "entry_id": "NAT-2026-10-30-002",
+      "target_id": "NAT-2026-10-13-005",
+      "decision": "false_positive",
+      "notes": "The Door child asylum interview notice/rescheduling TRO is distinct from the October13 refugee-status termination response-deadline litigation. Current/legacy formal identifiers, dates, headings, source URLs and recent PRs checked; no prior canonical Door event. Recovered queue candidate promoted to this single ID."
+    },
+    {
+      "entry_id": "NAT-2026-10-30-003",
+      "target_id": "NAT-2026-10-18-001",
+      "decision": "false_positive",
+      "notes": "Proposed-sale approval is a distinct instrument from restoration of missile-warning intelligence. Current/legacy dates, titles, facts, formal IDs, source URLs and recent PRs checked; no earlier Patriot approval record found."
+    },
+    {
+      "entry_id": "NAT-2026-10-30-004",
+      "target_id": "NAT-2026-08-29-001",
+      "decision": "false_positive",
+      "notes": "Planned Louisiana–Pakistan–Afghanistan route is distinct from completed CAR and Guyana transfers. Current, active legacy, source URLs, queue and recent maintenance PRs checked; no matching Pakistan-onward plan record. The later temporary court restraints advance this same planned-removal event and were consolidated into the stable entry."
+    },
+    {
+      "entry_id": "NAT-2026-11-01-002",
+      "target_id": "NAT-2026-10-01-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "This entry measures procurement, cost, schedule and repair performance. NAT-2026-10-01-001 records the separate dismissal of a criminal prosecution and expressly does not measure the broader project's cost or outcome."
+    },
+    {
+      "entry_id": "NAT-2026-11-03-003",
+      "target_id": "NAT-2026-10-20-006",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both are grouped bill-signing notices, but they cover different enactment dates, bills, legal duties and outcome tests."
+    },
+    {
+      "entry_id": "NAT-2026-11-03-004",
+      "target_id": "NAT-2026-09-15-013",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September record covers congressional review of a proposed bomb sale; the November record covers a later presidential aid-cutoff announcement while preserving ongoing weapons sales."
+    },
+    {
+      "entry_id": "NAT-2026-11-04-001",
+      "target_id": "NAT-2026-11-04-001",
+      "decision": "false_positive",
+      "notes": "No existing current event, normalized title, stored source URL or recent maintenance pull request covered the November 4 permanent injunction on the two identified DOJ grant programs."
+    },
+    {
+      "entry_id": "NAT-2026-11-03-005",
+      "target_id": "NAT-2026-11-03-005",
+      "decision": "false_positive",
+      "notes": "No existing event, normalized title, source URL or recent maintenance pull request covered the two-part Lockheed employment-practice settlement."
+    },
+    {
+      "entry_id": "NAT-2026-08-27-008",
+      "target_id": "NAT-2026-08-27-008",
+      "decision": "same_event_update",
+      "notes": "The Penn State complaint and December 3 second Illinois complaint are later filed challenges in the same national in-state-tuition litigation campaign. Both were consolidated into the stable record rather than counted as parallel events."
+    },
+    {
+      "entry_id": "NAT-2026-09-19-001",
+      "target_id": "NAT-2026-09-19-001",
+      "decision": "same_event_update",
+      "notes": "The DOJ memorandum and planned regulatory map implement and extend the existing Super Intelligence coordination record; no parallel event was created."
+    },
+    {
+      "entry_id": "NAT-2026-11-05-001",
+      "target_id": "NAT-2026-11-05-001",
+      "decision": "false_positive",
+      "notes": "The same OFAC notice also carried Cuba designations, but Prince Group/cyber targets use different authorities, actors, conduct and outcome tests; one notice does not make the programs one event."
+    },
+    {
+      "entry_id": "NAT-2026-11-05-002",
+      "target_id": "NAT-2026-09-15-020",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The prior Venezuela determination mentions Tren de Aragua in a different foreign-policy instrument. These named reward authorizations are a separate law-enforcement action and do not duplicate that record."
+    },
+    {
+      "entry_id": "NAT-2026-11-05-003",
+      "target_id": "NAT-2026-11-05-003",
+      "decision": "false_positive",
+      "notes": "Final SIP approval for Rule 205 has its own federal instrument, effective date and environmental outcome tests; it is not merged with unrelated EPA proposals or Maricopa rules."
+    },
+    {
+      "entry_id": "NAT-2026-09-03-003",
+      "target_id": "NAT-2026-11-05-001",
+      "decision": "false_positive",
+      "notes": "The shared OFAC action notice carried two separate programs. Cuba targets and sector authority concern different actors, legal predicates and outcome tests from the Prince Group and cyber-fraud designations."
+    },
+    {
+      "entry_id": "NAT-2026-11-06-004",
+      "target_id": "NAT-2026-11-06-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both involve FinCEN and digital assets, but one is a joint withdrawal of a 2020 proposed reporting rule while the other is a target-specific transfer prohibition against MEXC Global."
+    },
+    {
+      "entry_id": "NAT-2026-11-06-005",
+      "target_id": "NAT-2026-10-29-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The Fox–Roku antitrust clearance concerns a completed media-platform acquisition and recorded commitments, not an earlier unrelated merger or platform action."
+    },
+    {
+      "entry_id": "NAT-2026-11-09-001",
+      "target_id": "NAT-2026-08-17-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The impeachment resolution cites the Iran conflict but is a separate congressional oversight procedure; the underlying military campaign remains cross-context, not a duplicated new war event."
+    },
+    {
+      "entry_id": "NAT-2026-11-10-010",
+      "target_id": "NAT-2026-11-10-001",
+      "decision": "false_positive",
+      "notes": "Both are SNAP proposed rules published November 10, but NAT-2026-11-10-001 addresses categorical eligibility tied to TANF assistance; NAT-2026-11-10-010 separately implements statutory time limits, individual exceptions and geographic waivers under a different RIN and docket."
+    },
+    {
+      "entry_id": "NAT-2026-11-10-014",
+      "target_id": "NAT-2026-07-18-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The new department-wide disposition roadmap is distinct from the July monument-boundary reductions, with different land units, authority questions and implementation tests."
+    },
+    {
+      "entry_id": "NAT-2026-11-10-015",
+      "target_id": "NAT-2026-09-15-009",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The September record concerns one subpoena-contempt referral; the November report is the committee's broader investigative findings and recommendations after a 15-month review."
+    },
+    {
+      "entry_id": "117608870505558230",
+      "target_id": "NAT-2026-11-12-006",
+      "decision": "same_event_update",
+      "notes": "The sampled Fox News frames concern Trump’s Mexico/border-caravan warning already tracked in NAT-2026-11-12-006. The raw repost remains in the Truth Social feed; incomplete media review and no distinct underlying action prevent a second canonical count."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-004",
+      "target_id": "NAT-2026-11-13-004",
+      "decision": "false_positive",
+      "notes": "No canonical entry or recent maintenance item covered the November 13 certiorari grant in docket 26-239. It is recorded as a recovered same-day omission, not a new merits decision."
+    },
+    {
+      "entry_id": "117611584206041319",
+      "target_id": "NAT-2026-11-13-005",
+      "decision": "same_event_update",
+      "notes": "The raw Truth Social statement is linked to one canonical proposal record backed by the existing Senate and House bills; it is not counted separately and does not convert the bills into enacted law."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-006",
+      "target_id": "NAT-2026-11-13-006",
+      "decision": "false_positive",
+      "notes": "No canonical entry, normalized title, source URL or recent maintenance pull request covered this $5 million Johnson Controls federal cybersecurity settlement."
+    },
+    {
+      "entry_id": "FAA_30_1B_NOV13",
+      "target_id": "NAT-2026-09-28-008",
+      "decision": "same_event_update",
+      "notes": "The November 13 FAA and White House request repeated the existing $30.1 billion aviation-modernization proposal tracked in NAT-2026-09-28-008; it was not counted again."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-007",
+      "target_id": "NAT-2026-11-13-007",
+      "decision": "false_positive",
+      "notes": "No canonical event, normalized title, source URL or recent maintenance pull request covered the third Jones Act waiver extension and its voyage-specific conditions."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-008",
+      "target_id": "NAT-2026-11-13-008",
+      "decision": "false_positive",
+      "notes": "No canonical event, normalized title, source URL or recent maintenance pull request covered the Covetrus-MWI antitrust complaint."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-009",
+      "target_id": "NAT-2026-11-13-009",
+      "decision": "false_positive",
+      "notes": "No canonical event, normalized title, source URL or recent maintenance pull request covered the SEC executive-compensation disclosure proposal."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-010",
+      "target_id": "NAT-2026-11-13-010",
+      "decision": "false_positive",
+      "notes": "No canonical event, normalized title, source URL or recent maintenance pull request covered the coordinated November 13 Guatemala designations."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-010",
+      "target_id": "NAT-2026-10-02-003",
+      "decision": "false_positive",
+      "notes": "Both cite Executive Order 13224, but the October 2 and November 13 actions designate different targets in different programs and factual events; shared legal authority does not make them one event."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-010",
+      "target_id": "NAT-2026-09-11-015",
+      "decision": "false_positive",
+      "notes": "Both cite Executive Order 13224, but the September 11 and November 13 designations concern different targets, conduct, source records and consequences; shared legal authority is not an event match."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-010",
+      "target_id": "NAT-2026-08-26-003",
+      "decision": "false_positive",
+      "notes": "Both cite Executive Order 13224, but the August 26 and November 13 actions concern distinct target sets, factual predicates and designation notices; shared authority alone is a false-positive signal."
+    },
+    {
+      "entry_id": "NAT-2026-11-13-003",
+      "target_id": "NAT-2026-11-13-003",
+      "decision": "same_event_update",
+      "notes": "The November 14 measured disruption, contractor-focused preliminary investigation and larger funding request advance the November 13 FAA outage record. The stable event was refreshed rather than counted again; raw Trump TV replays remain deduplicated."
+    },
+    {
+      "entry_id": "117623612801930113",
+      "target_id": "NAT-2026-11-07-001",
+      "decision": "same_event_update",
+      "notes": "The Warren preservation demand advances the existing presidential-direction and congressional-oversight event. It was consolidated into the stable canonical ID; raw Truth Social reposts remain in the separate feed."
+    },
+    {
+      "entry_id": "NAT-2026-11-23-002",
+      "target_id": "NAT-2026-11-25-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-23-002",
+      "target_id": "NAT-2026-11-28-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-23-002",
+      "target_id": "NAT-2026-11-29-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-23-002",
+      "target_id": "NAT-2026-12-02-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-25-001",
+      "target_id": "NAT-2026-11-28-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-25-001",
+      "target_id": "NAT-2026-11-29-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-25-001",
+      "target_id": "NAT-2026-12-02-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-28-001",
+      "target_id": "NAT-2026-11-29-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-28-001",
+      "target_id": "NAT-2026-12-02-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-11-29-001",
+      "target_id": "NAT-2026-12-02-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Same Iowa site; separate dated milestones: judicial clearance, actual operation and early instruments, EPA water lab release, EPA air cassette lab release, and independent university assessment."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-004",
+      "target_id": "NAT-2026-11-24-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-004",
+      "target_id": "NAT-2026-11-30-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-004",
+      "target_id": "NAT-2026-12-01-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-004",
+      "target_id": "NAT-2026-12-02-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-10-08-004",
+      "target_id": "NAT-2026-12-03-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-24-001",
+      "target_id": "NAT-2026-11-30-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-24-001",
+      "target_id": "NAT-2026-12-01-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-24-001",
+      "target_id": "NAT-2026-12-02-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-24-001",
+      "target_id": "NAT-2026-12-03-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-30-001",
+      "target_id": "NAT-2026-12-01-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-30-001",
+      "target_id": "NAT-2026-12-02-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-30-001",
+      "target_id": "NAT-2026-12-03-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-12-01-002",
+      "target_id": "NAT-2026-12-02-004",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-12-01-002",
+      "target_id": "NAT-2026-12-03-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-004",
+      "target_id": "NAT-2026-12-03-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Separate actions in the Nvidia oversight cycle: earlier license disclosure, senators’ questions after reinstatement, new company compliance announcement, distinct CEO and general-counsel House interviews, and separate prepared Senate Banking testimony."
+    },
+    {
+      "entry_id": "NAT-2026-11-10-015",
+      "target_id": "NAT-2026-12-02-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The House investigation findings and passage of the distinct H.R. 185 enforcement bill are separate lifecycle events."
+    },
+    {
+      "entry_id": "NAT-2026-12-04-003",
+      "target_id": "NAT-2026-10-13-005",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The October record concerns a separate court-imposed response deadline for refugee-status review. The December record is a merits-based class ruling vacating the later mandatory detention policy; different orders, issues and consequences are preserved."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-002",
+      "target_id": "NAT-2026-12-02-002",
+      "decision": "same_event_update",
+      "notes": "Congressional passage, presentment, veto, both override votes, and the later McGee and Oklahoma enforcement complaints are lifecycle stages of the same H.R. 185 event. The stable record was refreshed without inferring release, compliance, the truth of complaint allegations, or a court ruling."
+    },
+    {
+      "entry_id": "NAT-2026-12-03-002",
+      "target_id": "NAT-2026-12-03-002",
+      "decision": "same_event_update",
+      "notes": "The Justice Department official list corrects and completes the same clemency batch; the stable record and timestamped correction preserve the earlier report."
+    },
+    {
+      "entry_id": "NAT-2026-12-03-002",
+      "target_id": "NAT-2026-09-03-012",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both clemency batches appear on the same continuously updated Justice Department index, but they are separate grants issued on September 3 and December 2 with different recipients and counts."
+    },
+    {
+      "entry_id": "NAT-2026-08-31-009",
+      "target_id": "NAT-2026-08-31-009",
+      "decision": "same_event_update",
+      "notes": "December operational totals advance the existing trucking-fraud campaign. The stable event was refreshed rather than duplicated, and agency-reported categories remain explicitly qualified."
+    },
+    {
+      "entry_id": "NAT-2026-09-02-014",
+      "target_id": "NAT-2026-09-02-014",
+      "decision": "same_event_update",
+      "notes": "Advanced the stable funding event to 82–14 Senate concurrence while preserving unresolved presidential disposition and operational effects."
+    },
+    {
+      "entry_id": "NAT-2026-12-08-001",
+      "target_id": "NAT-2026-12-08-001",
+      "decision": "false_positive",
+      "notes": "No canonical event, normalized title, direct source URL or recent maintenance pull request covered the December 8 Baranskyi-network designations and blocked vessels."
+    },
+    {
+      "entry_id": "NAT-2026-12-03-004",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "false_positive",
+      "notes": "No canonical record covered the December 3 official declassification release. It is dated to the release and does not create a second count for the underlying 2016 meetings."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-004",
+      "target_id": "NAT-2026-12-02-004",
+      "decision": "same_event_update",
+      "notes": "Release of the complete sworn interview transcript advances the December 2 general-counsel interview event; the stable ID was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "117750593870113515",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "same_event_update",
+      "notes": "The raw post is publication evidence and a lead to the independently inspected official release; it remains in the Truth feed and is not separately counted."
+    },
+    {
+      "entry_id": "117750591710400921",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "same_event_update",
+      "notes": "The raw post repeats the same Crossfire release lead and is not an independent source or separate canonical event."
+    },
+    {
+      "entry_id": "117750307054553210",
+      "target_id": "NAT-2026-12-03-004",
+      "decision": "same_event_update",
+      "notes": "The raw post repeats the same Crossfire release lead and is not an independent source or separate canonical event."
+    },
+    {
+      "entry_id": "117750459401151560",
+      "target_id": "NAT-2026-10-08-004",
+      "decision": "same_event_update",
+      "notes": "The Nvidia praise post is rhetoric within the existing event family. The indictment and transcript were independently sourced; the post is not separately counted."
+    },
+    {
+      "entry_id": "NAT-2026-12-07-002",
+      "target_id": "NAT-2026-12-07-002",
+      "decision": "same_event_update",
+      "notes": "Senate passage advances the December 7 negotiated aviation-safety agreement. The stable event was refreshed rather than duplicated; House passage of the negotiated text and enactment remain pending."
+    },
+    {
+      "entry_id": "NAT-2026-07-18-004",
+      "target_id": "NAT-2026-07-18-004",
+      "decision": "same_event_update",
+      "notes": "The December 10 House vote and administration response, followed by the December 13 conditional NDAA veto and offensive-action threat, advance the existing Iran war-powers event family. The stable conflict-authorization record was refreshed rather than creating another event count, and the statement was not treated as a veto or military order."
+    },
+    {
+      "entry_id": "NAT-2026-10-05-004",
+      "target_id": "NAT-2026-10-05-004",
+      "decision": "same_event_update",
+      "notes": "Added Justice Kagan’s temporary administrative stay and December 18 response deadline without treating it as a merits ruling."
+    },
+    {
+      "entry_id": "NAT-2026-11-12-001",
+      "target_id": "NAT-2026-11-12-001",
+      "decision": "same_event_update",
+      "notes": "Added the APA postponement of HUD’s rule before its effective date while preserving pending merits and appeal."
+    },
+    {
+      "entry_id": "NAT-2026-09-09-002",
+      "target_id": "NAT-2026-09-09-002",
+      "decision": "same_event_update",
+      "notes": "Added OLC’s withdrawal of the 1988 apportionment memorandum without treating the pending census proposal as final or implemented."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-004",
+      "target_id": "NAT-2026-12-11-004",
+      "decision": "false_positive",
+      "notes": "No current or legacy event, normalized title, stored source URL or recent maintenance pull request matched NSPM-19's governmentwide cybersecurity inventory, risk-review and remediation-plan requirements."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-005",
+      "target_id": "NAT-2026-12-11-005",
+      "decision": "false_positive",
+      "notes": "No existing record covered the conditional presidential permit for the new Douglas commercial land port. The separate project page supplies construction context but does not turn the permitted project into a completed crossing."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-006",
+      "target_id": "NAT-2026-12-11-006",
+      "decision": "false_positive",
+      "notes": "The Supreme Court's consolidated certiorari grants concern the appointment and tenure of acting U.S. attorneys. Existing prosecutor-removal and appointment records involve different offices, courts or procedural stages; the grants are not a merits ruling."
+    },
+    {
+      "entry_id": "NAT-2026-12-10-006",
+      "target_id": "NAT-2026-12-10-006",
+      "decision": "false_positive",
+      "notes": "No current or legacy event, normalized title, source URL or recent maintenance pull request matched the charging and arrest of former State Department adviser Joseph Rittenhouse over alleged consular-record removal. The allegation remains unproved."
+    },
+    {
+      "entry_id": "NAT-2026-09-29-001",
+      "target_id": "NAT-2026-09-29-001",
+      "decision": "same_event_update",
+      "notes": "The limited DS-11 pilot implements the existing America.gov integration event. The stable portal record was refreshed rather than creating a second event count; the White House clip remains promotion evidence, not a separate action."
+    },
+    {
+      "entry_id": "NAT-2026-12-14-001",
+      "target_id": "NAT-2026-12-14-001",
+      "decision": "false_positive",
+      "notes": "No current or legacy event, normalized title, stored source URL or recent maintenance pull request covered the published FDIC final GENIUS Act framework."
+    },
+    {
+      "entry_id": "NAT-2026-10-09-002",
+      "target_id": "NAT-2026-10-09-002",
+      "decision": "same_event_update",
+      "notes": "The no-active-probe disclosure and hearing commencement advance the existing Cook inquiry; the stable event was refreshed without inferring a cause finding or removal."
+    },
+    {
+      "entry_id": "NAT-2026-10-10-001",
+      "target_id": "NAT-2026-10-10-001",
+      "decision": "same_event_update",
+      "notes": "The reported notice of appeal advances the existing East Potomac litigation record; the stable event was refreshed without treating the appeal as a stay."
+    },
+    {
+      "entry_id": "Cyy0rMHDkM0",
+      "target_id": "NAT-2026-12-10-004",
+      "decision": "same_event_update",
+      "notes": "The White House clip metadata promotes an already canonical National Compact action and is not a separate event or independent verification."
+    },
+    {
+      "entry_id": "NAT-2026-10-27-002",
+      "target_id": "NAT-2026-10-27-002",
+      "decision": "same_event_update",
+      "notes": "Matter of F-B- changes the same administrative-closure and termination event family already tracked with the Texas judgment and Supreme Court stay denial; the stable ID was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-007",
+      "target_id": "NAT-2026-12-11-007",
+      "decision": "false_positive",
+      "notes": "Date, formal precedent number, affected refugee statutory framework and source URLs did not match an existing canonical event."
+    },
+    {
+      "entry_id": "NAT-2026-12-14-005",
+      "target_id": "NAT-2026-12-14-005",
+      "decision": "false_positive",
+      "notes": "The global settlement resolves the governmentwide workforce litigation and is not a duplicate of agency-specific workforce rulings or prior reduction announcements."
+    },
+    {
+      "entry_id": "NAT-2026-12-15-001",
+      "target_id": "NAT-2026-09-29-012",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Different cases, agreements and courts; new ruling concerns Executive Order 14251 review channels."
+    },
+    {
+      "entry_id": "NAT-2026-12-15-002",
+      "target_id": "NAT-2026-10-27-002",
+      "decision": "false_positive",
+      "notes": "Systemwide staff investigation is not a merits stage of Matter of F-B-."
+    },
+    {
+      "entry_id": "NAT-2026-12-15-003",
+      "target_id": "NAT-2026-09-14-003",
+      "decision": "false_positive",
+      "notes": "Evidence-reliability findings are distinct from removal-total measurement."
+    },
+    {
+      "entry_id": "NAT-2026-12-15-004",
+      "target_id": "NAT-2026-10-10-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Lincoln Promenade review procedure is a different project and process from East Potomac litigation."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-001",
+      "target_id": "NAT-2026-11-19-002",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both actions use Executive Order 14059, but the December 16 record designates a Bahamas-based network, construction businesses and C6-JET. The November 19 record concerns the separate Comancheros and 'Ndrangheta organizations, different people and companies, and a time-limited wind-down license. Shared authority does not merge distinct targets or transactions."
+    },
+    {
+      "entry_id": "NAT-2026-12-17-001",
+      "target_id": "NAT-2026-12-17-001",
+      "decision": "false_positive",
+      "notes": "The Section 705 order concerns the BIA final rule and does not duplicate existing immigration-court personnel, detention or removal records."
+    },
+    {
+      "entry_id": "NAT-2026-12-17-002",
+      "target_id": "NAT-2026-12-17-002",
+      "decision": "false_positive",
+      "notes": "The inspector-general finding concerns missing FBI contractor/grantee whistleblower regulations, distinct from prior case-specific retaliation or general whistleblower-rule records."
+    },
+    {
+      "entry_id": "NAT-2026-12-02-003",
+      "target_id": "NAT-2026-12-02-003",
+      "decision": "same_event_update",
+      "notes": "The December 17 clarification and reconsideration denial advances the same First Circuit appeal and declaratory-judgment event recorded on December 2; the stable ID was refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-12-11-003",
+      "target_id": "NAT-2026-12-11-003",
+      "decision": "same_event_update",
+      "notes": "The 88–9 Senate passage advances the existing H.R. 11270 farm-bill event from House passage to cleared Congress. The stable ID was refreshed; presidential disposition, enactment and implementation remain pending."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-001",
+      "target_id": "NAT-2026-09-18-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both records revise ITAR, but the September rule concerns Category XX uncrewed underwater vehicles while the December coordinated rules concern Categories IV and XV space items, companion Commerce controls and civil-space license exceptions."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-002",
+      "target_id": "NAT-2026-09-08-002",
+      "decision": "false_positive",
+      "notes": "The September proposal concerns unlicensed Wi-Fi, Bluetooth and other Part 15 devices. FCC 26-71 separately concerns licensed terrestrial spectrum, Supplemental Coverage from Space bands and coexistence and licensing rules."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-003",
+      "target_id": "NAT-2026-10-09-005",
+      "decision": "false_positive",
+      "notes": "The GSA rule governs disposition of government-owned operable excess or surplus firearms. The October ATF record concerns NFA enforcement treatment for privately held silencers and short-barreled firearms under a different authority and event."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-004",
+      "target_id": "NAT-2026-12-18-004",
+      "decision": "false_positive",
+      "notes": "No current or legacy entry, normalized title, formal rule identifier, stored source URL or recent maintenance pull request covered EPA's December 18 final heavy-duty warranty, useful-life, nonconformance-penalty and DEF-derate revisions."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-005",
+      "target_id": "NAT-2026-12-18-005",
+      "decision": "false_positive",
+      "notes": "No existing canonical record covered SEC Release 34-107265's rescission of Regulation NMS Rules 611 and 610(e); prior securities records involve different instruments and effects."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-006",
+      "target_id": "NAT-2026-12-18-006",
+      "decision": "false_positive",
+      "notes": "Existing Korea investment and trade records do not contain Trump's explicit December 18 threat to withdraw U.S. forces. The statement is retained as a separate security-risk event without treating it as an order."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-007",
+      "target_id": "NAT-2026-12-18-007",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy record, normalized title, formal DEA adjudicatory document, stored source URL or recent maintenance pull request covered the December 18 nonbinding recommendation for the marijuana category remaining in Schedule I."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-008",
+      "target_id": "NAT-2026-12-18-008",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy record covered the December 18 D.D.C. vacatur of the general-purpose Guantánamo immigration-detention policy. Earlier Guantánamo transfers and detention reporting are distinct lifecycle or implementation events."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-009",
+      "target_id": "NAT-2026-12-18-009",
+      "decision": "false_positive",
+      "notes": "No existing record covered the State Department's December 18 nationality-wide determination authorizing DHS to begin individual removal proceedings against Somali refugees without permanent residence. Existing refugee-screening or Somalia records involve different instruments and effects."
+    },
+    {
+      "entry_id": "NAT-2026-09-15-013",
+      "target_id": "NAT-2026-09-15-013",
+      "decision": "same_event_update",
+      "notes": "The December 18 formal congressional notification advances the same Israel bomb-sale proposal previously held during informal review. The stable event was materially refreshed rather than counted again; contracting, delivery, end-use and measured effects remain unresolved."
+    },
+    {
+      "entry_id": "NAT-2026-07-19-001",
+      "target_id": "NAT-2026-07-19-001",
+      "decision": "same_event_update",
+      "notes": "The December 19 task-force extension and promised declassification continue the existing election-files and investigation lifecycle; the stable record was materially refreshed rather than duplicated."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-010",
+      "target_id": "NAT-2026-12-18-010",
+      "decision": "false_positive",
+      "notes": "Duplicate review found no existing current-layer Chaco withdrawal decision. General energy and public-lands records concern different instruments, lands and legal effects."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "target_id": "NAT-2026-07-18-004",
+      "decision": "false_positive",
+      "notes": "The shared Senate Daily Press page is a floor chronology, not one event. S. 4668 concerns college-sports regulation; S. 4784 concerns defense authorization and the Iran-war dispute."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "target_id": "NAT-2026-12-16-006",
+      "decision": "false_positive",
+      "notes": "The shared overnight floor chronology records separate bills, votes and legal effects: college-sports regulation under S. 4668 and surveillance authority under S. 1353."
+    },
+    {
+      "entry_id": "NAT-2026-09-17-005",
+      "target_id": "NAT-2026-12-20-001",
+      "decision": "false_positive",
+      "notes": "S. 4668 final passage and the en bloc CFPB nomination confirmation are distinct legislative and executive-personnel actions; the shared floor chronology is only a publication source."
+    },
+    {
+      "entry_id": "NAT-2026-07-18-004",
+      "target_id": "NAT-2026-12-16-006",
+      "decision": "false_positive",
+      "notes": "The NDAA cloture failure and Section 702 concurrence have different formal identifiers, subjects and outcomes despite appearing on the same Senate chronology."
+    },
+    {
+      "entry_id": "NAT-2026-07-18-004",
+      "target_id": "NAT-2026-12-20-001",
+      "decision": "false_positive",
+      "notes": "The defense-bill and Iran-war lifecycle is distinct from Brian Johnson's CFPB confirmation; a shared overnight Senate source does not merge the events."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-006",
+      "target_id": "NAT-2026-12-20-001",
+      "decision": "false_positive",
+      "notes": "S. 1353 surveillance legislation and PN1079 CFPB leadership confirmation are separate actions with different institutions, authorities and consequences."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-007",
+      "target_id": "NAT-2026-12-16-007",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy record, normalized title, stored source URL or recent maintenance pull request covered the final H.R. 9237 veterans package."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-008",
+      "target_id": "NAT-2026-12-16-008",
+      "decision": "false_positive",
+      "notes": "No existing canonical record covered final passage of H.R. 6703's two-year public-lands maintenance package; other public-lands records involve different lands or instruments."
+    },
+    {
+      "entry_id": "NAT-2026-12-18-011",
+      "target_id": "NAT-2026-12-18-011",
+      "decision": "false_positive",
+      "notes": "No existing record covered the three ICIG statutory urgent-concern determinations and congressional transmissions. The post is publication evidence and a lead, not a separate event or independent verification."
+    },
+    {
+      "entry_id": "NAT-2026-12-07-002",
+      "target_id": "NAT-2026-12-16-007",
+      "decision": "false_positive",
+      "notes": "The shared White House year-end summary describes separate cleared bills. H.R. 7613 governs aviation safety, while H.R. 9237 governs veterans benefits and care; their formal identifiers, institutions, legal effects and outcome tests differ."
+    },
+    {
+      "entry_id": "NAT-2026-12-07-002",
+      "target_id": "NAT-2026-12-16-008",
+      "decision": "false_positive",
+      "notes": "The shared White House year-end summary is a retrospective publication source, not one event. H.R. 7613 concerns aviation safety; H.R. 6703 concerns public-lands maintenance funding."
+    },
+    {
+      "entry_id": "NAT-2026-12-16-007",
+      "target_id": "NAT-2026-12-16-008",
+      "decision": "false_positive",
+      "notes": "The shared White House year-end summary covers distinct legislation. H.R. 9237 changes veterans benefits and care, while H.R. 6703 creates a public-lands maintenance package; neither is counted as the other."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-007",
+      "target_id": "NAT-2026-12-21-007",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy record, normalized title, formal rule identifier, stored source URL or recent maintenance pull request covered the final refundable-credit PRWORA regulations."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-008",
+      "target_id": "NAT-2026-12-21-008",
+      "decision": "false_positive",
+      "notes": "Earlier interest in the Red Cross property did not record a signed GSA purchase-and-sale agreement; the contract stage is retained as one new stable event, with closing pending."
+    },
+    {
+      "entry_id": "NAT-2026-12-22-001",
+      "target_id": "NAT-2026-12-18-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "Both concern ITAR, but the December 22 rule expands a NATO-plus-five parts exemption and creates a future general-license framework; the December 18 record concerns space articles and coordinated Commerce controls."
+    },
+    {
+      "entry_id": "NAT-2026-12-21-009",
+      "target_id": "NAT-2026-12-21-009",
+      "decision": "false_positive",
+      "notes": "No existing current or legacy record, normalized title, formal bill identifier, stored source URL or recent maintenance pull request covered the enrolled S. 6088 export-control proposal."
+    },
+    {
+      "entry_id": "NAT-2026-11-03-004",
+      "target_id": "NAT-2026-12-21-008",
+      "decision": "false_positive",
+      "notes": "The shared White House bilateral video page contains two distinct subjects: Israel military-aid policy and the proposed Red Cross property use. Each remains in its own stable same-event lifecycle."
+    },
+    {
+      "entry_id": "NAT-2026-12-23-001",
+      "target_id": "NAT-2026-12-11-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The separate signed executive order directs USDA and OPM administrative actions; the farm statute's SNAP authorization and delayed state cost share are enacted legislative provisions."
+    },
+    {
+      "entry_id": "NAT-2026-12-23-001",
+      "target_id": "NAT-2026-10-21-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "This order changes administrative verification and state liability; the earlier enforcement surge concerns investigations and arrests."
+    },
+    {
+      "entry_id": "NAT-2026-12-23-001",
+      "target_id": "NAT-2026-11-10-001",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The signed order directs separate verification, recovery and sampling measures, not the November proposal to narrow categorical eligibility."
+    },
+    {
+      "entry_id": "NAT-2026-12-23-001",
+      "target_id": "NAT-2026-11-10-010",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The order concerns eligibility verification, sampling and state recovery, not the November proposal regarding time limits and waivers."
+    },
+    {
+      "entry_id": "NAT-2026-12-23-002",
+      "target_id": "NAT-2026-12-11-003",
+      "decision": "distinct_lifecycle_stage",
+      "notes": "The enacted farm statute and the separate signed memorandum on EPA pesticide-review timing and coordination impose different legal and procedural changes."
+    },
+    {
+      "entry_id": "NAT-2026-12-14-006",
+      "target_id": "NAT-2026-08-17-002",
+      "decision": "false_positive",
+      "notes": "NOAA’s individual international-waters consolidated application is not Interior’s proposed Northern Mariana Islands lease sale."
+    },
+    {
+      "entry_id": "NAT-2026-12-23-006",
+      "target_id": "NAT-2026-08-25-002",
+      "decision": "false_positive",
+      "notes": "Federal defendants appeal a district court’s policy vacatur (26-4310); the earlier item is DOJ suing a different Ohio municipal court."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "title": "S. 6088 final disposition",
+      "reason": "Official presentment is now in the stable record; no authoritative signature, veto, enactment or implementation was verified.",
+      "source_urls": [
+        "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+        "https://www.whitehouse.gov/presidential-actions/"
+      ]
+    },
+    {
+      "title": "Cuba operational intent and speculation",
+      "reason": "The independently reported sighting is recorded, but no specific mission, authorization or use of force was established.",
+      "source_urls": [
+        "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+        "https://www.investing.com/news/world-news/us-warship-spotted-off-cuba-as-fears-military-strike-mount-5104126",
+        "https://www.aa.com.tr/en/americas/us-naval-warship-seen-near-cuba-as-tensions-mount-report/4171464"
+      ]
+    },
+    {
+      "title": "Title X, Farm Bill, Texas voter-roll notice and Somali refugee order",
+      "reason": "Coverage repeats already indexed dispositions or proposals; no distinct operative update was verified.",
+      "source_urls": [
+        "https://apnews.com/article/cf6d8979fd1c03e09d832424325f8467",
+        "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+        "https://www.democracydocket.com/wp-content/uploads/2026/04/64-2026-12-23-DOJs-notice-to-the-court.pdf",
+        "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
+      ]
+    },
+    {
+      "title": "Trump TV and Truth Social carryovers",
+      "reason": "The official TV listings repeat previously dated footage, and no usable transcript, new policy finding or newer Truth Social post was verified.",
+      "source_urls": [
+        "https://www.whitehouse.gov/trumptv/",
+        "https://www.whitehouse.gov/videos/",
+        "https://truthsocial.com/@realDonaldTrump/117850112674299642"
+      ]
+    }
+  ],
+  "corrections": [],
+  "ai_credit": "Foundational archive: ChatGPT 5.6 Sol Max and Claude Fable 5 Max (Cowork). Catch-up review and maintenance assisted by OpenAI Codex. AI output is not evidence.",
+  "trump_tv_monitoring": {
+    "checked_at_utc": "2026-12-26T17:12:40Z",
+    "checked_at_eastern": "2026-12-26 12:12 PM EST",
+    "inspection_status": "Official channel and linked embed, live page, dated library, remarks and releases checked; metadata only",
+    "stream_url": "https://www.youtube.com/embed/A4gNgHfZ-v4",
+    "stream_video_id": "A4gNgHfZ-v4",
+    "last_successful_broadcast_review_through": null,
+    "summary": "No qualifying new item located in the material reviewed. The official station still links A4gNgHfZ-v4. The prior White House Live Yule Log listing was a separate item, not confirmed running now; the December 24/25 service-member clips, NORAD material and farm-bill edit were already tracked. No verified contract, staffing, cost, distribution, press-access or oversight change located.",
+    "sources": [
+      "https://www.whitehouse.gov/trumptv/",
+      "https://www.youtube.com/embed/A4gNgHfZ-v4",
+      "https://www.whitehouse.gov/live/",
+      "https://www.whitehouse.gov/videos/",
+      "https://www.whitehouse.gov/remarks/",
+      "https://www.whitehouse.gov/releases/",
+      "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-calls-to-service-members-2/",
+      "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-calls-to-service-members/",
+      "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-norad-santa-calls/",
+      "https://www.whitehouse.gov/videos/president-trump-signs-the-2026-farm-bill-into-law/",
+      "https://www.youtube.com/embed/GlD2m7b3IU0",
+      "https://www.youtube.com/embed/w8oBuPo3Vmc",
+      "https://apnews.com/article/e839f4265d92b53d2c4cdc36aa379e15",
+      "https://www.youtube.com/embed/w7GxZRQISds",
+      "https://www.whitehouse.gov/presidential-actions/"
+    ],
+    "gaps": [
+      "Attempts to retrieve the official channel and selected recording players yielded no verified footage, audio or captions; listings are not a complete transcript feed.",
+      "Unknown broadcast or upload clock times stay unknown. A player fallback error does not establish that Trump TV was offline; the successful broadcast boundary stays unchanged."
+    ],
+    "items": [
+      {
+        "title": "President Trump and the First Lady Participate in Calls to Service Members",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-calls-to-service-members-2/",
+        "video_id": "GlD2m7b3IU0",
+        "event_date": "2026-12-24",
+        "posted_or_broadcast_time": null,
+        "format": "December 25 dated library listing for December 24 calls; metadata only",
+        "inspection": "Archive metadata and AP account only",
+        "disposition": "Same underlying event as companion recording; no qualifying new government action."
+      },
+      {
+        "title": "Companion service-member calls listing",
+        "url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-calls-to-service-members/",
+        "video_id": "w8oBuPo3Vmc",
+        "event_date": "2026-12-24",
+        "posted_or_broadcast_time": null,
+        "format": "December 24 library listing",
+        "inspection": "Metadata only",
+        "disposition": "Same underlying event."
+      },
+      {
+        "title": "NORAD Santa calls and farm-bill edit",
+        "url": "https://www.whitehouse.gov/videos/",
+        "video_id": null,
+        "event_date": null,
+        "posted_or_broadcast_time": null,
+        "format": "Repeat listings of separately dated footage",
+        "inspection": "Metadata only",
+        "disposition": "Ceremonial or already recorded."
+      },
+      {
+        "title": "Official White House Yule Log",
+        "url": "https://www.whitehouse.gov/live/",
+        "video_id": "w7GxZRQISds",
+        "event_date": null,
+        "posted_or_broadcast_time": null,
+        "format": "Previously logged separate White House Live holiday listing; new playback not verified",
+        "inspection": "Prior metadata cross-checked against current official Live listing; no new broadcast verified",
+        "disposition": "No new policy or government action documented."
+      }
+    ],
+    "inspected_items": [
+      "Official Trump TV link A4gNgHfZ-v4 and separate White House Live listing; the Yule Log w7GxZRQISds was checked against prior inspection metadata, not a verified new broadcast.",
+      "Dated December 25 and 24 service-member recordings GlD2m7b3IU0 and w8oBuPo3Vmc: both previously tracked December 24 event footage.",
+      "Official December 24 NORAD and farm-bill listings, and remarks, releases and presidential actions indexes."
+    ]
+  },
+  "truth_social_inspection": {
+    "new_posts": 0,
+    "new_text_reviewed": 0,
+    "new_text_not_recorded": 0,
+    "new_media_reviewed": 0,
+    "new_media_pending": 0,
+    "new_media_unavailable": 0,
+    "counts": {},
+    "checked_at_utc": "2026-12-26T17:05:04.389438Z",
+    "checked_at_eastern": "2026-12-26 12:05:04 PM EST",
+    "latest_post_id": "117850112674299642",
+    "latest_post_at_utc": "2026-12-26T01:53:30.288000Z",
+    "latest_post_at_eastern": "2026-12-25 8:53:30 PM EST",
+    "note": "At 2026-12-26 12:05:04 PM EST the updater validated its refreshed local fallback and found no newer post. The newest was published 2026-12-25 8:53:30 PM EST in Indianapolis. The public fallback bytes and their earlier snapshot check time were retained; the new check is recorded here. The previously sampled captionless Newsmax clip still lacks a completed audio/caption review."
+  },
+  "publication_authorization": {
+    "authority": "Phillip Linstrum",
+    "scope": "December 3 explicit direction to fix stale Record and publish accepted releases on both existing sites after review and CI.",
+    "additional_explicit_instruction": {
+      "instruction": "fix that and also put it to get updated every day at midnight and noon and push to both sites",
+      "observed_at": "2026-12-03T11:39:19Z",
+      "scope": "December 3 follow-up annotations requested timeline backfill, controls, all AI Opinion topics and Stats; release to the two existing public mirrors within the prior explicit publication direction."
+    }
+  },
+  "external_archive_inspection": {
+    "checked_at": "2026-12-26 12:12 PM EST",
+    "checked_at_utc": "2026-12-26T17:12:39Z",
+    "summary": "The Trump Archive monthly index displayed 16,731 total items, 13,872 Truth Social posts and 2,171 speeches/transcripts. IPTP displayed 1,869 Trump 1.0 actions. UndoTrump served a verification interstitial; Record47 did not yield a comparable primary measurement. Units are distinct, the earlier unavailable measurements are preserved, and no external record was imported.",
+    "updated_archives": [
+      "trump_archive"
+    ],
+    "unchanged_archives": [
+      "immigration_policy_tracking_project"
+    ],
+    "observed_changed_archives": [
+      "trump_archive"
+    ],
+    "access_gap_archives": [
+      "undotrump",
+      "record47"
+    ],
+    "scope_reconciliation_archives": []
+  },
+  "editorial_notes": "Two additions and three stable-ID refreshes. Kyiv and follow-up coverage fall within the bounded search; the NOAA decision, federal appeal filing, Cuba sighting and chip-bill presentment keep their earlier dates. EFTA II and First Circuit no. 26-2210 already have canonically recorded procedural outcomes. No material historical correction or otherwise exhaustive coverage is claimed.",
+  "retained_stages": [],
+  "publication_transport_attempts": [],
+  "maintenance_revision": null,
+  "engineering_revision": null,
+  "legacy_quality": {
+    "checked_at_utc": "2026-12-26T17:12:41Z",
+    "result": "no_material_change",
+    "summary": "Reviewed the generated queue and four repeated-heading/low-specificity records (LEG-001120, LEG-001129, LEG-001171, LEG-001175). The Paris pair has a date, historical-context and unrelated-source problem; the Trump Jr. pair has unrelated links and needs adjudication against the distinct dates for publication and response. No historical record was changed without a complete direct-source and stable-ID review; the queue remains visible."
+  },
+  "editorial_coverage_notice": "Selected catch-up remains disclosed for November 20–December 3 and does not claim exhaustive coverage of the earlier gap or every broadcast minute.",
+  "entry_pack_timestamp_baseline": "2026-11-20"
+}
