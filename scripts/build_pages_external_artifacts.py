@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-CUTOFF = "2026-12-25"
+CUTOFF = "2026-12-26"
 SOURCE_COMMIT = "a36253e1c544075ba0a9cdb74f0c5440748bfcff"
 ADDITIONAL_SOURCE_COMMIT = "846ef64803ce7adb60f486179cd7608b810771c9"
 DECEMBER_9_SOURCE_COMMIT = "062578cc02f995e9fcda17ae9fc65ce46fd61ce9"
@@ -29,6 +29,7 @@ DECEMBER_22_SOURCE_COMMIT = "daaf3bf1404bb0a4de9ef9bbaa00fd9e6e62577b"
 DECEMBER_22_NOON_SOURCE_COMMIT = "0d64285ec3770827129dcf25f8b5a481fe45167b"
 DECEMBER_23_SOURCE_COMMIT = "5c02bfa3287f66b5c81aab48e99ada4a220d1d1c"
 DECEMBER_24_SOURCE_COMMIT = "d8b0f5f5ddf6926ecd2a07fb1d5cc54438844d48"
+DECEMBER_25_SOURCE_COMMIT = "109558a4e3c9681b224c2f1d3c36df7de90642c5"
 PINNED_SOURCE_COMMITS = (
     SOURCE_COMMIT, ADDITIONAL_SOURCE_COMMIT, DECEMBER_9_SOURCE_COMMIT,
     DECEMBER_10_SOURCE_COMMIT, DECEMBER_11_SOURCE_COMMIT, DECEMBER_15_SOURCE_COMMIT,
@@ -36,9 +37,10 @@ PINNED_SOURCE_COMMITS = (
     DECEMBER_17_NOON_SOURCE_COMMIT, DECEMBER_18_SOURCE_COMMIT, DECEMBER_20_SOURCE_COMMIT,
     DECEMBER_20_NOON_SOURCE_COMMIT, DECEMBER_22_SOURCE_COMMIT,
     DECEMBER_22_NOON_SOURCE_COMMIT, DECEMBER_23_SOURCE_COMMIT, DECEMBER_24_SOURCE_COMMIT,
+    DECEMBER_25_SOURCE_COMMIT,
 )
 MAX_STAGED_SOURCE_BYTES = 650_000_000
-EXPECTED_EXTERNAL_COUNT = 652
+EXPECTED_EXTERNAL_COUNT = 656
 CURRENT_VERSION = json.loads((ROOT / "data/release.json").read_text())["version"]
 RETAINED_LEGACY_PACKS = {
     "artifacts/THE_RECORD_JULY_18_UPDATE_PACK_2026-07-18.zip",
@@ -129,7 +131,7 @@ def manifest_bytes(items: list[dict[str, object]]) -> bytes:
         "source_commit": SOURCE_COMMIT,
         "source_commits": list(PINNED_SOURCE_COMMITS),
         "cutoff_rule": (
-            "Root aggregate ZIP/PDF artifacts dated before 2026-12-24, except the active "
+            f"Root aggregate ZIP/PDF artifacts dated before {CUTOFF}, except the active "
             "release, are served from exact accepted Git commits; three immutable July 18 candidate packs remain "
             "inside the Pages deployment. Canonical data and Git history remain unchanged."
         ),
