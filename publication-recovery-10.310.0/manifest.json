@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "publication_state": "locally accepted candidate only; not published and no release CI run",
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "candidate_commit": "eb478d17bc9f2676523589f67195f6ca47e11c0c",
+  "candidate_tree": "86dff4e30fa193c4609ec9993c2b58c0c4eadb4a",
+  "prior_exact_candidate_carrier": "881e4c2c030251698b3963a9a24e74e99e57de57",
+  "bundle_sha256": "aaaf69da99e1807359f8511b1ede57bcfb20e727a641529899ca90d52656035c",
+  "bundle_bytes": 24164478,
+  "bundle_parts": [
+    {
+      "path": "candidate.bundle.part-00",
+      "bytes": 6291456,
+      "sha256": "aca432e53ab0b92d4d0d0ecfdbda7404d28fb9e9180d8ba9cb9aac91a1470eaa"
+    },
+    {
+      "path": "candidate.bundle.part-01",
+      "bytes": 6291456,
+      "sha256": "247cbd3b9892556fbc42fd6aae385c6a324892526de89011fd210310b5b69c04"
+    },
+    {
+      "path": "candidate.bundle.part-02",
+      "bytes": 6291456,
+      "sha256": "132b80fe8fabf51389df57e1a77075490a9b3f5d2f2b76ff9b9035918e74bec5"
+    },
+    {
+      "path": "candidate.bundle.part-03",
+      "bytes": 5290110,
+      "sha256": "51b675c4e83331584b6c856944b1145b05a51cb85b1426b43252ebb216034a7e"
+    }
+  ],
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-27T05:08:36Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Consolidated source window from the last public cutoff, including the locally accepted, unpublished noon stage through 2026-12-26T17:12:41Z. Further bounded review and selected catch-up only; the November 20–December 3 disclosure remains."
+  },
+  "blocker": {
+    "path": "data/current_entries.json",
+    "gitdata_utf8_json_bytes": 16815370,
+    "preflight_reserve_bytes": 4096,
+    "preflight_bytes": 16819466,
+    "connector_limit_bytes": 16777216,
+    "over_limit": true,
+    "native_dry_run": "fatal: could not read Username for https://github.com: terminal prompts disabled",
+    "note": "Authenticated connector branch custody works, but its exact accepted blob preflight exceeds the JSON body limit. No exact live release PR or merge."
+  },
+  "receipt_sha256": "c2073c9c72bb57c78be56616c151f30ee6ff53c02ff3f3ecc48e531fe631d282",
+  "local_acceptance_sha256": "f35127db5300556b1eb25b423e6ea451778f11bfd42ecd7eea9e6977509d5a06",
+  "recovery": "Concatenate the ordered parts after verifying byte counts and SHA-256 hashes. Verify the full hash, run git bundle verify against the stated base, then fetch the HEAD ref into a scratch branch and verify its exact commit and tree. Validate against current main before any publication."
+}
