@@ -1,0 +1,8 @@
+# December 27 follow-up: Paris timeline
+
+These are separately dated research notes, not a published correction. `LEG-001120` and `LEG-001129` remain unchanged pending guarded duplicate adjudication.
+
+- The [June 1, 2017 presidential remarks](https://www.govinfo.gov/content/pkg/DCPD-201700373/html/DCPD-201700373.htm) and [same-day UNFCCC statement](https://unfccc.int/news/unfccc-statement-on-the-us-decision-to-withdraw-from-paris-agreement) identify the announcement. No second announcement was established for the June 5 heading.
+- The [UN depositary's U.S. withdrawal notice](https://treaties.un.org/doc/Publication/CN/2019/CN.575.2019-Eng.pdf) separately records receipt of notification on November 4, 2019 and effect on November 4, 2020. The [UNFCCC joint statement](https://unfccc.int/news/joint-statement-on-the-us-withdrawal-from-the-paris-agreement) confirms the latter. Do not treat the 2017 announcement as legal withdrawal.
+- The [Nicaragua depositary notification](https://treaties.un.org/doc/Publication/CN/2017/CN.681.2017-Eng.pdf) gives the accession action on October 23, 2017 and entry into force on November 22, 2017. Do not insert that later accession into the June 1 contemporary facts. Verify the separate Syrian accession instrument before adjudicating any claim about other parties on precise dates.
+- For any duplicate disposition, preserve both stable IDs, verify the adjacent later treaty stages, attach original record-specific URLs, and append exact guarded revisions. No independent proof of the motive claimed in the original prose was established by the documents above.
