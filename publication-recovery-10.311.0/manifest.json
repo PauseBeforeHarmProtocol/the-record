@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "publication_state": "Locally accepted production candidate; not published. No release CI.",
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "candidate_commit": "b9b7ee3f3fc713671fb0c11d7a4de4e380ce4f80",
+  "candidate_tree": "eb401964ddab15a73ab6d3624aa04e9cb6005a89",
+  "prior_exact_candidate_carrier": "fb6d551d3fbeea6b88a8339878207d40307893a8",
+  "pinned_prior_aggregate_custody": "eed44d4ed0ef87071450ce5529527a601a7fa75c",
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-27T17:05:40Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Consolidated from the public cutoff, preserving the prior unpublished December 26 and December 27 windows and original evidence reviews. Fresh bounded follow-up began after 2026-12-27T05:08:36Z. Selected earlier decisions do not close the November 20–December 3 disclosure."
+  },
+  "bundle_sha256": "51f8fffa8a466fb9224d579fe67cdf6eeec6eafbdfd106f0f95fa0f5b96cf9c4",
+  "bundle_bytes": 29712992,
+  "bundle_parts": [
+    {
+      "path": "candidate.bundle.part-00",
+      "bytes": 6291456,
+      "sha256": "bd7fe93a5a442725bb7c580fef1693970d840a52fe94adf38de5f3a80a92eea2"
+    },
+    {
+      "path": "candidate.bundle.part-01",
+      "bytes": 6291456,
+      "sha256": "ab989d902ce6d8e2783f9a495fe6de6fc6abe23ea0edfc86af2073ef25ca7ff5"
+    },
+    {
+      "path": "candidate.bundle.part-02",
+      "bytes": 6291456,
+      "sha256": "3e613dd5c110235b5756021308b955df24a89e61787bbbd594402ad3805ef122"
+    },
+    {
+      "path": "candidate.bundle.part-03",
+      "bytes": 6291456,
+      "sha256": "68748c9e0e2da4b531df608af8e662c3b965d597789a3db0e1009758260b5dea"
+    },
+    {
+      "path": "candidate.bundle.part-04",
+      "bytes": 4547168,
+      "sha256": "2cb01859807d87971730b177df1e0592a41a70080bb0609d09064b9f3e67c0e3"
+    }
+  ],
+  "blocker": {
+    "path": "data/current_entries.json",
+    "gitdata_utf8_json_bytes": 16830967,
+    "preflight_reserve_bytes": 4096,
+    "preflight_bytes": 16835063,
+    "connector_limit_bytes": 16777216,
+    "over_by_bytes": 57847,
+    "over_limit": true,
+    "native_git_dry_run": "fatal: could not read Username for https://github.com: terminal prompts disabled",
+    "detail": "Exact GitData preflight; no oversized body was sent, no content changed to fit."
+  },
+  "receipt_sha256": "ac902419fb75f0e0a9a4c970f9869199768ba789104459b3b39f1cb57ae7dae9",
+  "local_acceptance_sha256": "e97a998f2e51b1a590f7ff3b0eab5265eaf185485cbfe0504f37e875adf953d7",
+  "local_truth_social_check_sha256": "64e09554e8b59766507de7031ecc62871363a4556ceea1ad4c18481772cef26c",
+  "local_truth_social_snapshot_sha256": "e46b493d5d6123c32c94343db56da79d74520902701931e67d21ef01fa6f5c5c",
+  "recovery": "Verify the ordered SHA-256 parts and their complete bundle hash. Run git bundle verify against the exact base, fetch HEAD to a scratch branch, then check the exact commit and tree. Revalidate against current main before any publication."
+}
