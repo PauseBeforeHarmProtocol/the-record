@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "prior_exact_candidate_carrier": "6a1735dcf3bed16c83d1087cfbc93ffb2563cc31",
+  "pinned_prior_aggregate_custody": "e62f094b117d8dc4e9c9e11ffc44d8edf2d91aaf",
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-28T17:09:23Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Consolidates exact prior locally accepted windows; fresh review began after 2026-12-28T05:10:02Z. The Tohono O’odham order is explicitly selected dated catch-up. The November 20–December 3 gap remains disclosed."
+  },
+  "blocker": {
+    "path": "data/current_entries.json",
+    "gitdata_utf8_json_bytes": 16858692,
+    "preflight_reserve_bytes": 4096,
+    "preflight_bytes": 16862788,
+    "connector_limit_bytes": 16777216,
+    "over_by_bytes": 85572,
+    "over_limit": true,
+    "native_git_dry_run": "fatal: could not read Username for https://github.com: terminal prompts disabled"
+  },
+  "publication_state": "Locally accepted production candidate; not published. No release CI.",
+  "candidate_commit": "b110898c6620acdf4abff87c8531326ef100fd0d",
+  "candidate_tree": "bf3a0593855df79e1bb675646bc1b8300a464ea5",
+  "bundle_sha256": "fdf51cd76b5404d06e82e1f55e61964028bc5247062754399718ee4f94af1edb",
+  "bundle_bytes": 41102420,
+  "bundle_parts": [
+    {
+      "path": "candidate.bundle.part-00",
+      "bytes": 6291456,
+      "sha256": "cbdc74276097ab93842ea4edd18d371a8a078098ac827333756140469a8d14ac"
+    },
+    {
+      "path": "candidate.bundle.part-01",
+      "bytes": 6291456,
+      "sha256": "ca0655f43d203db2c80f05473837b4a9d77687ea222a7e5f56cec120654d8244"
+    },
+    {
+      "path": "candidate.bundle.part-02",
+      "bytes": 6291456,
+      "sha256": "aeaa42ec9183813745ad47dcb14bd6a0822c5b64f00f87bdba9f82a54b8b013b"
+    },
+    {
+      "path": "candidate.bundle.part-03",
+      "bytes": 6291456,
+      "sha256": "16f0c0c64e253ea32dbb892c6c67195820332b80cee3bec40005ef164cc00ca7"
+    },
+    {
+      "path": "candidate.bundle.part-04",
+      "bytes": 6291456,
+      "sha256": "8ca2d69ada7cb9299d9a7aa3fe275eee4c92abfe0758b9b5a3ffa7f5efba2323"
+    },
+    {
+      "path": "candidate.bundle.part-05",
+      "bytes": 6291456,
+      "sha256": "df3be38102ba3506c77e0edef185d92903880082dffb934a59c1633afb515de6"
+    },
+    {
+      "path": "candidate.bundle.part-06",
+      "bytes": 3353684,
+      "sha256": "a25fd73d5c4a176b95bf076808426569ce189372b6e25b52c4f90d6bb52a9015"
+    }
+  ],
+  "sidecars": [
+    {
+      "path": "truth-social-snapshot.json",
+      "bytes": 867755,
+      "sha256": "e3b062f4c6eb99a1d8b00c55ce07105732c3762786a126a1f6e352c2c6711b34"
+    },
+    {
+      "path": "truth-social-check.json",
+      "bytes": 670,
+      "sha256": "88fb12b8863326f47020b2575836522387293dc58472da4112c948a0652bfcd0"
+    },
+    {
+      "path": "candidate-change-notes.json",
+      "bytes": 13295,
+      "sha256": "4639e86d08d40a2799defe37c1ec3b77428e3dc1b31239f635bfb3b527550e1d"
+    },
+    {
+      "path": "candidate-release.json",
+      "bytes": 139048,
+      "sha256": "1b692f113605269cbd8159d94a106887375a6bd8e768ebdbe2b115945c66c5f6"
+    },
+    {
+      "path": "acceptance.json",
+      "bytes": 10048,
+      "sha256": "1ed95755bcf87f8becb97858c9526f3fe69d24ce7fab7c8fff35c6bdedac8da6"
+    },
+    {
+      "path": "run-receipt.md",
+      "bytes": 8317,
+      "sha256": "0fe8d926f054d60c55c5d2108cdb27999823e6db3889a132480d712945bd37c3"
+    }
+  ],
+  "local_acceptance_sha256": "1ed95755bcf87f8becb97858c9526f3fe69d24ce7fab7c8fff35c6bdedac8da6",
+  "receipt_sha256": "0fe8d926f054d60c55c5d2108cdb27999823e6db3889a132480d712945bd37c3",
+  "local_truth_social_check_sha256": "88fb12b8863326f47020b2575836522387293dc58472da4112c948a0652bfcd0",
+  "local_truth_social_snapshot_sha256": "e3b062f4c6eb99a1d8b00c55ce07105732c3762786a126a1f6e352c2c6711b34",
+  "recovery": "Reassemble the ordered parts, verify individual bytes and complete SHA-256; verify the bundle against main before fetching the exact tested commit and tree."
+}
