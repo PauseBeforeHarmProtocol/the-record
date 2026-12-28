@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "prior_exact_candidate_carrier": "6a1735dcf3bed16c83d1087cfbc93ffb2563cc31",
+  "pinned_prior_aggregate_custody": "e62f094b117d8dc4e9c9e11ffc44d8edf2d91aaf",
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-28T17:09:23Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Consolidates exact prior locally accepted windows; fresh review began after 2026-12-28T05:10:02Z. The Tohono O’odham order is explicitly selected dated catch-up. The November 20–December 3 gap remains disclosed."
+  },
+  "blocker": {
+    "path": "data/current_entries.json",
+    "gitdata_utf8_json_bytes": 16858692,
+    "preflight_reserve_bytes": 4096,
+    "preflight_bytes": 16862788,
+    "connector_limit_bytes": 16777216,
+    "over_by_bytes": 85572,
+    "over_limit": true,
+    "native_git_dry_run": "fatal: could not read Username for https://github.com: terminal prompts disabled"
+  },
+  "sidecars": [
+    {
+      "path": "truth-social-snapshot.json",
+      "bytes": 867755,
+      "sha256": "e3b062f4c6eb99a1d8b00c55ce07105732c3762786a126a1f6e352c2c6711b34"
+    },
+    {
+      "path": "truth-social-check.json",
+      "bytes": 670,
+      "sha256": "88fb12b8863326f47020b2575836522387293dc58472da4112c948a0652bfcd0"
+    },
+    {
+      "path": "editorial-proposal.json",
+      "bytes": 263004,
+      "sha256": "89dbc53b98f80ca45416f5c0ed617caedd1839eafd1b18940fe63e1ec7be203c"
+    }
+  ],
+  "publication_state": "Evidence and validated feed acquisition only; not publication."
+}
