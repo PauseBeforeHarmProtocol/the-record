@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "publication_state": "Locally accepted production candidate; not published. No release CI.",
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "candidate_commit": "a6a6d097e1e6831e7b578df6977f1b3c66a323fd",
+  "candidate_tree": "26dc626d60c47db9380a92ed14b343dc3b391b3b",
+  "prior_exact_candidate_carrier": "149a3dcfb339ced0945f14f8b2a759eb368c4dae",
+  "pinned_prior_aggregate_custody": "89373a843cbab4c2c200248bb2774f2719491eae",
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-28T05:10:02Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Consolidates locally accepted unpublished source windows from the public cutoff. Fresh review resumes after 2026-12-27T17:05:40Z; the remittance statement just precedes that boundary and independent coverage follows it. Selected dated catch-up does not close November 20–December 3."
+  },
+  "bundle_sha256": "d28fd6e9efda977e830aa0cbf2d360ad376c27489d6246e6908e51824bed35e8",
+  "bundle_bytes": 35344961,
+  "bundle_parts": [
+    {
+      "path": "candidate.bundle.part-00",
+      "bytes": 6291456,
+      "sha256": "47080f1e425372bca551d87556f815dd0af804ea7c88598105365095de945316"
+    },
+    {
+      "path": "candidate.bundle.part-01",
+      "bytes": 6291456,
+      "sha256": "ed37a7aa1a50a7c297888725840125dc79cbd6d7117c951e6394a9d2c702c730"
+    },
+    {
+      "path": "candidate.bundle.part-02",
+      "bytes": 6291456,
+      "sha256": "0f8cdb8dd56a73d000ebb6f3447c2ed2b00b3c650cd7164f008c3556b21ae760"
+    },
+    {
+      "path": "candidate.bundle.part-03",
+      "bytes": 6291456,
+      "sha256": "96cd1fb02d582a1218562be3b38f4439315b91860536a50d791f7feabd4d849e"
+    },
+    {
+      "path": "candidate.bundle.part-04",
+      "bytes": 6291456,
+      "sha256": "aa39a97d0a0d61298f2801d173fc92a9aa994c8eb1a9e11c170dfefec2959d54"
+    },
+    {
+      "path": "candidate.bundle.part-05",
+      "bytes": 3887681,
+      "sha256": "983753d59c07b49848860fc60da4e7878ceb25b21e8de701b8a78bd40a3d5e7a"
+    }
+  ],
+  "sidecars": [
+    {
+      "path": "candidate-change-notes.json",
+      "bytes": 11070,
+      "sha256": "d5c51724081afe8622b658539455cf0facba2fbbf7b26f427036180fbb73582e"
+    },
+    {
+      "path": "candidate-release.json",
+      "bytes": 137625,
+      "sha256": "c06fdd3e95473ff45b86fa4c86fb55bb797ae7e8d4641db4b24aca53871f3e4d"
+    },
+    {
+      "path": "acceptance.json",
+      "bytes": 10048,
+      "sha256": "daff2092b817ecf58d8eccd7e23c07a0460ece5674227cbf192a12ab9339ab5e"
+    },
+    {
+      "path": "run-receipt.md",
+      "bytes": 7584,
+      "sha256": "1f402446040673d492cd4c9bf5cbbd5270c6078964d4d3352a3d331b78fe681a"
+    },
+    {
+      "path": "truth-social-snapshot.json",
+      "bytes": 879633,
+      "sha256": "3ecb235e856062f00953c377cbea417bebc7d518855169131ead195b01efc56f"
+    },
+    {
+      "path": "truth-social-check.json",
+      "bytes": 669,
+      "sha256": "20dfd5b666f8dc36b55e9874b4c828e02499cb2d79d484ae0187912d8a926331"
+    }
+  ],
+  "receipt_sha256": "1f402446040673d492cd4c9bf5cbbd5270c6078964d4d3352a3d331b78fe681a",
+  "local_acceptance_sha256": "daff2092b817ecf58d8eccd7e23c07a0460ece5674227cbf192a12ab9339ab5e",
+  "local_truth_social_check_sha256": "20dfd5b666f8dc36b55e9874b4c828e02499cb2d79d484ae0187912d8a926331",
+  "local_truth_social_snapshot_sha256": "3ecb235e856062f00953c377cbea417bebc7d518855169131ead195b01efc56f",
+  "blocker": {
+    "path": "data/current_entries.json",
+    "gitdata_utf8_json_bytes": 16841688,
+    "preflight_reserve_bytes": 4096,
+    "preflight_bytes": 16845784,
+    "connector_limit_bytes": 16777216,
+    "over_by_bytes": 68568,
+    "over_limit": true,
+    "native_git_dry_run": "fatal: could not read Username for https://github.com: terminal prompts disabled",
+    "detail": "Exact GitData preflight; no oversized body sent and no content rewritten to fit."
+  },
+  "recovery": "Verify SHA-256 parts and complete bundle hash. Verify bundle against exact base, fetch HEAD to scratch, then check exact commit and tree. Revalidate against current main."
+}
