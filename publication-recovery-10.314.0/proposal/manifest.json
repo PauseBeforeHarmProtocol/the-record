@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "prior_exact_candidate_carrier": "8599591f3d219edc478287020ddf775c006a2a7b",
+  "pinned_prior_aggregate_custody": "5b4b619eb90649d179ec3f6b9d42cc01941e91ec",
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-29T05:02:22Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Consolidates previously accepted unpublished windows. Fresh review began after 2026-12-28T17:09:23Z and incorporates the earlier missed FAA replacement and dated December 12 staffing analysis; selected catch-up does not close the November 20–December 3 gap."
+  },
+  "blocker": {
+    "path": "data/current_entries.json",
+    "gitdata_utf8_json_bytes": 16876299,
+    "preflight_bytes": 16880395,
+    "preflight_reserve_bytes": 4096,
+    "connector_limit_bytes": 16777216,
+    "over_by_bytes": 103179,
+    "over_limit": true,
+    "native_git_dry_run": "fatal: could not read Username for https://github.com: terminal prompts disabled"
+  },
+  "publication_state": "Evidence, proposal and validated fallback only; not publication.",
+  "sidecars": [
+    {
+      "path": "truth-social-snapshot.json",
+      "bytes": 866914,
+      "sha256": "2112e5d6f151489b0dd3e31d3a39dabcbb7b586997851122747b6f55ac2b5384"
+    },
+    {
+      "path": "truth-social-check.json",
+      "bytes": 669,
+      "sha256": "47ed3cccabfe01d7ceb01c50db62cad5f45254764c27b32fef5043eacc2093d4"
+    },
+    {
+      "path": "editorial-proposal.json",
+      "bytes": 278276,
+      "sha256": "beb55fa9dbc85ffb2e97804d3c473cb552d8e2d00e731d8d139f13c2b0feebdf"
+    }
+  ]
+}
