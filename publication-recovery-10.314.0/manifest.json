@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "prior_exact_candidate_carrier": "8599591f3d219edc478287020ddf775c006a2a7b",
+  "pinned_prior_aggregate_custody": "5b4b619eb90649d179ec3f6b9d42cc01941e91ec",
+  "research_window": {
+    "from_utc": "2026-12-26T05:14:40Z",
+    "through_utc": "2026-12-29T05:02:22Z",
+    "precision": "second",
+    "timezone": "America/Indiana/Indianapolis",
+    "note": "Consolidates previously accepted unpublished windows. Fresh review began after 2026-12-28T17:09:23Z and incorporates the earlier missed FAA replacement and dated December 12 staffing analysis; selected catch-up does not close the November 20–December 3 gap."
+  },
+  "blocker": {
+    "path": "data/current_entries.json",
+    "gitdata_utf8_json_bytes": 16876299,
+    "preflight_bytes": 16880395,
+    "preflight_reserve_bytes": 4096,
+    "connector_limit_bytes": 16777216,
+    "over_by_bytes": 103179,
+    "over_limit": true,
+    "native_git_dry_run": "fatal: could not read Username for https://github.com: terminal prompts disabled"
+  },
+  "publication_state": "Locally accepted candidate; not published; no release CI.",
+  "candidate_commit": "10493a153810dd3b78e8b50a8c05868133bf701b",
+  "candidate_tree": "1f0e24fda750e55973484bddfa2f19a507027bd5",
+  "bundle_sha256": "8455f0948bf36d9b3c64e10fe194f795497ea7a3cb0060d176e798ab27f50d73",
+  "bundle_bytes": 46972197,
+  "bundle_parts": [
+    {
+      "path": "candidate.bundle.part-00",
+      "bytes": 6291456,
+      "sha256": "67ee615ace222b087a624780d0dd77eabb5fe77d269973f03069102f028b5653"
+    },
+    {
+      "path": "candidate.bundle.part-01",
+      "bytes": 6291456,
+      "sha256": "bbcca17fe3fd0c45974dbc7bbfdbdb9b59a096df995d5f62ef17825b791684db"
+    },
+    {
+      "path": "candidate.bundle.part-02",
+      "bytes": 6291456,
+      "sha256": "9d0923a6201bd72a2d59ee05e1484f5eb3b336888a5bcc9109808f0dd77297b4"
+    },
+    {
+      "path": "candidate.bundle.part-03",
+      "bytes": 6291456,
+      "sha256": "868623b35490543d21ce29e0b8737bdcb4069dff9972fe46a18b38a5d169f4ff"
+    },
+    {
+      "path": "candidate.bundle.part-04",
+      "bytes": 6291456,
+      "sha256": "e5d219f43f3d636af573d33595f9eeb82ded64ca8d7f44ed3e9bda879d2b3ef3"
+    },
+    {
+      "path": "candidate.bundle.part-05",
+      "bytes": 6291456,
+      "sha256": "08cfeb058edf40a7dd6d229095460ee25b3ab1619ea8365af34b4a49161c34df"
+    },
+    {
+      "path": "candidate.bundle.part-06",
+      "bytes": 6291456,
+      "sha256": "34cf1e74494a0f18028019ed462df20ebcaf9706e7c087b6ed15052046ba9d35"
+    },
+    {
+      "path": "candidate.bundle.part-07",
+      "bytes": 2932005,
+      "sha256": "8f2b1bd20fc64f5af60af8b49f98edfb039885404aa0a4b2a7c721408ae1a5fc"
+    }
+  ],
+  "sidecars": [
+    {
+      "path": "truth-social-snapshot.json",
+      "bytes": 866914,
+      "sha256": "2112e5d6f151489b0dd3e31d3a39dabcbb7b586997851122747b6f55ac2b5384"
+    },
+    {
+      "path": "truth-social-check.json",
+      "bytes": 669,
+      "sha256": "0d1048c2c82c07da9bc00266ec0088e5ceedabcc3f04346011031f3f4f692904"
+    },
+    {
+      "path": "candidate-release.json",
+      "bytes": 141443,
+      "sha256": "9512af977087dba4a021cb7b1c163d4dab3741ffbd11f330f7896258eba6d138"
+    },
+    {
+      "path": "candidate-change-notes.json",
+      "bytes": 14839,
+      "sha256": "df73893797ce420174d8e739fbb5c51eb3748d8ed7e2139b7fa30a44b77a7c49"
+    },
+    {
+      "path": "acceptance.json",
+      "bytes": 10048,
+      "sha256": "820f603021e89c513c0df43fcca52b33060bd8fcb11c6c35c0c9844a93c01e63"
+    },
+    {
+      "path": "run-receipt.md",
+      "bytes": 9336,
+      "sha256": "01eabee70f84c6ce5566afd5712549ac81dd4285a2a95da3d75dd3cbde0c960f"
+    }
+  ],
+  "local_acceptance_sha256": "820f603021e89c513c0df43fcca52b33060bd8fcb11c6c35c0c9844a93c01e63",
+  "receipt_sha256": "01eabee70f84c6ce5566afd5712549ac81dd4285a2a95da3d75dd3cbde0c960f",
+  "local_truth_social_check_sha256": "0d1048c2c82c07da9bc00266ec0088e5ceedabcc3f04346011031f3f4f692904",
+  "local_truth_social_snapshot_sha256": "2112e5d6f151489b0dd3e31d3a39dabcbb7b586997851122747b6f55ac2b5384",
+  "recovery": "Verify ordered bundle parts and full SHA-256. Verify the bundle against exact main; fetch its HEAD and check exact commit and tree before revalidation."
+}
