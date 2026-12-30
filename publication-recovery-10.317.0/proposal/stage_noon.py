@@ -166,7 +166,7 @@ for a in archives["archives"]:
         if metric in vals and vals[metric] != m["value"]:
             m.update(value=vals[metric],observed_at=THROUGH,note=f"Primary project page directly displayed {vals[metric]:,} {m['as_reported_label']}. Existing scope and unit retained; no canonical import.")
 release["external_archive_inspection"] = {"checked_at":CHECK,"checked_at_utc":THROUGH,
-    "summary":"Four primary projects checked. Two Trump Archive measures and two separately scoped IPTP personal-policy measurements changed; no canonical imports.",
+    "summary":"Four primary projects checked. Two Trump Archive measures and two separately scoped IPTP policy-action measurements changed; no canonical imports.",
     "updated_archives":["trump_archive","immigration_policy_tracking_project"],"unchanged_archives":["undotrump"],
     "scope_reconciliation_archives":["record47"],"observed_changed_archives":["trump_archive","immigration_policy_tracking_project"],"access_gap_archives":[]}
 
