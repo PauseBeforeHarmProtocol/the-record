@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-31T05:22:11.403209Z",
+  "status": "passed",
+  "steps": [
+    {
+      "name": "dependencies",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/accept_release.py",
+        "--gate",
+        "preflight"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:27.992763Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:29.438792Z"
+    },
+    {
+      "name": "truth-fallback",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/update_truth_social_feed.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:29.439618Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:29.810629Z"
+    },
+    {
+      "name": "source-ledger",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/sync_source_ledger.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:29.811033Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:30.030245Z"
+    },
+    {
+      "name": "legacy-revisions",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/apply_legacy_remediations.py",
+        "--check",
+        "--base-ref",
+        "59d8525abe8483517efb87be054aa7393b6e6394"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:30.030627Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:31.108692Z"
+    },
+    {
+      "name": "legacy-parity",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/sync_legacy_data.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:31.109433Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:33.090877Z"
+    },
+    {
+      "name": "legacy-custody",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/restore_v13_legacy_records.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:33.091318Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:33.412756Z"
+    },
+    {
+      "name": "archive-metrics",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/build_archive_metrics.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:33.413383Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:35.300405Z"
+    },
+    {
+      "name": "readme-metrics",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/sync_readme_metrics.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:35.301101Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:35.417062Z"
+    },
+    {
+      "name": "federation-schema-self-test",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/validate_federated_records.py",
+        "--self-test"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:35.418877Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:36.494391Z"
+    },
+    {
+      "name": "editorial-state",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/validate_editorial_state.py",
+        "--base-ref",
+        "59d8525abe8483517efb87be054aa7393b6e6394"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:36.495008Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:44.310904Z"
+    },
+    {
+      "name": "archive-bridge",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/build_legacy_bridge.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:44.311482Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:50.019486Z"
+    },
+    {
+      "name": "timeline-runtime",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/smoke_test_timeline.py"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:50.020136Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:22:58.523290Z"
+    },
+    {
+      "name": "packaging",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/package_current_release.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:22:58.523850Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:25:29.274820Z"
+    },
+    {
+      "name": "current-pages",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/build_current_pages.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:25:29.285459Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:25:30.892398Z"
+    },
+    {
+      "name": "pages-staging",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/build_pages_external_artifacts.py",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:25:30.892949Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:26:31.904914Z"
+    },
+    {
+      "name": "repository",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/validate.py"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:26:31.906157Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:27:29.369555Z"
+    },
+    {
+      "name": "regression-tests",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:27:29.371160Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:28:04.350919Z"
+    },
+    {
+      "name": "javascript-site",
+      "command": [
+        "node",
+        "--check",
+        "assets/site.js"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:28:04.353593Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:28:04.522127Z"
+    },
+    {
+      "name": "javascript-current_layer_bridge",
+      "command": [
+        "node",
+        "--check",
+        "current_layer_bridge.js"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:28:04.523007Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:28:04.740444Z"
+    },
+    {
+      "name": "javascript-truth-feed",
+      "command": [
+        "node",
+        "--check",
+        "assets/truth-feed.js"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:28:04.741630Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:28:04.907220Z"
+    },
+    {
+      "name": "javascript-archive-compat",
+      "command": [
+        "node",
+        "--check",
+        "assets/archive-compat.js"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:28:04.907781Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:28:05.022645Z"
+    },
+    {
+      "name": "javascript-historical-download-redirect",
+      "command": [
+        "node",
+        "--check",
+        "assets/historical-download-redirect.js"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:28:05.023316Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:28:05.138509Z"
+    },
+    {
+      "name": "python-compilation",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "scripts",
+        "tests"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:28:05.139040Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:28:05.305878Z"
+    },
+    {
+      "name": "zip-integrity",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/accept_release.py",
+        "--gate",
+        "zip-integrity"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:28:05.306569Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:31:17.631444Z"
+    },
+    {
+      "name": "credential-scan",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/accept_release.py",
+        "--gate",
+        "credentials"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:31:17.634558Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:45:28.185008Z"
+    },
+    {
+      "name": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "status": "passed",
+      "started_at": "2026-12-31T05:45:28.194107Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-31T05:45:28.216598Z"
+    },
+    {
+      "name": "input-stability",
+      "status": "passed",
+      "finished_at": "2026-12-31T05:45:49.235483Z",
+      "note": "Final input inventory must equal the tested inventory."
+    }
+  ],
+  "base_commit": "59d8525abe8483517efb87be054aa7393b6e6394",
+  "input_sha256": "a7c7090dd3b57d41c0974780ee8e078e4d2bedea9b3da73469554e83bcde0793",
+  "head_commit": "c4096e804920f6c4ddfd9591363f82b0369068cb",
+  "verified_input_sha256": "a7c7090dd3b57d41c0974780ee8e078e4d2bedea9b3da73469554e83bcde0793",
+  "finished_at": "2026-12-31T05:45:49.235527Z"
+}
